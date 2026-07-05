@@ -1,0 +1,46 @@
+{
+ "flow_name": "Leveling up",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/56b89c8b-be6b-4cd7-99a0-467cb81a2c9c",
+ "flow_id": "56b89c8b-be6b-4cd7-99a0-467cb81a2c9c",
+ "screen_count": 9,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  },
+  {
+   "position": 6,
+   "file": "06.webp"
+  },
+  {
+   "position": 7,
+   "file": "07.webp"
+  },
+  {
+   "position": 8,
+   "file": "08.webp"
+  },
+  {
+   "position": 9,
+   "file": "09.webp"
+  }
+ ]
+}

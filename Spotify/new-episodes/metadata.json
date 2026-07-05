@@ -1,0 +1,18 @@
+{
+ "flow_name": "New episodes",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/1546010e-63f4-4f65-a043-8b7865a830c8",
+ "flow_id": "1546010e-63f4-4f65-a043-8b7865a830c8",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

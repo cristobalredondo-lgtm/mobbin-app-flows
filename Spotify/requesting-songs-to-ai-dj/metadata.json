@@ -1,0 +1,38 @@
+{
+ "flow_name": "Requesting songs to AI DJ",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/f7edf66b-8ad2-4503-8ac8-026cf3aaed3e",
+ "flow_id": "f7edf66b-8ad2-4503-8ac8-026cf3aaed3e",
+ "screen_count": 7,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  },
+  {
+   "position": 6,
+   "file": "06.webp"
+  },
+  {
+   "position": 7,
+   "file": "07.webp"
+  }
+ ]
+}

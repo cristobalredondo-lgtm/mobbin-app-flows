@@ -1,0 +1,62 @@
+{
+ "flow_name": "Completing a legendary level",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/4aba2c6b-a150-4820-9bbe-1604eb942aa3",
+ "flow_id": "4aba2c6b-a150-4820-9bbe-1604eb942aa3",
+ "screen_count": 13,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  },
+  {
+   "position": 6,
+   "file": "06.webp"
+  },
+  {
+   "position": 7,
+   "file": "07.webp"
+  },
+  {
+   "position": 8,
+   "file": "08.webp"
+  },
+  {
+   "position": 9,
+   "file": "09.webp"
+  },
+  {
+   "position": 10,
+   "file": "10.webp"
+  },
+  {
+   "position": 11,
+   "file": "11.webp"
+  },
+  {
+   "position": 12,
+   "file": "12.webp"
+  },
+  {
+   "position": 13,
+   "file": "13.webp"
+  }
+ ]
+}

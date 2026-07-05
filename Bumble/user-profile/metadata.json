@@ -1,0 +1,30 @@
+{
+ "flow_name": "User profile",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/b0e28fb6-a81a-4a00-adda-253c000f5f19",
+ "flow_id": "b0e28fb6-a81a-4a00-adda-253c000f5f19",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

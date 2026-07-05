@@ -1,0 +1,18 @@
+{
+ "flow_name": "Calling a customer service",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/a4bd598e-7131-48f3-b6a3-7050f2867e62",
+ "flow_id": "a4bd598e-7131-48f3-b6a3-7050f2867e62",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

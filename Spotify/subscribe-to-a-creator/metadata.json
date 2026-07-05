@@ -1,0 +1,18 @@
+{
+ "flow_name": "Subscribe to a creator",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/2daca88c-d2ed-4472-9cc0-edb6c34b03f9",
+ "flow_id": "2daca88c-d2ed-4472-9cc0-edb6c34b03f9",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

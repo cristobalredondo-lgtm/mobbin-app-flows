@@ -1,0 +1,30 @@
+{
+ "flow_name": "Logging in with a new account",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/d1bcfee5-a397-4f0f-8c13-07acb1cf20a7",
+ "flow_id": "d1bcfee5-a397-4f0f-8c13-07acb1cf20a7",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

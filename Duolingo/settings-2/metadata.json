@@ -1,0 +1,22 @@
+{
+ "flow_name": "Settings",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/3d4a9533-549f-4071-a650-accc34e8c713",
+ "flow_id": "3d4a9533-549f-4071-a650-accc34e8c713",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

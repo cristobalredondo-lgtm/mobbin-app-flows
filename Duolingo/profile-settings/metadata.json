@@ -1,0 +1,22 @@
+{
+ "flow_name": "Profile (settings)",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/b4c94924-e798-4ea9-9291-8dc08fc6af04",
+ "flow_id": "b4c94924-e798-4ea9-9291-8dc08fc6af04",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

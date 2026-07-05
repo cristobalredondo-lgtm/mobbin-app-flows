@@ -1,0 +1,14 @@
+{
+ "flow_name": "Widgets",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/ebb03302-4f02-451b-b046-47ccbfb63313",
+ "flow_id": "ebb03302-4f02-451b-b046-47ccbfb63313",
+ "screen_count": 1,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "flow_name": "View album",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/d6171375-44d6-45aa-b357-284888334a3e",
+ "flow_id": "d6171375-44d6-45aa-b357-284888334a3e",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "flow_name": "Turning on/off incognito mode",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/a1cd277b-40d9-49c8-b525-0588319ac927",
+ "flow_id": "a1cd277b-40d9-49c8-b525-0588319ac927",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

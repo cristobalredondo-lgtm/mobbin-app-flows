@@ -1,0 +1,18 @@
+{
+ "flow_name": "Following",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/ff91e81a-2d81-4854-98cc-f2e8fd8dd3e1",
+ "flow_id": "ff91e81a-2d81-4854-98cc-f2e8fd8dd3e1",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

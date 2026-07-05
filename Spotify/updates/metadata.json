@@ -1,0 +1,22 @@
+{
+ "flow_name": "Updates",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/475c4389-a857-4206-8a10-c8bbfbe91a14",
+ "flow_id": "475c4389-a857-4206-8a10-c8bbfbe91a14",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

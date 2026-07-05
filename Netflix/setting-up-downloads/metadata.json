@@ -1,0 +1,26 @@
+{
+ "flow_name": "Setting up downloads",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/3f581473-6ea9-49f2-b989-8ac066179f84",
+ "flow_id": "3f581473-6ea9-49f2-b989-8ac066179f84",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

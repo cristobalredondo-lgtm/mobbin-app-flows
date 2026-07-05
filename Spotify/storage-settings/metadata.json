@@ -1,0 +1,18 @@
+{
+ "flow_name": "Storage settings",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/1bd8de12-f5f7-49ef-8722-f3e11c13eac4",
+ "flow_id": "1bd8de12-f5f7-49ef-8722-f3e11c13eac4",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

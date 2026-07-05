@@ -1,0 +1,18 @@
+{
+ "flow_name": "Benefits (K-Pop ON Hub)",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/48d61db9-8771-4311-84b6-06230596c8bb",
+ "flow_id": "48d61db9-8771-4311-84b6-06230596c8bb",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

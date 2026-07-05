@@ -1,0 +1,22 @@
+{
+ "flow_name": "Duolingo Super",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/7c9b99ca-58e3-4bae-886f-b74b8dacf5a5",
+ "flow_id": "7c9b99ca-58e3-4bae-886f-b74b8dacf5a5",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

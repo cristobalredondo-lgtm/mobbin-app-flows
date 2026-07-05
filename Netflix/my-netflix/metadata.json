@@ -1,0 +1,26 @@
+{
+ "flow_name": "My Netflix",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/c6c323d7-0ce9-433d-8fa6-f5d5b6d53cfb",
+ "flow_id": "c6c323d7-0ce9-433d-8fa6-f5d5b6d53cfb",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

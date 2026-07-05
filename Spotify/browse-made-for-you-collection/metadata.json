@@ -1,0 +1,22 @@
+{
+ "flow_name": "Browse made for you collection",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/56526571-619f-4ae8-9dbd-0783f791779f",
+ "flow_id": "56526571-619f-4ae8-9dbd-0783f791779f",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "flow_name": "Login methods",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/24e85689-fe06-4980-88be-d366bf06fe03",
+ "flow_id": "24e85689-fe06-4980-88be-d366bf06fe03",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

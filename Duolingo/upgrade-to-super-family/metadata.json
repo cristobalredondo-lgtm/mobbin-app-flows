@@ -1,0 +1,18 @@
+{
+ "flow_name": "Upgrade to Super Family",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/8127cf41-d878-4028-bd38-ed7621a4873b",
+ "flow_id": "8127cf41-d878-4028-bd38-ed7621a4873b",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

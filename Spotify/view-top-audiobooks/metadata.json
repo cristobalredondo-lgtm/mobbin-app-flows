@@ -1,0 +1,22 @@
+{
+ "flow_name": "View top audiobooks",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/10bf6973-6c0a-4d1d-9251-fdb5d1707d4d",
+ "flow_id": "10bf6973-6c0a-4d1d-9251-fdb5d1707d4d",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

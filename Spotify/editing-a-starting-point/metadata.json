@@ -1,0 +1,30 @@
+{
+ "flow_name": "Editing a starting point",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/6b8199bc-8baf-4c3e-93c1-f89530c44617",
+ "flow_id": "6b8199bc-8baf-4c3e-93c1-f89530c44617",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

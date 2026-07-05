@@ -1,0 +1,18 @@
+{
+ "flow_name": "Episodes",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/350a8807-a50c-4054-93ce-d16f135677d4",
+ "flow_id": "350a8807-a50c-4054-93ce-d16f135677d4",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

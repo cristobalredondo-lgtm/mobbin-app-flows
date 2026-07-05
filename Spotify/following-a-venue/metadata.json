@@ -1,0 +1,18 @@
+{
+ "flow_name": "Following a venue",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/58f17697-fa61-4179-a229-57d5bb0e6c35",
+ "flow_id": "58f17697-fa61-4179-a229-57d5bb0e6c35",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

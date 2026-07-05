@@ -1,0 +1,22 @@
+{
+ "flow_name": "Audio quality",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/f8252006-ab46-4f40-9455-8f5dac119dbf",
+ "flow_id": "f8252006-ab46-4f40-9455-8f5dac119dbf",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "flow_name": "Adding an image",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/ecc0642b-0231-43a3-ae2f-4b072fb56d6e",
+ "flow_id": "ecc0642b-0231-43a3-ae2f-4b072fb56d6e",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "flow_name": "Hiding a movie from watch history",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/b5e80235-b36e-4ea1-bc42-ab38eaeb6bca",
+ "flow_id": "b5e80235-b36e-4ea1-bc42-ab38eaeb6bca",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "flow_name": "Switching to Kids profile",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/956b8caa-7545-43f9-acd5-0b9e1fc2299c",
+ "flow_id": "956b8caa-7545-43f9-acd5-0b9e1fc2299c",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

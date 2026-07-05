@@ -1,0 +1,22 @@
+{
+ "flow_name": "Energy",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/1f1f1d0d-cda3-499b-9057-60bbe76e6f33",
+ "flow_id": "1f1f1d0d-cda3-499b-9057-60bbe76e6f33",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

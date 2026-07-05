@@ -1,0 +1,18 @@
+{
+ "flow_name": "Finding a ticket",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/32b24e1d-8697-4705-9d62-81483b6a420a",
+ "flow_id": "32b24e1d-8697-4705-9d62-81483b6a420a",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

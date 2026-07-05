@@ -1,0 +1,22 @@
+{
+ "flow_name": "Turning on auto-download episodes",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/2d7f1cc6-75f5-44a2-a197-0b742bb1757f",
+ "flow_id": "2d7f1cc6-75f5-44a2-a197-0b742bb1757f",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "flow_name": "Manage subscriptions",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/a0971a93-f3f7-4175-a8e7-093b5e6348d6",
+ "flow_id": "a0971a93-f3f7-4175-a8e7-093b5e6348d6",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

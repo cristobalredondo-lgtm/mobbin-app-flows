@@ -1,0 +1,22 @@
+{
+ "flow_name": "Downloading an album",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/109e8b64-9991-4866-8364-a7fb94f59b48",
+ "flow_id": "109e8b64-9991-4866-8364-a7fb94f59b48",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

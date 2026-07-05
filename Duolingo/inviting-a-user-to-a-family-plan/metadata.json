@@ -1,0 +1,30 @@
+{
+ "flow_name": "Inviting a user to a family plan",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/eedbcb7f-6190-4641-a08e-0008f399df34",
+ "flow_id": "eedbcb7f-6190-4641-a08e-0008f399df34",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

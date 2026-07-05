@@ -1,0 +1,18 @@
+{
+ "flow_name": "Purchase gems",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/8650fefd-5ea6-4a92-8780-b2ad89f9d5d7",
+ "flow_id": "8650fefd-5ea6-4a92-8780-b2ad89f9d5d7",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "flow_name": "Searching in podcast",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/dc7e3fa8-44a0-431e-b858-be8f1de69027",
+ "flow_id": "dc7e3fa8-44a0-431e-b858-be8f1de69027",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

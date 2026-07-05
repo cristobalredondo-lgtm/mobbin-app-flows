@@ -1,0 +1,18 @@
+{
+ "flow_name": "Saving a chapter",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/55ac6795-0e88-4ca5-b498-5e96b176c430",
+ "flow_id": "55ac6795-0e88-4ca5-b498-5e96b176c430",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

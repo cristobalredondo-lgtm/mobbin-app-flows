@@ -1,0 +1,18 @@
+{
+ "flow_name": "Privacy settings",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/377acf14-cb3e-451c-8321-ac44ac86222b",
+ "flow_id": "377acf14-cb3e-451c-8321-ac44ac86222b",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

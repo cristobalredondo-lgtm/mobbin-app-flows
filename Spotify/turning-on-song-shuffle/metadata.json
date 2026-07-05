@@ -1,0 +1,18 @@
+{
+ "flow_name": "Turning on song shuffle",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/d761a2b2-d7f2-4fdc-9b78-d28df6aff1a0",
+ "flow_id": "d761a2b2-d7f2-4fdc-9b78-d28df6aff1a0",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

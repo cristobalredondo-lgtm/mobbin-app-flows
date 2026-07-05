@@ -1,0 +1,26 @@
+{
+ "flow_name": "Replying to a message",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/ba291347-4775-4b1c-ac48-ada9ae4cd3c2",
+ "flow_id": "ba291347-4775-4b1c-ac48-ada9ae4cd3c2",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

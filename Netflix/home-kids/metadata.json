@@ -1,0 +1,18 @@
+{
+ "flow_name": "Home (Kids)",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/39ade5ee-a703-497c-a966-df46734d34f4",
+ "flow_id": "39ade5ee-a703-497c-a966-df46734d34f4",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

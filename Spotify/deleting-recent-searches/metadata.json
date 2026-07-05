@@ -1,0 +1,22 @@
+{
+ "flow_name": "Deleting recent searches",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/3258cb9e-ae4b-45e7-a0ff-b26b9d3b9f00",
+ "flow_id": "3258cb9e-ae4b-45e7-a0ff-b26b9d3b9f00",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

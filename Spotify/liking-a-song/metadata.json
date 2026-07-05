@@ -1,0 +1,18 @@
+{
+ "flow_name": "Liking a song",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/542123b8-0899-4ff8-a0e1-f7df33abe8dc",
+ "flow_id": "542123b8-0899-4ff8-a0e1-f7df33abe8dc",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "flow_name": "Logging out",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/1f215ff1-ec3d-4687-838f-5774e6332f7d",
+ "flow_id": "1f215ff1-ec3d-4687-838f-5774e6332f7d",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "flow_name": "Inviting a friend to start new streak",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/223b066b-098f-4714-841e-d7bb0641606b",
+ "flow_id": "223b066b-098f-4714-841e-d7bb0641606b",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

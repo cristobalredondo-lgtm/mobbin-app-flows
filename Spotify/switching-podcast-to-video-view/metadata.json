@@ -1,0 +1,22 @@
+{
+ "flow_name": "Switching podcast to video view",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/b5a7aed9-d49a-446a-ac42-5295e6b09f46",
+ "flow_id": "b5a7aed9-d49a-446a-ac42-5295e6b09f46",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "flow_name": "Contact & FAQ",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/d7c4ea14-4849-4931-bf6f-383a86355118",
+ "flow_id": "d7c4ea14-4849-4931-bf6f-383a86355118",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

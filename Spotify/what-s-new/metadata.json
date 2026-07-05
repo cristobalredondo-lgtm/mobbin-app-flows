@@ -1,0 +1,18 @@
+{
+ "flow_name": "What's new",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/a1bcad06-e71d-4ef3-ab51-6f61f65edf30",
+ "flow_id": "a1bcad06-e71d-4ef3-ab51-6f61f65edf30",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

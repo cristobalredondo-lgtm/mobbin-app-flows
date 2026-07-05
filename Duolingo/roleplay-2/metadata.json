@@ -1,0 +1,22 @@
+{
+ "flow_name": "Roleplay",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/f11cb8ed-1645-40fa-a92c-1f7edc667fe7",
+ "flow_id": "f11cb8ed-1645-40fa-a92c-1f7edc667fe7",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "flow_name": "Sending stream to streaming device",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/47898946-98a6-4eb4-a4f0-907856c1bd36",
+ "flow_id": "47898946-98a6-4eb4-a4f0-907856c1bd36",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "flow_name": "Updating cellular data usage settings",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/fc702b75-018f-455a-82cb-2e449d2ec4dd",
+ "flow_id": "fc702b75-018f-455a-82cb-2e449d2ec4dd",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

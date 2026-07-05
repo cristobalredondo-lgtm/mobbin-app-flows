@@ -1,0 +1,22 @@
+{
+ "flow_name": "Filtering and sorting podcast episodes",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/fce8e0b9-a82e-4e02-a7c3-0b705caddaee",
+ "flow_id": "fce8e0b9-a82e-4e02-a7c3-0b705caddaee",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

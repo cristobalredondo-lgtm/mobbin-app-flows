@@ -1,0 +1,18 @@
+{
+ "flow_name": "Maturity rating",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/962bf5ed-6e38-4ff0-b3e7-0fcf9cd72f1a",
+ "flow_id": "962bf5ed-6e38-4ff0-b3e7-0fcf9cd72f1a",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

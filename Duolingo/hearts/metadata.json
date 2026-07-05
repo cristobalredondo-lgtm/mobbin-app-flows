@@ -1,0 +1,18 @@
+{
+ "flow_name": "Hearts",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/75f0217b-6ef7-488a-b7f3-7552a0e3cac3",
+ "flow_id": "75f0217b-6ef7-488a-b7f3-7552a0e3cac3",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

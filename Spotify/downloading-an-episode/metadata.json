@@ -1,0 +1,18 @@
+{
+ "flow_name": "Downloading an episode",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/77e9c7ce-a6e4-48f9-8ee6-6f4473ffea36",
+ "flow_id": "77e9c7ce-a6e4-48f9-8ee6-6f4473ffea36",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

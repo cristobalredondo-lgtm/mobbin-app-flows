@@ -1,0 +1,30 @@
+{
+ "flow_name": "Creating a playlist",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/30f0589d-5ace-4bba-a135-6201b69a3dde",
+ "flow_id": "30f0589d-5ace-4bba-a135-6201b69a3dde",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

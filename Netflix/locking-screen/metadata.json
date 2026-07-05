@@ -1,0 +1,22 @@
+{
+ "flow_name": "Locking screen",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/bc926977-d57d-4e3a-93b1-ed22fcca1f5f",
+ "flow_id": "bc926977-d57d-4e3a-93b1-ed22fcca1f5f",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

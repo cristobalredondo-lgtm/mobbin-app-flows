@@ -1,0 +1,34 @@
+{
+ "flow_name": "Deleting an account",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/856dc7c7-826e-40bd-ad8c-3164a0706306",
+ "flow_id": "856dc7c7-826e-40bd-ad8c-3164a0706306",
+ "screen_count": 6,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  },
+  {
+   "position": 6,
+   "file": "06.webp"
+  }
+ ]
+}

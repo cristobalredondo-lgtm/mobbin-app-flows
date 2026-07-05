@@ -1,0 +1,30 @@
+{
+ "flow_name": "Marking as played",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/0cde6453-7c79-4098-8a63-3a71a74e9ff2",
+ "flow_id": "0cde6453-7c79-4098-8a63-3a71a74e9ff2",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

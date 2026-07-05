@@ -1,0 +1,22 @@
+{
+ "flow_name": "Saved playlist options",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/a159a200-3bd4-450c-b3a3-29db809c290c",
+ "flow_id": "a159a200-3bd4-450c-b3a3-29db809c290c",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

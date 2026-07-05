@@ -1,0 +1,26 @@
+{
+ "flow_name": "Turning off date mode",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/daed9d85-dc3c-4c3f-b691-cbd9fbae3ded",
+ "flow_id": "daed9d85-dc3c-4c3f-b691-cbd9fbae3ded",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

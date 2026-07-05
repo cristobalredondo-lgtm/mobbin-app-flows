@@ -1,0 +1,18 @@
+{
+ "flow_name": "Adding film to list",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/2b203282-5945-4cd9-a67a-07935d8bda2f",
+ "flow_id": "2b203282-5945-4cd9-a67a-07935d8bda2f",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "flow_name": "Logging in without password",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/a7ce929b-6edc-462a-9ecd-786bcac01ab5",
+ "flow_id": "a7ce929b-6edc-462a-9ecd-786bcac01ab5",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "flow_name": "Viewing restrictions",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/ca9ac554-5aff-44e1-8afb-8cfd9c8ea6b6",
+ "flow_id": "ca9ac554-5aff-44e1-8afb-8cfd9c8ea6b6",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

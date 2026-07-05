@@ -1,0 +1,22 @@
+{
+ "flow_name": "Filtering podcast episodes",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/b6b4162b-f45d-48a4-bbfd-a3fa894b33a1",
+ "flow_id": "b6b4162b-f45d-48a4-bbfd-a3fa894b33a1",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

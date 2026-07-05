@@ -1,0 +1,26 @@
+{
+ "flow_name": "Deleting an episode from downloads",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/9d4845b6-2955-4051-9393-4cfe0dbcd3f9",
+ "flow_id": "9d4845b6-2955-4051-9393-4cfe0dbcd3f9",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "flow_name": "Removing a song",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/b431fc00-7fdd-42b5-b13b-49ebe32fe4cf",
+ "flow_id": "b431fc00-7fdd-42b5-b13b-49ebe32fe4cf",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "flow_name": "Podcast options",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/660e05d2-cf35-4925-8cae-1abbe66d7ac8",
+ "flow_id": "660e05d2-cf35-4925-8cae-1abbe66d7ac8",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

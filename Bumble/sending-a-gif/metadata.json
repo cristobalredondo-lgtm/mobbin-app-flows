@@ -1,0 +1,26 @@
+{
+ "flow_name": "Sending a GIF",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/d5116cf2-17ec-4311-b5ea-94ca5adcca84",
+ "flow_id": "d5116cf2-17ec-4311-b5ea-94ca5adcca84",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "flow_name": "Giving feedback",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/3ab7310d-c871-48a4-a160-8bb6205966e0",
+ "flow_id": "3ab7310d-c871-48a4-a160-8bb6205966e0",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "flow_name": "Accepting a streak request",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/816d7d25-63a0-45c3-8f66-e9fc97bf29b9",
+ "flow_id": "816d7d25-63a0-45c3-8f66-e9fc97bf29b9",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

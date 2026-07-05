@@ -1,0 +1,22 @@
+{
+ "flow_name": "Selecting a different season",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/f59eea26-3a96-49d0-81ab-005ad8c1c507",
+ "flow_id": "f59eea26-3a96-49d0-81ab-005ad8c1c507",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

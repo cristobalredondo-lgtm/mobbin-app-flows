@@ -1,0 +1,22 @@
+{
+ "flow_name": "Practice",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/b71fd80e-4317-4c42-9d38-e402183d77e2",
+ "flow_id": "b71fd80e-4317-4c42-9d38-e402183d77e2",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

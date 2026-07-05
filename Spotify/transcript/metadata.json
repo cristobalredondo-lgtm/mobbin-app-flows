@@ -1,0 +1,22 @@
+{
+ "flow_name": "Transcript",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/a4245267-1ac9-484f-a80f-5a975ff07c46",
+ "flow_id": "a4245267-1ac9-484f-a80f-5a975ff07c46",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

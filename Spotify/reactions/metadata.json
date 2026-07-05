@@ -1,0 +1,22 @@
+{
+ "flow_name": "Reactions",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/896470f9-fc45-462c-8476-8e0ff19422f3",
+ "flow_id": "896470f9-fc45-462c-8476-8e0ff19422f3",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

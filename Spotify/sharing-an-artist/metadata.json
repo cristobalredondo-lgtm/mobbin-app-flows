@@ -1,0 +1,22 @@
+{
+ "flow_name": "Sharing an artist",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/c4982f8c-2be9-4fa9-bbf5-36ee32fb2981",
+ "flow_id": "c4982f8c-2be9-4fa9-bbf5-36ee32fb2981",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "flow_name": "Sorting playlists",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/d57533b4-2d24-4b35-816a-d5d26cb453a9",
+ "flow_id": "d57533b4-2d24-4b35-816a-d5d26cb453a9",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

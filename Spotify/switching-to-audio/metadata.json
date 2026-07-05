@@ -1,0 +1,18 @@
+{
+ "flow_name": "Switching to audio",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/1e3d2f5e-d35e-4a00-8379-dc9ebcafd1ec",
+ "flow_id": "1e3d2f5e-d35e-4a00-8379-dc9ebcafd1ec",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "flow_name": "Music",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/f801f2b5-a4e3-4529-82ea-615237d3de52",
+ "flow_id": "f801f2b5-a4e3-4529-82ea-615237d3de52",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

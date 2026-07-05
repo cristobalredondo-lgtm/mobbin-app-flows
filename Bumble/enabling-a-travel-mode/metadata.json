@@ -1,0 +1,30 @@
+{
+ "flow_name": "Enabling a travel mode",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/2ad34fc4-6eee-41a4-8397-51fac97924ef",
+ "flow_id": "2ad34fc4-6eee-41a4-8397-51fac97924ef",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

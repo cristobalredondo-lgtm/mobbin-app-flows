@@ -1,0 +1,30 @@
+{
+ "flow_name": "Completing profile",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/ff55dfed-a727-4266-a6ff-e6dd0c92626d",
+ "flow_id": "ff55dfed-a727-4266-a6ff-e6dd0c92626d",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

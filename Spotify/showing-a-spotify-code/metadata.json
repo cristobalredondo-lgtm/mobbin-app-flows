@@ -1,0 +1,18 @@
+{
+ "flow_name": "Showing a Spotify code",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/9482aa72-1f77-480e-8106-95095474a887",
+ "flow_id": "9482aa72-1f77-480e-8106-95095474a887",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

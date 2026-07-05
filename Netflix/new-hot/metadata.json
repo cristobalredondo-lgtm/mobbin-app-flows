@@ -1,0 +1,30 @@
+{
+ "flow_name": "New & hot",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/85bd1b3f-f4ee-4c67-805a-03ec411832dc",
+ "flow_id": "85bd1b3f-f4ee-4c67-805a-03ec411832dc",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

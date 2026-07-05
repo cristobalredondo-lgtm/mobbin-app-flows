@@ -1,0 +1,18 @@
+{
+ "flow_name": "Radio",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/004194ae-d0cf-4df3-8a68-e4cccf69a8e2",
+ "flow_id": "004194ae-d0cf-4df3-8a68-e4cccf69a8e2",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

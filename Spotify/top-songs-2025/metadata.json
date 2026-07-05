@@ -1,0 +1,18 @@
+{
+ "flow_name": "Top songs 2025",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/ec8d8b21-c18c-4756-bf8c-6231fee3dc83",
+ "flow_id": "ec8d8b21-c18c-4756-bf8c-6231fee3dc83",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

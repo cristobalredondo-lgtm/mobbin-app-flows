@@ -1,0 +1,22 @@
+{
+ "flow_name": "Sharing listening activity",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/25150e5b-b345-4b6e-b4f2-9b3f0d0f6fce",
+ "flow_id": "25150e5b-b345-4b6e-b4f2-9b3f0d0f6fce",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

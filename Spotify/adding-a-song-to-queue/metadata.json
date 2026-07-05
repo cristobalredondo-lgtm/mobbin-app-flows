@@ -1,0 +1,26 @@
+{
+ "flow_name": "Adding a song to queue",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/f77077fc-e1bb-4ed4-b476-522a65dcdab0",
+ "flow_id": "f77077fc-e1bb-4ed4-b476-522a65dcdab0",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

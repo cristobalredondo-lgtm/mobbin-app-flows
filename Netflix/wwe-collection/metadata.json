@@ -1,0 +1,22 @@
+{
+ "flow_name": "WWE collection",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/b858944d-9a67-4ad8-a5c7-ded4ba082d0f",
+ "flow_id": "b858944d-9a67-4ad8-a5c7-ded4ba082d0f",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

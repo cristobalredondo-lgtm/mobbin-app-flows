@@ -1,0 +1,22 @@
+{
+ "flow_name": "Download information",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/667d1a9c-91a3-4696-8241-1d5e63fac79a",
+ "flow_id": "667d1a9c-91a3-4696-8241-1d5e63fac79a",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

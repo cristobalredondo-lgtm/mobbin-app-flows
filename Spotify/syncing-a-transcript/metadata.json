@@ -1,0 +1,18 @@
+{
+ "flow_name": "Syncing a transcript",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/1689f665-2b73-4ef9-aa63-f3c17e5c85f3",
+ "flow_id": "1689f665-2b73-4ef9-aa63-f3c17e5c85f3",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

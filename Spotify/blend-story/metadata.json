@@ -1,0 +1,26 @@
+{
+ "flow_name": "Blend story",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/45084ab3-251a-46be-b19b-371c73cb64e8",
+ "flow_id": "45084ab3-251a-46be-b19b-371c73cb64e8",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

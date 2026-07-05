@@ -1,0 +1,22 @@
+{
+ "flow_name": "Extending a match",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/7f6ebdc5-e6f2-4b7f-ab16-62f3762df382",
+ "flow_id": "7f6ebdc5-e6f2-4b7f-ab16-62f3762df382",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

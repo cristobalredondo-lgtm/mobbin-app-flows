@@ -1,0 +1,26 @@
+{
+ "flow_name": "Watching a movie",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/255aeb84-6d21-48f4-97c8-0eab696e7206",
+ "flow_id": "255aeb84-6d21-48f4-97c8-0eab696e7206",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

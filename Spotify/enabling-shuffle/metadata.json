@@ -1,0 +1,18 @@
+{
+ "flow_name": "Enabling shuffle",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/4ffc9275-bf1b-4945-bb15-ade49892ed4b",
+ "flow_id": "4ffc9275-bf1b-4945-bb15-ade49892ed4b",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

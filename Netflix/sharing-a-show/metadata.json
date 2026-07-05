@@ -1,0 +1,30 @@
+{
+ "flow_name": "Sharing a show",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/3aeb67c8-1a34-48e9-a38e-70f2f21fef3f",
+ "flow_id": "3aeb67c8-1a34-48e9-a38e-70f2f21fef3f",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "flow_name": "Updating preferences",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/d130ab56-fe86-4941-97e3-89341eed589d",
+ "flow_id": "d130ab56-fe86-4941-97e3-89341eed589d",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

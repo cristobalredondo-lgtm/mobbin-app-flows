@@ -1,0 +1,18 @@
+{
+ "flow_name": "View episode transcript",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/b4d6801c-89ff-47d7-9b33-71feee0696d5",
+ "flow_id": "b4d6801c-89ff-47d7-9b33-71feee0696d5",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "flow_name": "See related titles",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/40db4797-9a55-44c3-b7b1-c4e95947264a",
+ "flow_id": "40db4797-9a55-44c3-b7b1-c4e95947264a",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

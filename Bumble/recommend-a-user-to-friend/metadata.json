@@ -1,0 +1,26 @@
+{
+ "flow_name": "Recommend a user to friend",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/7bb90694-4a37-43c9-8c42-ec4d9e1d8967",
+ "flow_id": "7bb90694-4a37-43c9-8c42-ec4d9e1d8967",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

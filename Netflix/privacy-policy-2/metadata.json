@@ -1,0 +1,18 @@
+{
+ "flow_name": "Privacy policy",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/ba335f0c-9b11-401f-b7ad-3db4f06063de",
+ "flow_id": "ba335f0c-9b11-401f-b7ad-3db4f06063de",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

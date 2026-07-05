@@ -1,0 +1,18 @@
+{
+ "flow_name": "Ask for verification",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/22d0a851-b746-4b70-ad87-7b6702c9713c",
+ "flow_id": "22d0a851-b746-4b70-ad87-7b6702c9713c",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "flow_name": "Gender on Bumble",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/9084f9f3-5d74-4c98-bc9b-86482090200b",
+ "flow_id": "9084f9f3-5d74-4c98-bc9b-86482090200b",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -4,11 +4,11 @@ Biblioteca de **flows de apps móviles (iOS)** capturados desde [Mobbin](https:/
 
 ## Qué hay
 
-**29 apps · 2.723 flows · 14.004 pantallas `.webp`**
+**25 apps · 2.988 flows · 15.489 pantallas `.webp`**
 
 Ver el desglose completo por app en [`_INVENTARIO.md`](_INVENTARIO.md).
 
-Apps incluidas: running/fitness (Strava, Runna, Nike Training Club, Hevy, Peloton, WHOOP, Equinox+, adidas Running, Any Distance, Runbuds, The Outsiders, Future Pro, Tempo, Ladder, Apple Fitness, Apple Health), nutrición/salud (Noom, Flo, Yuka, MyFitnessPal, Headspace, Headway), fintech (Revolut, N26), delivery/marketplace (Uber Eats, Glovo, Vinted), social (Discord) y más.
+Apps incluidas: running/fitness (Strava, Runna, Hevy, Peloton, WHOOP, Equinox+, The Outsiders, Apple Fitness, Apple Health), nutrición/salud/mindfulness (Noom, Flo, Yuka, MyFitnessPal, Cal AI, Headspace, Headway), streaming (Spotify, Netflix), educación/idiomas (Duolingo), dating (Bumble), fintech (Revolut, N26), delivery/marketplace (Uber Eats, Glovo, Vinted).
 
 ## Estructura
 
@@ -33,7 +33,7 @@ Apps incluidas: running/fitness (Strava, Runna, Nike Training Club, Hevy, Peloto
 }
 ```
 
-- Flows con nombre duplicado dentro de una misma app llevan sufijo `--<id8>`.
+- Flows con nombre duplicado dentro de una misma app llevan sufijo `-2`, `-3`, …
 - Las imágenes son `.webp` (la mayoría de visores/navegadores las abren directo).
 
 ## Cómo descargarlo

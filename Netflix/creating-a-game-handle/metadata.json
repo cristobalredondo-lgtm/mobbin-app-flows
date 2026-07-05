@@ -1,0 +1,26 @@
+{
+ "flow_name": "Creating a game handle",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/a1e2f25d-8c67-4321-8a10-573f89fd94a7",
+ "flow_id": "a1e2f25d-8c67-4321-8a10-573f89fd94a7",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

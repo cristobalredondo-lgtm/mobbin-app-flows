@@ -1,0 +1,22 @@
+{
+ "flow_name": "Changing video quality",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/5e48a1aa-4aef-4452-b9f2-2dd155dce035",
+ "flow_id": "5e48a1aa-4aef-4452-b9f2-2dd155dce035",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

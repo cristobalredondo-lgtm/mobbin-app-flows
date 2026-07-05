@@ -1,0 +1,18 @@
+{
+ "flow_name": "Saving a code to photos",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/7e288260-67e8-4b89-a3d3-27e8cd80da36",
+ "flow_id": "7e288260-67e8-4b89-a3d3-27e8cd80da36",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

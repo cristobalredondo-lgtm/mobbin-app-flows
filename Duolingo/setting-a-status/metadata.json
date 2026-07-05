@@ -1,0 +1,26 @@
+{
+ "flow_name": "Setting a status",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/0e68ae9c-2d7b-4a68-9712-ccdc691fcb50",
+ "flow_id": "0e68ae9c-2d7b-4a68-9712-ccdc691fcb50",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

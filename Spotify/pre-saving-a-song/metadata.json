@@ -1,0 +1,26 @@
+{
+ "flow_name": "Pre-saving a song",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/cc5aba31-5551-4a50-974b-f2747a819d1a",
+ "flow_id": "cc5aba31-5551-4a50-974b-f2747a819d1a",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

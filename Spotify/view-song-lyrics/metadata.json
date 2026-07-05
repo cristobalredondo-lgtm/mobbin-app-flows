@@ -1,0 +1,18 @@
+{
+ "flow_name": "View song lyrics",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/e09541a2-2d13-4885-a15d-7cf3ffbc3f8c",
+ "flow_id": "e09541a2-2d13-4885-a15d-7cf3ffbc3f8c",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

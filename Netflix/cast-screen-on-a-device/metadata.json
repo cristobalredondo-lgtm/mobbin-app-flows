@@ -1,0 +1,18 @@
+{
+ "flow_name": "Cast screen on a device",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/6f8574f0-5c75-454d-970f-ac2d85dfd882",
+ "flow_id": "6f8574f0-5c75-454d-970f-ac2d85dfd882",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

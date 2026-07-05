@@ -1,0 +1,30 @@
+{
+ "flow_name": "Adding a new profile",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/005f4506-c4be-40a1-be0f-ce2b815fbace",
+ "flow_id": "005f4506-c4be-40a1-be0f-ce2b815fbace",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

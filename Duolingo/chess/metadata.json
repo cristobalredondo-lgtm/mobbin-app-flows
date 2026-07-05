@@ -1,0 +1,22 @@
+{
+ "flow_name": "Chess",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/6197f21c-c791-4dfd-bcaa-0a699ab2b544",
+ "flow_id": "6197f21c-c791-4dfd-bcaa-0a699ab2b544",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

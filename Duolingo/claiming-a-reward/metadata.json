@@ -1,0 +1,22 @@
+{
+ "flow_name": "Claiming a reward",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/0472d633-e9b8-4b98-89f2-1e7dad5bc9ad",
+ "flow_id": "0472d633-e9b8-4b98-89f2-1e7dad5bc9ad",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "flow_name": "Charts",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/c23fc7dd-ce31-47e8-8c4b-eb226d663e9a",
+ "flow_id": "c23fc7dd-ce31-47e8-8c4b-eb226d663e9a",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

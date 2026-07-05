@@ -1,0 +1,26 @@
+{
+ "flow_name": "Premium",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/dc83e1b2-7fe5-4e73-aa08-cc9c2b041e58",
+ "flow_id": "dc83e1b2-7fe5-4e73-aa08-cc9c2b041e58",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

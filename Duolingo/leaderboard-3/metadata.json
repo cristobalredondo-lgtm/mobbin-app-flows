@@ -1,0 +1,34 @@
+{
+ "flow_name": "Leaderboard",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/0d7954e7-44a9-4fc2-a090-705e07aa0077",
+ "flow_id": "0d7954e7-44a9-4fc2-a090-705e07aa0077",
+ "screen_count": 6,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  },
+  {
+   "position": 6,
+   "file": "06.webp"
+  }
+ ]
+}

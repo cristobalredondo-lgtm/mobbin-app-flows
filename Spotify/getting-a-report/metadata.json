@@ -1,0 +1,18 @@
+{
+ "flow_name": "Getting a report",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/1ca86002-9b11-4dac-9d7d-589e08524638",
+ "flow_id": "1ca86002-9b11-4dac-9d7d-589e08524638",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

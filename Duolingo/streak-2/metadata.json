@@ -1,0 +1,30 @@
+{
+ "flow_name": "Streak",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/381d56b5-b9a6-426e-8d13-2f5b06d9d420",
+ "flow_id": "381d56b5-b9a6-426e-8d13-2f5b06d9d420",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

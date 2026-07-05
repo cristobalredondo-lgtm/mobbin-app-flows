@@ -1,0 +1,18 @@
+{
+ "flow_name": "Live Activities",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/15420595-487c-47c9-b2d8-9cf4a51e77b8",
+ "flow_id": "15420595-487c-47c9-b2d8-9cf4a51e77b8",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

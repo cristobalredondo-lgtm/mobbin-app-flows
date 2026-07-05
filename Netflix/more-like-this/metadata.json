@@ -1,0 +1,18 @@
+{
+ "flow_name": "More like this",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/d776ba03-2092-456f-aa64-7ce496209798",
+ "flow_id": "d776ba03-2092-456f-aa64-7ce496209798",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

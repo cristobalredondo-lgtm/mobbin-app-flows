@@ -1,0 +1,18 @@
+{
+ "flow_name": "Security and privacy",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/5fbae5fd-3a76-4f9a-8f60-efeecd739cd2",
+ "flow_id": "5fbae5fd-3a76-4f9a-8f60-efeecd739cd2",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

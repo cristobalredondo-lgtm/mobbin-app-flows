@@ -1,0 +1,18 @@
+{
+ "flow_name": "Blocking an artist",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/eaad50ba-e28e-40d9-a0aa-28130376a163",
+ "flow_id": "eaad50ba-e28e-40d9-a0aa-28130376a163",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

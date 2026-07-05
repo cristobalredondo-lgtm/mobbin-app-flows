@@ -1,0 +1,22 @@
+{
+ "flow_name": "Voting in a poll",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/2d028f96-250a-41cf-b943-b84d0008455d",
+ "flow_id": "2d028f96-250a-41cf-b943-b84d0008455d",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

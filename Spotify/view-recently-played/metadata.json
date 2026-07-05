@@ -1,0 +1,26 @@
+{
+ "flow_name": "View recently played",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/95125743-9238-4f02-8acb-fee6c509e822",
+ "flow_id": "95125743-9238-4f02-8acb-fee6c509e822",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

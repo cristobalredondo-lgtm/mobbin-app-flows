@@ -1,0 +1,26 @@
+{
+ "flow_name": "Filtering films",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/7f939574-8a6f-4ca0-a1c9-4753f84fee47",
+ "flow_id": "7f939574-8a6f-4ca0-a1c9-4753f84fee47",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

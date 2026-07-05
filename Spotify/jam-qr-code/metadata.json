@@ -1,0 +1,18 @@
+{
+ "flow_name": "Jam QR code",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/c86aedb7-6596-4b0f-8acc-ada094bd24c5",
+ "flow_id": "c86aedb7-6596-4b0f-8acc-ada094bd24c5",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

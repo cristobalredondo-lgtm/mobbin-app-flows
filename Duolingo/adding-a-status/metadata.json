@@ -1,0 +1,22 @@
+{
+ "flow_name": "Adding a status",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/e4cb550d-1162-43fc-8c25-6094f2ea1bf7",
+ "flow_id": "e4cb550d-1162-43fc-8c25-6094f2ea1bf7",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

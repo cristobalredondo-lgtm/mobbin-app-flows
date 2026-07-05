@@ -1,0 +1,26 @@
+{
+ "flow_name": "Filtering chats",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/e33fc8cd-bcde-44d1-a4ce-50a7119892a6",
+ "flow_id": "e33fc8cd-bcde-44d1-a4ce-50a7119892a6",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

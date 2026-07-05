@@ -1,0 +1,18 @@
+{
+ "flow_name": "Logging out",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/ed698c18-9876-45cf-aee6-e79396ba877d",
+ "flow_id": "ed698c18-9876-45cf-aee6-e79396ba877d",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,18 @@
+{
+ "flow_name": "Offers",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/8b4dc6eb-8c40-42fb-ab71-c6f634bd837f",
+ "flow_id": "8b4dc6eb-8c40-42fb-ab71-c6f634bd837f",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

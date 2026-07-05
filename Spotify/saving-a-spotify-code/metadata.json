@@ -1,0 +1,22 @@
+{
+ "flow_name": "Saving a Spotify code",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/9e3fb76d-b070-4ccf-b688-a57228e6fb7d",
+ "flow_id": "9e3fb76d-b070-4ccf-b688-a57228e6fb7d",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

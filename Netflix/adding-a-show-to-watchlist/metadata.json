@@ -1,0 +1,18 @@
+{
+ "flow_name": "Adding a show to watchlist",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/802dc0e0-40da-4a0b-8624-0d94aa832cfe",
+ "flow_id": "802dc0e0-40da-4a0b-8624-0d94aa832cfe",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

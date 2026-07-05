@@ -1,0 +1,22 @@
+{
+ "flow_name": "Notifications",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/3bb2c623-6b3e-40ba-93e6-737dd47405fe",
+ "flow_id": "3bb2c623-6b3e-40ba-93e6-737dd47405fe",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

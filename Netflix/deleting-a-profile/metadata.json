@@ -1,0 +1,26 @@
+{
+ "flow_name": "Deleting a profile",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/a876070a-c4d8-447f-a1df-9e0759e21b82",
+ "flow_id": "a876070a-c4d8-447f-a1df-9e0759e21b82",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

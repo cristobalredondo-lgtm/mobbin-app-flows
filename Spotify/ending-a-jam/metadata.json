@@ -1,0 +1,18 @@
+{
+ "flow_name": "Ending a jam",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/ec9fb407-60ae-4d8b-a001-4a3019e3b420",
+ "flow_id": "ec9fb407-60ae-4d8b-a001-4a3019e3b420",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

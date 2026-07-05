@@ -1,0 +1,30 @@
+{
+ "flow_name": "Enabling Bluetooth access",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/3a7304a9-151d-4b24-b7c5-483c93143114",
+ "flow_id": "3a7304a9-151d-4b24-b7c5-483c93143114",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

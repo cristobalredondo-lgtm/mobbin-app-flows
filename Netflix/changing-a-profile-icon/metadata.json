@@ -1,0 +1,22 @@
+{
+ "flow_name": "Changing a profile icon",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/9d1a68b7-0b9f-4b03-8334-14479b625f37",
+ "flow_id": "9d1a68b7-0b9f-4b03-8334-14479b625f37",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

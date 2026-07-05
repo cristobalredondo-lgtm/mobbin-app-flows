@@ -1,0 +1,18 @@
+{
+ "flow_name": "Audiobook listening time",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/383e0d0f-23c1-4f83-9624-aeabba30d85a",
+ "flow_id": "383e0d0f-23c1-4f83-9624-aeabba30d85a",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

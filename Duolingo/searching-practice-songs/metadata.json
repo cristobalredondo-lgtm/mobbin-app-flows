@@ -1,0 +1,22 @@
+{
+ "flow_name": "Searching practice songs",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/4d2b6074-b302-409c-b26e-5817edd3d0c4",
+ "flow_id": "4d2b6074-b302-409c-b26e-5817edd3d0c4",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

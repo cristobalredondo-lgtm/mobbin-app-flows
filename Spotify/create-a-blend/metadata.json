@@ -1,0 +1,22 @@
+{
+ "flow_name": "Create a Blend",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/488a9ed1-ac3e-4e58-9ed7-03a658b2d1e7",
+ "flow_id": "488a9ed1-ac3e-4e58-9ed7-03a658b2d1e7",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

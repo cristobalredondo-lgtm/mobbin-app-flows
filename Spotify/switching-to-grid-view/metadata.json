@@ -1,0 +1,18 @@
+{
+ "flow_name": "Switching to grid view",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/09894e13-7528-4a38-ab27-f11de42e95fc",
+ "flow_id": "09894e13-7528-4a38-ab27-f11de42e95fc",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

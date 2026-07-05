@@ -1,0 +1,26 @@
+{
+ "flow_name": "Membership detail",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/acbbdd0c-d7dc-43e6-976e-4d688c14c3dd",
+ "flow_id": "acbbdd0c-d7dc-43e6-976e-4d688c14c3dd",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

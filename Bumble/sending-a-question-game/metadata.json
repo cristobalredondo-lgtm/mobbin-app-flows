@@ -1,0 +1,42 @@
+{
+ "flow_name": "Sending a question game",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/1ad16845-25ee-4e09-9ffd-4af5761ecaea",
+ "flow_id": "1ad16845-25ee-4e09-9ffd-4af5761ecaea",
+ "screen_count": 8,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  },
+  {
+   "position": 6,
+   "file": "06.webp"
+  },
+  {
+   "position": 7,
+   "file": "07.webp"
+  },
+  {
+   "position": 8,
+   "file": "08.webp"
+  }
+ ]
+}

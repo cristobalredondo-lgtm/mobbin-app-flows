@@ -1,0 +1,22 @@
+{
+ "flow_name": "Turning on subtitles",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/b5eb505e-1d3e-44f6-a6b3-b6a1d855290e",
+ "flow_id": "b5eb505e-1d3e-44f6-a6b3-b6a1d855290e",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

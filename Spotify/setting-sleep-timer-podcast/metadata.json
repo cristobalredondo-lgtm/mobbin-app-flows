@@ -1,0 +1,22 @@
+{
+ "flow_name": "Setting sleep timer (podcast)",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/2af27b02-8b25-4a69-8a4f-841aa77c8be2",
+ "flow_id": "2af27b02-8b25-4a69-8a4f-841aa77c8be2",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

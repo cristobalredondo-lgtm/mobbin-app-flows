@@ -1,0 +1,18 @@
+{
+ "flow_name": "Saved moments",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/d94131ba-85c7-4e31-bd4a-6571c68cc0c6",
+ "flow_id": "d94131ba-85c7-4e31-bd4a-6571c68cc0c6",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

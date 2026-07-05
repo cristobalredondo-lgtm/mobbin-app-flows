@@ -1,0 +1,22 @@
+{
+ "flow_name": "Rematching with a user",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/4970c2c8-c8ff-4453-9058-8a8a047c6cdc",
+ "flow_id": "4970c2c8-c8ff-4453-9058-8a8a047c6cdc",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

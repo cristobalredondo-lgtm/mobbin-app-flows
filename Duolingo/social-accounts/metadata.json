@@ -1,0 +1,18 @@
+{
+ "flow_name": "Social accounts",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/e9e1b7ce-529d-4f4d-b30e-584551e8b0fe",
+ "flow_id": "e9e1b7ce-529d-4f4d-b30e-584551e8b0fe",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

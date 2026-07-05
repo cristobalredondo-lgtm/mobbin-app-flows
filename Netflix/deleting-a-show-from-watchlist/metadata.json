@@ -1,0 +1,22 @@
+{
+ "flow_name": "Deleting a show from watchlist",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/93d0f668-fde1-45ca-83f2-545681f148ff",
+ "flow_id": "93d0f668-fde1-45ca-83f2-545681f148ff",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

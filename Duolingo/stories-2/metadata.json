@@ -1,0 +1,22 @@
+{
+ "flow_name": "Stories",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/416a1e46-c474-4168-bda4-8846cdffcaa1",
+ "flow_id": "416a1e46-c474-4168-bda4-8846cdffcaa1",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

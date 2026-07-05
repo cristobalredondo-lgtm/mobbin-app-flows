@@ -1,0 +1,26 @@
+{
+ "flow_name": "Selecting TV show season",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/dce674a1-4c0e-4578-8028-386475ffa400",
+ "flow_id": "dce674a1-4c0e-4578-8028-386475ffa400",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "flow_name": "Deleting downloads",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/ac181e6a-c093-45b5-a0a2-865c6456c104",
+ "flow_id": "ac181e6a-c093-45b5-a0a2-865c6456c104",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

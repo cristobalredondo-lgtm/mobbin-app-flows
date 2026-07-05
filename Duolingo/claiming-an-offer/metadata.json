@@ -1,0 +1,22 @@
+{
+ "flow_name": "Claiming an offer",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/4ec9d498-6bc4-429d-a274-e3d86061fd0c",
+ "flow_id": "4ec9d498-6bc4-429d-a274-e3d86061fd0c",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "flow_name": "Sending an audio message",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/8d7f7e74-1ae7-48bd-9f87-f31df6be0219",
+ "flow_id": "8d7f7e74-1ae7-48bd-9f87-f31df6be0219",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

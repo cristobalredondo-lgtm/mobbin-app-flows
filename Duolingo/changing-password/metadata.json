@@ -1,0 +1,26 @@
+{
+ "flow_name": "Changing password",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/ae8705f6-68d1-45e3-a2c1-a1d3bee0d2a3",
+ "flow_id": "ae8705f6-68d1-45e3-a2c1-a1d3bee0d2a3",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

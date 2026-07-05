@@ -1,0 +1,26 @@
+{
+ "flow_name": "Feed",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/c05ff062-a882-492f-932f-7757382c54da",
+ "flow_id": "c05ff062-a882-492f-932f-7757382c54da",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

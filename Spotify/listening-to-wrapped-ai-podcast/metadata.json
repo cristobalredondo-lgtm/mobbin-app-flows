@@ -1,0 +1,22 @@
+{
+ "flow_name": "Listening to Wrapped AI podcast",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/efc0fb93-ea1f-4eb4-a153-0553fb50bfc4",
+ "flow_id": "efc0fb93-ea1f-4eb4-a153-0553fb50bfc4",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

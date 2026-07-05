@@ -1,0 +1,18 @@
+{
+ "flow_name": "View song credits",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/0583c152-f9be-404f-b4da-528fb47408ab",
+ "flow_id": "0583c152-f9be-404f-b4da-528fb47408ab",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

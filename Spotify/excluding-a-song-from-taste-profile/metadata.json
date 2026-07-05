@@ -1,0 +1,22 @@
+{
+ "flow_name": "Excluding a song from taste profile",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/3a037d0f-825b-4811-bdfe-20f7171c3ba5",
+ "flow_id": "3a037d0f-825b-4811-bdfe-20f7171c3ba5",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

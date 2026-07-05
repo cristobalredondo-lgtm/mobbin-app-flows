@@ -1,0 +1,18 @@
+{
+ "flow_name": "Billing details",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/c96c4fed-adb3-40ef-852f-87e624db4adc",
+ "flow_id": "c96c4fed-adb3-40ef-852f-87e624db4adc",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

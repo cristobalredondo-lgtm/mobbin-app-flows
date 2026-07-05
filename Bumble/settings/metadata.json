@@ -1,0 +1,22 @@
+{
+ "flow_name": "Settings",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/45909c24-0ae4-4add-b508-c74690d67bbf",
+ "flow_id": "45909c24-0ae4-4add-b508-c74690d67bbf",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

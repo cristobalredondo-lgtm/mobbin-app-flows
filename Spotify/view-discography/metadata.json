@@ -1,0 +1,22 @@
+{
+ "flow_name": "View discography ",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/647278d9-8e08-4441-b0d6-57be581ba944",
+ "flow_id": "647278d9-8e08-4441-b0d6-57be581ba944",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

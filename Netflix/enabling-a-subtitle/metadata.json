@@ -1,0 +1,26 @@
+{
+ "flow_name": "Enabling a subtitle",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/cbaf4e7a-bde4-43ba-8602-65854893a6e4",
+ "flow_id": "cbaf4e7a-bde4-43ba-8602-65854893a6e4",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

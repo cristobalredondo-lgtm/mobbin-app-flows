@@ -1,0 +1,18 @@
+{
+ "flow_name": "Data saver settings",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/dead066d-495d-49f2-a278-43a572ac1c2d",
+ "flow_id": "dead066d-495d-49f2-a278-43a572ac1c2d",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

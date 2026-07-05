@@ -1,0 +1,26 @@
+{
+ "flow_name": "Everybody's watching",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/c87e35bf-bfc9-4081-b768-89ede9a18a0e",
+ "flow_id": "c87e35bf-bfc9-4081-b768-89ede9a18a0e",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

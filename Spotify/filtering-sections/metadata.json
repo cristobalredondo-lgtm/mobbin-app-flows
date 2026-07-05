@@ -1,0 +1,22 @@
+{
+ "flow_name": "Filtering sections",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/0fb75e98-55dd-4c86-bdb7-bb8522fcd7ad",
+ "flow_id": "0fb75e98-55dd-4c86-bdb7-bb8522fcd7ad",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

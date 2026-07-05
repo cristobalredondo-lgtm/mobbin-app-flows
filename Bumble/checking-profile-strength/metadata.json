@@ -1,0 +1,22 @@
+{
+ "flow_name": "Checking profile strength",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/c573b471-f411-46fe-8b9d-c1fbe72b546f",
+ "flow_id": "c573b471-f411-46fe-8b9d-c1fbe72b546f",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

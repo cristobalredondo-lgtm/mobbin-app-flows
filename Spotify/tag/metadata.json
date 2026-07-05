@@ -1,0 +1,18 @@
+{
+ "flow_name": "Tag",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/57a229de-0f07-4791-b770-26be3f6a2bcc",
+ "flow_id": "57a229de-0f07-4791-b770-26be3f6a2bcc",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

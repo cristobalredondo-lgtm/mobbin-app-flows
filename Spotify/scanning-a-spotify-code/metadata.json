@@ -1,0 +1,22 @@
+{
+ "flow_name": "Scanning a Spotify code",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/ab4c0443-1932-4ff2-bee2-1dd0f1daa413",
+ "flow_id": "ab4c0443-1932-4ff2-bee2-1dd0f1daa413",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

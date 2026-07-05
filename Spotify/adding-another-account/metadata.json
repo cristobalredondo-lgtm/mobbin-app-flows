@@ -1,0 +1,22 @@
+{
+ "flow_name": "Adding another account",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/11447927-733c-4592-af73-1e420d2f398a",
+ "flow_id": "11447927-733c-4592-af73-1e420d2f398a",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

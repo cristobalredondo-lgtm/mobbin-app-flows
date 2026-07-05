@@ -1,0 +1,18 @@
+{
+ "flow_name": "Recently played",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/690088d0-da9f-496d-88c4-49ba7d74deec",
+ "flow_id": "690088d0-da9f-496d-88c4-49ba7d74deec",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

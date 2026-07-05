@@ -1,0 +1,18 @@
+{
+ "flow_name": "Adding to your episodes",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/e15e3fb7-f1ff-4983-b6a8-fe01c94af1a5",
+ "flow_id": "e15e3fb7-f1ff-4983-b6a8-fe01c94af1a5",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

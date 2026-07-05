@@ -1,0 +1,26 @@
+{
+ "flow_name": "For you",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/17b68cdc-7433-4ad4-b4da-b49a677358c4",
+ "flow_id": "17b68cdc-7433-4ad4-b4da-b49a677358c4",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

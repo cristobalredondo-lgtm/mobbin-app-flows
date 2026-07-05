@@ -1,0 +1,22 @@
+{
+ "flow_name": "Deleting a playlist",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/4f7c3f82-5b94-4929-a4ec-1fb4b369c6c1",
+ "flow_id": "4f7c3f82-5b94-4929-a4ec-1fb4b369c6c1",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

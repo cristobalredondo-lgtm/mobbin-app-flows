@@ -1,0 +1,22 @@
+{
+ "flow_name": "Device detail",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/ccb1c635-1e6d-424a-9df6-73bfb451cecd",
+ "flow_id": "ccb1c635-1e6d-424a-9df6-73bfb451cecd",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

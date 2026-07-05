@@ -1,0 +1,18 @@
+{
+ "flow_name": "Choosing a section",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/d7572402-9ba4-4c27-a4c4-d506169ca681",
+ "flow_id": "d7572402-9ba4-4c27-a4c4-d506169ca681",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

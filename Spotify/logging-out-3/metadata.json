@@ -1,0 +1,22 @@
+{
+ "flow_name": "Logging out",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/1d8f5b5b-6912-4e03-843a-94c5215a5212",
+ "flow_id": "1d8f5b5b-6912-4e03-843a-94c5215a5212",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

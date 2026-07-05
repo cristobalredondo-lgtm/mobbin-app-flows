@@ -1,0 +1,18 @@
+{
+ "flow_name": "Benefits (queue)",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/14c97e30-51a9-420e-b468-61aca6e73141",
+ "flow_id": "14c97e30-51a9-420e-b468-61aca6e73141",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

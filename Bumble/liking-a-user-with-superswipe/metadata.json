@@ -1,0 +1,22 @@
+{
+ "flow_name": "Liking a user with SuperSwipe",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/094d91c9-48e7-48df-a377-dd406bf9a6a2",
+ "flow_id": "094d91c9-48e7-48df-a377-dd406bf9a6a2",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

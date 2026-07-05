@@ -1,0 +1,22 @@
+{
+ "flow_name": "Searching for a conversation",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/7a23ea37-43e5-4ad7-9fb8-2a6bfb0d63b6",
+ "flow_id": "7a23ea37-43e5-4ad7-9fb8-2a6bfb0d63b6",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

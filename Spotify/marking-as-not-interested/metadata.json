@@ -1,0 +1,22 @@
+{
+ "flow_name": "Marking as not interested",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/1f648c72-d0c5-49eb-b199-38d37d8c1ca9",
+ "flow_id": "1f648c72-d0c5-49eb-b199-38d37d8c1ca9",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

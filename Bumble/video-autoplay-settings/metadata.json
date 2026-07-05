@@ -1,0 +1,18 @@
+{
+ "flow_name": "Video autoplay settings",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/afe63169-10e6-4169-b85f-6cb4e209ec92",
+ "flow_id": "afe63169-10e6-4169-b85f-6cb4e209ec92",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

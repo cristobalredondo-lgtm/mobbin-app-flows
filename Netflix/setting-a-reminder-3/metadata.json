@@ -1,0 +1,18 @@
+{
+ "flow_name": "Setting a reminder",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/2e6e10d5-1d93-4950-b111-cd937749515a",
+ "flow_id": "2e6e10d5-1d93-4950-b111-cd937749515a",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

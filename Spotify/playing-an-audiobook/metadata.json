@@ -1,0 +1,22 @@
+{
+ "flow_name": "Playing an audiobook",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/ab7e31ab-100e-4a36-b132-bfbf3cd4cb4d",
+ "flow_id": "ab7e31ab-100e-4a36-b132-bfbf3cd4cb4d",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

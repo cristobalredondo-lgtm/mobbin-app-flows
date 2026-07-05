@@ -1,0 +1,22 @@
+{
+ "flow_name": "Sorting shows & movies",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/d8408d15-f04a-4125-9545-b6782d41124d",
+ "flow_id": "d8408d15-f04a-4125-9545-b6782d41124d",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

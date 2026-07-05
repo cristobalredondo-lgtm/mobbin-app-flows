@@ -1,0 +1,18 @@
+{
+ "flow_name": "View user photo",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/a67f9436-545a-4187-a0ea-bf7256521682",
+ "flow_id": "a67f9436-545a-4187-a0ea-bf7256521682",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

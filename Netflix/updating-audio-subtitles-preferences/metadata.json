@@ -1,0 +1,26 @@
+{
+ "flow_name": "Updating audio & subtitles preferences",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/7f0030bc-579a-4c66-a635-140768cb0319",
+ "flow_id": "7f0030bc-579a-4c66-a635-140768cb0319",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

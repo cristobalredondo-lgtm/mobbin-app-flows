@@ -1,0 +1,22 @@
+{
+ "flow_name": "Browse live events",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/ed7f34e5-c2b8-45bd-a7d9-4fcf0f7bea42",
+ "flow_id": "ed7f34e5-c2b8-45bd-a7d9-4fcf0f7bea42",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

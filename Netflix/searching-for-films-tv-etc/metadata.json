@@ -1,0 +1,30 @@
+{
+ "flow_name": "Searching for films & TV etc.",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/39e65bed-05de-4610-87b2-031d4fd6a16a",
+ "flow_id": "39e65bed-05de-4610-87b2-031d4fd6a16a",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "flow_name": "Words",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/3a9448e0-2fbe-4033-acef-3c5b58ce6b66",
+ "flow_id": "3a9448e0-2fbe-4033-acef-3c5b58ce6b66",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

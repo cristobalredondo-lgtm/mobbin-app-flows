@@ -1,0 +1,22 @@
+{
+ "flow_name": "Reordering a queue",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/eb0944b9-888a-48b2-bed6-917cc124394b",
+ "flow_id": "eb0944b9-888a-48b2-bed6-917cc124394b",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

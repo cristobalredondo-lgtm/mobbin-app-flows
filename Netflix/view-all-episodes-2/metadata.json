@@ -1,0 +1,30 @@
+{
+ "flow_name": "View all episodes",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/05b029fe-6818-4222-a5f9-cb22b391c862",
+ "flow_id": "05b029fe-6818-4222-a5f9-cb22b391c862",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

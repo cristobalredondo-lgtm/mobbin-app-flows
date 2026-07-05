@@ -1,0 +1,18 @@
+{
+ "flow_name": "Turning off unlimited hearts",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/bf50e558-acf4-4e90-9d4d-709a2dd4a277",
+ "flow_id": "bf50e558-acf4-4e90-9d4d-709a2dd4a277",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

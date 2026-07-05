@@ -1,0 +1,30 @@
+{
+ "flow_name": "Artist detail",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/38ad4b5f-2de7-43ff-9193-40bc14d8d641",
+ "flow_id": "38ad4b5f-2de7-43ff-9193-40bc14d8d641",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

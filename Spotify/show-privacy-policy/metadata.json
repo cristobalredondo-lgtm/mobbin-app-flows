@@ -1,0 +1,18 @@
+{
+ "flow_name": "Show privacy policy",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/8e223593-3fcc-4547-b766-3bee6693beda",
+ "flow_id": "8e223593-3fcc-4547-b766-3bee6693beda",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

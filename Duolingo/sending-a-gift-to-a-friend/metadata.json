@@ -1,0 +1,22 @@
+{
+ "flow_name": "Sending a gift to a friend",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/5950d8c0-53ca-4908-be90-1fe6543a6ffe",
+ "flow_id": "5950d8c0-53ca-4908-be90-1fe6543a6ffe",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

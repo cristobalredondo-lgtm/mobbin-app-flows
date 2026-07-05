@@ -1,0 +1,18 @@
+{
+ "flow_name": "Adding a playlist to Library",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/23dfc827-0dba-4c10-ad44-f46b9b05a236",
+ "flow_id": "23dfc827-0dba-4c10-ad44-f46b9b05a236",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "flow_name": "Removing a friend streak",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/cd00205e-e8f0-49a3-8521-5d9bc20d12ce",
+ "flow_id": "cd00205e-e8f0-49a3-8521-5d9bc20d12ce",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

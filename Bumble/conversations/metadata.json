@@ -1,0 +1,18 @@
+{
+ "flow_name": "Conversations",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/c6d15b8d-4941-44fd-948a-462d1f45cd71",
+ "flow_id": "c6d15b8d-4941-44fd-948a-462d1f45cd71",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

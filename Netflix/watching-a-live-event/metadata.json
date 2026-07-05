@@ -1,0 +1,26 @@
+{
+ "flow_name": "Watching a live event",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/a0d698a4-fb8d-41d3-83ab-a3b2f17ef6c3",
+ "flow_id": "a0d698a4-fb8d-41d3-83ab-a3b2f17ef6c3",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

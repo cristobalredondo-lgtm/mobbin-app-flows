@@ -1,0 +1,22 @@
+{
+ "flow_name": "View top songs ",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/5778aaa5-5dba-4bfb-be5f-9f19e85e9b1b",
+ "flow_id": "5778aaa5-5dba-4bfb-be5f-9f19e85e9b1b",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "flow_name": "Top 10",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/ca3918f0-9f79-49b6-a97a-28799d7b2b3c",
+ "flow_id": "ca3918f0-9f79-49b6-a97a-28799d7b2b3c",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

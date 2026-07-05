@@ -1,0 +1,18 @@
+{
+ "flow_name": "Topic detail",
+ "app": "Duolingo",
+ "mobbin_url": "https://mobbin.com/flows/492fca09-f9f3-4398-a73b-9244c36b929a",
+ "flow_id": "492fca09-f9f3-4398-a73b-9244c36b929a",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

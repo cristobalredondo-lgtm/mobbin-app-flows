@@ -1,0 +1,18 @@
+{
+ "flow_name": "Manage subscription",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/e3b89772-2738-4651-8e28-c49d33b109e7",
+ "flow_id": "e3b89772-2738-4651-8e28-c49d33b109e7",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

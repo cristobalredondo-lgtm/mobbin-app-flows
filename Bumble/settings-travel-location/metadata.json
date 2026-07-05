@@ -1,0 +1,26 @@
+{
+ "flow_name": "Settings travel location",
+ "app": "Bumble",
+ "mobbin_url": "https://mobbin.com/flows/f1d2955e-7d5d-43c6-955b-60e1ffe50964",
+ "flow_id": "f1d2955e-7d5d-43c6-955b-60e1ffe50964",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

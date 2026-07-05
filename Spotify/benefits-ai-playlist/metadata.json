@@ -1,0 +1,18 @@
+{
+ "flow_name": "Benefits (AI Playlist)",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/11c055a3-5ef1-4ee2-aa0b-92c4b5c7cf6e",
+ "flow_id": "11c055a3-5ef1-4ee2-aa0b-92c4b5c7cf6e",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

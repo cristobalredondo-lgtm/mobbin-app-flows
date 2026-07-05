@@ -1,0 +1,26 @@
+{
+ "flow_name": "Adding a song to playlist (song)",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/923e0911-e684-4233-b444-606afd4b2f99",
+ "flow_id": "923e0911-e684-4233-b444-606afd4b2f99",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

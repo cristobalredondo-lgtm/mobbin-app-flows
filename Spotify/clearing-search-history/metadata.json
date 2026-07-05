@@ -1,0 +1,22 @@
+{
+ "flow_name": "Clearing search history",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/f4ab57c2-1ca0-4ca5-84c7-6f85e8eaa886",
+ "flow_id": "f4ab57c2-1ca0-4ca5-84c7-6f85e8eaa886",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

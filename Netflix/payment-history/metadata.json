@@ -1,0 +1,18 @@
+{
+ "flow_name": "Payment history",
+ "app": "Netflix",
+ "mobbin_url": "https://mobbin.com/flows/e1b9543b-ded1-45fa-ad64-f69a2c591d4e",
+ "flow_id": "e1b9543b-ded1-45fa-ad64-f69a2c591d4e",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

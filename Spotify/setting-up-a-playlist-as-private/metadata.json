@@ -1,0 +1,22 @@
+{
+ "flow_name": "Setting up a playlist as private",
+ "app": "Spotify",
+ "mobbin_url": "https://mobbin.com/flows/d89d8bc3-2c34-4086-86d8-1849886f8316",
+ "flow_id": "d89d8bc3-2c34-4086-86d8-1849886f8316",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}
