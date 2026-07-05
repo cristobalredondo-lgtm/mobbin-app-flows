@@ -1,0 +1,21 @@
+{
+ "flow_name": "Replying to a comment",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/ce86dacc-3094-4b2f-8395-0cac80742488",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

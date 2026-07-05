@@ -1,0 +1,25 @@
+{
+ "flow_name": "Adding an image to card",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/068eb73c-99b7-4dd5-bda9-90652fd2d873",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

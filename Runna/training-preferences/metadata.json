@@ -1,0 +1,17 @@
+{
+ "flow_name": "Training preferences",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/b783c350-b914-4ca5-97b9-6b4b7fd699ca",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

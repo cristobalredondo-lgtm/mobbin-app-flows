@@ -1,0 +1,17 @@
+{
+ "flow_name": "View goals",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/f4394e98-5502-44b7-982d-8057c236f265",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "flow_name": "Top",
+ "app": "Yuka",
+ "mobbin_url": "https://mobbin.com/flows/20ef24a2-b18e-4808-b4f6-1a796423754f",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

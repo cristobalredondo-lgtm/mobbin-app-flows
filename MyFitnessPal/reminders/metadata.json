@@ -1,0 +1,17 @@
+{
+ "flow_name": "Reminders",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/9853a17d-f13c-4e15-baef-afe47a56adc2",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

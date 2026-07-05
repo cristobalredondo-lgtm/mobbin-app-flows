@@ -1,0 +1,21 @@
+{
+ "flow_name": "Changing workout preferences",
+ "app": "Tempo",
+ "mobbin_url": "https://mobbin.com/flows/c1c5c353-6da4-468c-985f-96fa695cb2d6",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

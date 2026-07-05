@@ -1,0 +1,21 @@
+{
+ "flow_name": "Switching views",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/e216d8bd-537c-4f75-903c-fd9ff3af7866",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

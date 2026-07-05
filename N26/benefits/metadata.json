@@ -1,0 +1,29 @@
+{
+ "flow_name": "Benefits",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/eea869b7-1d81-4c19-ac3e-a68b513c421d",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

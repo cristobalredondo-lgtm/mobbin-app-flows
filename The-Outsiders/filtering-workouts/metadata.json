@@ -1,0 +1,25 @@
+{
+ "flow_name": "Filtering workouts",
+ "app": "The Outsiders",
+ "mobbin_url": "https://mobbin.com/flows/605d93d1-f6ec-47ca-9b05-6b508809ec58",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

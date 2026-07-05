@@ -1,0 +1,17 @@
+{
+ "flow_name": "Change confirmation PIN",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/c053640b-1dbe-46f5-8c8a-7e35310439fc",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

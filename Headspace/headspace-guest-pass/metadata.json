@@ -1,0 +1,17 @@
+{
+ "flow_name": "Headspace Guest Pass",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/a6365afa-e03b-455f-9850-9a14c4cf1597",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

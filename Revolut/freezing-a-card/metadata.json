@@ -1,0 +1,17 @@
+{
+ "flow_name": "Freezing a card",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/5bd6d5de-9299-4d49-a8ab-72bbdfcaa5bc",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

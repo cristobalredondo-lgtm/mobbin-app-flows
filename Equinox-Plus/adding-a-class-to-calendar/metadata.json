@@ -1,0 +1,25 @@
+{
+ "flow_name": "Adding a class to calendar",
+ "app": "Equinox+",
+ "mobbin_url": "https://mobbin.com/flows/714c1f0c-1bd0-4d8e-92bf-3b4bcdfb3cf9",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

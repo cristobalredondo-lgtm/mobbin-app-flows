@@ -1,0 +1,13 @@
+{
+ "flow_name": "Widgets",
+ "app": "Apple Health",
+ "mobbin_url": "https://mobbin.com/flows/0131afb2-bb76-4633-85c3-3dff9b0ed260",
+ "screen_count": 1,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  }
+ ]
+}

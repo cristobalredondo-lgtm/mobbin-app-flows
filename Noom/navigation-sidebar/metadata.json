@@ -1,0 +1,17 @@
+{
+ "flow_name": "Navigation sidebar",
+ "app": "Noom",
+ "mobbin_url": "https://mobbin.com/flows/7b3bdcc2-5d7b-4cc0-a457-71eb5ba71138",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

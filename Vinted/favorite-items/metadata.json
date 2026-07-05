@@ -1,0 +1,17 @@
+{
+ "flow_name": "Favorite items",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/e9849cea-65cd-4520-a7c7-efb6746ca4f4",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

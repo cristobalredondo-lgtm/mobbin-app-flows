@@ -1,0 +1,25 @@
+{
+ "flow_name": "Requesting to delete account and data",
+ "app": "Glovo",
+ "mobbin_url": "https://mobbin.com/flows/a29e7c9c-7b09-4178-9b9a-3d664d93da24",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

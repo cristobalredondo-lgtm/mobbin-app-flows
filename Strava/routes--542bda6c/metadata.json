@@ -1,0 +1,13 @@
+{
+ "flow_name": "Routes",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/542bda6c-be88-47e1-bb1e-a01d07756b04",
+ "screen_count": 1,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  }
+ ]
+}

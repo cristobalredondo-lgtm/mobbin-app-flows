@@ -1,0 +1,17 @@
+{
+ "flow_name": "Report a user",
+ "app": "Any Distance",
+ "mobbin_url": "https://mobbin.com/flows/b4d716bb-6679-4c4d-90d7-ee40715a1ae4",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

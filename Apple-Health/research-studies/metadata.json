@@ -1,0 +1,17 @@
+{
+ "flow_name": "Research studies",
+ "app": "Apple Health",
+ "mobbin_url": "https://mobbin.com/flows/f20809ac-b2e3-4051-b197-a4147703009e",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

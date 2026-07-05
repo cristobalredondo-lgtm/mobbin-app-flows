@@ -1,0 +1,17 @@
+{
+ "flow_name": "Sharing a collectible",
+ "app": "Any Distance",
+ "mobbin_url": "https://mobbin.com/flows/b07960b3-0375-49df-97aa-a5f6a85e6051",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

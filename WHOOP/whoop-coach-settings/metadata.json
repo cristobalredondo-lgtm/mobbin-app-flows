@@ -1,0 +1,17 @@
+{
+ "flow_name": "WHOOP Coach settings",
+ "app": "WHOOP",
+ "mobbin_url": "https://mobbin.com/flows/0e523f61-77d9-4908-93ef-fe90c4e5611e",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

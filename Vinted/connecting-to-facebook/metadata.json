@@ -1,0 +1,17 @@
+{
+ "flow_name": "Connecting to Facebook",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/372b89fd-efdb-4824-9af4-3dfbdef762fc",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

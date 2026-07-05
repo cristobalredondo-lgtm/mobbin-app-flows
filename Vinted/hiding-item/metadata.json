@@ -1,0 +1,17 @@
+{
+ "flow_name": "Hiding item",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/4265ec72-c86d-498d-a3aa-bbc454793812",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

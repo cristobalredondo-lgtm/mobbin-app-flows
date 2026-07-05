@@ -1,0 +1,25 @@
+{
+ "flow_name": "Switching to week view",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/c47cb219-0f56-42e2-9b5d-9b79eb2b26e6",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

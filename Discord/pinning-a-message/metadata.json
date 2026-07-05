@@ -1,0 +1,21 @@
+{
+ "flow_name": "Pinning a message",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/1d56f182-a2b3-477c-95af-eb4519cc22e1",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

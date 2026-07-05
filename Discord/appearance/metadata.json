@@ -1,0 +1,17 @@
+{
+ "flow_name": "Appearance",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/420125bd-02bf-408b-b064-427e188643a2",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Invite friends",
+ "app": "Runbuds",
+ "mobbin_url": "https://mobbin.com/flows/f193a218-ed65-4507-8a87-5fb1fe7cc115",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

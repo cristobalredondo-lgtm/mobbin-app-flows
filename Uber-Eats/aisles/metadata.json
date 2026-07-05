@@ -1,0 +1,21 @@
+{
+ "flow_name": "Aisles",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/28c2a659-2288-4daf-8f52-a766b621a91c",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

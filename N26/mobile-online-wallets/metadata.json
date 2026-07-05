@@ -1,0 +1,17 @@
+{
+ "flow_name": "Mobile & online wallets",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/f8c5445f-ef2a-4e89-9ced-b2e5ccbf8a72",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Send money",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/b5d326b0-85e5-46f4-89de-76233eca40bf",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

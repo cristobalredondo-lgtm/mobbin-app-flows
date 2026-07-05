@@ -1,0 +1,29 @@
+{
+ "flow_name": "Subscribing to Nitro",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/e13527a4-65c8-4249-b7bb-317919cea434",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

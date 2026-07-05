@@ -1,0 +1,17 @@
+{
+ "flow_name": "Training disruption",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/3ae27f1d-9ca2-4c9b-ba2a-5df13af13e5d",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "flow_name": "Editing a sleep schedule",
+ "app": "Apple Health",
+ "mobbin_url": "https://mobbin.com/flows/ac8a7bf6-a7f3-42e0-9149-1c5b2d3f9249",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Privacy policy",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/8588e103-5336-498d-8499-ad4025ba3ffa",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

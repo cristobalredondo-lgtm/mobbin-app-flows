@@ -1,0 +1,29 @@
+{
+ "flow_name": "Adding a promo code",
+ "app": "Glovo",
+ "mobbin_url": "https://mobbin.com/flows/c9590585-7aee-4feb-b0d6-d8c693498a19",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

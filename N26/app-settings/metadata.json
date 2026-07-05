@@ -1,0 +1,17 @@
+{
+ "flow_name": "App settings",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/c0e9d7b9-4f73-4b7d-9ce8-a0f28fd05d49",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

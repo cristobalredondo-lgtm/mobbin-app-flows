@@ -1,0 +1,17 @@
+{
+ "flow_name": "Filtering items",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/5b413c35-21ac-4525-9039-6ee41d1c8963",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Syncing with Apple Fitness",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/2e904085-a748-4fc4-9f81-b71cfdf02754",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

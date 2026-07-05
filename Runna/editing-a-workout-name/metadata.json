@@ -1,0 +1,25 @@
+{
+ "flow_name": "Editing a workout name",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/a439daa4-7de0-4c61-8aa7-e966323959eb",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

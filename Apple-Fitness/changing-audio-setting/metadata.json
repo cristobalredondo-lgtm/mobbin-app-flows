@@ -1,0 +1,25 @@
+{
+ "flow_name": "Changing audio setting",
+ "app": "Apple Fitness",
+ "mobbin_url": "https://mobbin.com/flows/68ce7eba-d3ee-4197-b016-53e7a5e8759a",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

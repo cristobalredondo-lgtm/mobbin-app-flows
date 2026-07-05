@@ -1,0 +1,21 @@
+{
+ "flow_name": "Editing audio mix",
+ "app": "Peloton",
+ "mobbin_url": "https://mobbin.com/flows/dbc3de1a-04bc-44e9-9c5d-5ffbac896872",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

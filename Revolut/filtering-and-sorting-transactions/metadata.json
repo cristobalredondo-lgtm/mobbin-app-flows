@@ -1,0 +1,21 @@
+{
+ "flow_name": "Filtering and sorting transactions",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/668d7fd1-d11f-43d7-98d0-ac876add31fe",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Words",
+ "app": "Headway",
+ "mobbin_url": "https://mobbin.com/flows/df5c0ac3-9618-47e0-a352-1a9218b67d21",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

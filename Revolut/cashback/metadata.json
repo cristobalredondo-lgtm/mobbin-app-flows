@@ -1,0 +1,21 @@
+{
+ "flow_name": "Cashback",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/09360c5c-92f1-4010-bb1f-06826ba1dfef",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

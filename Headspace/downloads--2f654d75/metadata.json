@@ -1,0 +1,17 @@
+{
+ "flow_name": "Downloads",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/2f654d75-a551-46bd-a0bd-d1724fa42248",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Profile settings",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/5d831b78-8cc0-46b0-86fb-b00aa0ac17ec",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Searching classes",
+ "app": "Tempo",
+ "mobbin_url": "https://mobbin.com/flows/a55969f8-73bb-4891-98eb-07e6c9f15fe9",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

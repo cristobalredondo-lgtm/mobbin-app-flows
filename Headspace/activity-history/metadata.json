@@ -1,0 +1,17 @@
+{
+ "flow_name": "Activity history",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/820b2df9-73a3-4b48-ba2c-eaade2d9b1b0",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

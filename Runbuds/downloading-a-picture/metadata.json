@@ -1,0 +1,17 @@
+{
+ "flow_name": "Downloading a picture",
+ "app": "Runbuds",
+ "mobbin_url": "https://mobbin.com/flows/669d848d-2c16-455b-85cb-7991ac43006f",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

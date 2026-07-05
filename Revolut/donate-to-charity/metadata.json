@@ -1,0 +1,25 @@
+{
+ "flow_name": "Donate to charity",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/69c53523-f751-406c-abdd-c05ebf39e1c1",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

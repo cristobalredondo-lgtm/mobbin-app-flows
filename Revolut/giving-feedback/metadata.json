@@ -1,0 +1,29 @@
+{
+ "flow_name": "Giving feedback",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/5d6b47d6-e827-409d-97a7-5607ce0f5502",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

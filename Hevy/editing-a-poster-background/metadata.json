@@ -1,0 +1,25 @@
+{
+ "flow_name": "Editing a poster background",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/736661c8-9891-4924-a5df-82ae41a73434",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

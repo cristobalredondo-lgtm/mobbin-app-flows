@@ -1,0 +1,21 @@
+{
+ "flow_name": "Settings",
+ "app": "Runbuds",
+ "mobbin_url": "https://mobbin.com/flows/8b2dca0d-842a-4c98-a0d1-551a8de3f2f4",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

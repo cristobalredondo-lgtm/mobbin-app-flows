@@ -1,0 +1,17 @@
+{
+ "flow_name": "Downloading a summary",
+ "app": "Headway",
+ "mobbin_url": "https://mobbin.com/flows/b03cf3a9-5a36-49af-b8ff-dd21afa5c7f3",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

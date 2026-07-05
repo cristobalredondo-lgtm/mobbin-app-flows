@@ -1,0 +1,21 @@
+{
+ "flow_name": "Cycle tracking options",
+ "app": "Apple Health",
+ "mobbin_url": "https://mobbin.com/flows/31e2e4ec-b308-47c6-b29f-5b3b66c3d088",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Rating an article",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/4798679a-284d-4dd8-9b1c-9e4173c4f2eb",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

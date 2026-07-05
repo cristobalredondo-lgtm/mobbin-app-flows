@@ -1,0 +1,17 @@
+{
+ "flow_name": "Group transaction history",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/9535cd2b-7dff-4a2f-b451-0671b1f51e79",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

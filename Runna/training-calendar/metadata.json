@@ -1,0 +1,21 @@
+{
+ "flow_name": "Training calendar",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/b01008f1-a14c-41ef-a8c2-ffe199afa9f4",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

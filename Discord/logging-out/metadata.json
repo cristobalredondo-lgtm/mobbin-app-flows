@@ -1,0 +1,21 @@
+{
+ "flow_name": "Logging out",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/43aa0a90-472d-441f-8e25-d0cbecd78d19",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

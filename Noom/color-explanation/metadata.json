@@ -1,0 +1,17 @@
+{
+ "flow_name": "Color explanation",
+ "app": "Noom",
+ "mobbin_url": "https://mobbin.com/flows/a7e28062-1114-4740-be63-3dc9b16bbc97",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

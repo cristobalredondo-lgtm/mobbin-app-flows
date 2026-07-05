@@ -1,0 +1,21 @@
+{
+ "flow_name": "Changing date",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/a81f1b76-6eae-4e50-9cab-abc7c70c5b84",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

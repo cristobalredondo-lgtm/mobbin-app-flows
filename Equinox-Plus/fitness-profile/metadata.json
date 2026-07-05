@@ -1,0 +1,17 @@
+{
+ "flow_name": "Fitness profile",
+ "app": "Equinox+",
+ "mobbin_url": "https://mobbin.com/flows/e83add53-d5b2-40a0-bf8f-d4883d6ceb3b",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

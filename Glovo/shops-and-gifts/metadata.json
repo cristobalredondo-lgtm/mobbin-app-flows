@@ -1,0 +1,21 @@
+{
+ "flow_name": "Shops and gifts",
+ "app": "Glovo",
+ "mobbin_url": "https://mobbin.com/flows/c763598c-bfe3-43db-911b-82c782376376",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

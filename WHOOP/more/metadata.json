@@ -1,0 +1,21 @@
+{
+ "flow_name": "More",
+ "app": "WHOOP",
+ "mobbin_url": "https://mobbin.com/flows/74613f62-d14f-42c6-8800-b4c0d1837b61",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

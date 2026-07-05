@@ -1,0 +1,21 @@
+{
+ "flow_name": "Turning on activity trends",
+ "app": "Apple Fitness",
+ "mobbin_url": "https://mobbin.com/flows/4a3bb5a9-da86-4d0d-9b41-771b462e23a7",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

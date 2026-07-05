@@ -1,0 +1,21 @@
+{
+ "flow_name": "Factors",
+ "app": "Apple Health",
+ "mobbin_url": "https://mobbin.com/flows/c5ae8fde-45b9-44e2-847a-39fbd009bb6c",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

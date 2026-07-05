@@ -1,0 +1,21 @@
+{
+ "flow_name": "Editing units of measure",
+ "app": "Apple Fitness",
+ "mobbin_url": "https://mobbin.com/flows/f814623c-eddd-4d20-bd58-3de69ac28e45",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

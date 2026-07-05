@@ -1,0 +1,17 @@
+{
+ "flow_name": "Adding a course to favorites",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/a76f4fab-cf80-4fe2-a1ca-00f947b5449a",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

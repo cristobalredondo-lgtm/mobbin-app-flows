@@ -1,0 +1,25 @@
+{
+ "flow_name": "Changing store location",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/e046fae3-162d-4beb-8cd4-84775fb2cfef",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

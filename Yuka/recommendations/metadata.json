@@ -1,0 +1,17 @@
+{
+ "flow_name": "Recommendations",
+ "app": "Yuka",
+ "mobbin_url": "https://mobbin.com/flows/81178984-ddd0-4531-853f-16dc6f94e000",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

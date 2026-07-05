@@ -1,0 +1,33 @@
+{
+  "flow_name": "Onboarding",
+  "mobbin_url": "https://mobbin.com/flows/1689d6d5-e245-4369-9dae-320bd863136b",
+  "screen_count": 25,
+  "complete": true,
+  "screens": [
+    {"position":1,"screen_id":"11e0ad62","image_url":"AA21ea09","file":"01.webp"},
+    {"position":2,"screen_id":"b3489224","image_url":"ZJaK4AQH","file":"02.webp"},
+    {"position":3,"screen_id":"5e60ce7d","image_url":"1vC9AY9V","file":"03.webp"},
+    {"position":4,"screen_id":"76e8b99e","image_url":"NRIxYYIQ","file":"04.webp"},
+    {"position":5,"screen_id":"c3ab7395","image_url":"rFc0r0IU","file":"05.webp"},
+    {"position":6,"screen_id":"a1c191c8","image_url":"UIdTOI1i","file":"06.webp"},
+    {"position":7,"screen_id":"f3b51c2d","image_url":"lgwt1IZg","file":"07.webp"},
+    {"position":8,"screen_id":"930961a7","image_url":"hihsoxPl","file":"08.webp"},
+    {"position":9,"screen_id":"baeaf3b0","image_url":"hdUOxMMy","file":"09.webp"},
+    {"position":10,"screen_id":"8f81deb4","image_url":"g39BHPT3","file":"10.webp"},
+    {"position":11,"screen_id":"da1d4a9b","image_url":"ZDiPd2mo","file":"11.webp"},
+    {"position":12,"screen_id":"8933a34e","image_url":"xGyjI5K8","file":"12.webp"},
+    {"position":13,"screen_id":"528a4d09","image_url":"6lbu90Ui","file":"13.webp"},
+    {"position":14,"screen_id":"be2f4e91","image_url":"H4ihQMnW","file":"14.webp"},
+    {"position":15,"screen_id":"b5165799","image_url":"IbHgcBpZ","file":"15.webp"},
+    {"position":16,"screen_id":"60ef22fa","image_url":"rTIzAx6d","file":"16.webp"},
+    {"position":17,"screen_id":"77c634b5","image_url":"Totw7DAR","file":"17.webp"},
+    {"position":18,"screen_id":"bfa37870","image_url":"2dLziwjE","file":"18.webp"},
+    {"position":19,"screen_id":"0e27688c","image_url":"A6VdYW2f","file":"19.webp"},
+    {"position":20,"screen_id":"60345c9d","image_url":"zovaoXX4","file":"20.webp"},
+    {"position":21,"screen_id":"87ea4b0b","image_url":"4COHDkFk","file":"21.webp"},
+    {"position":22,"screen_id":"9d8b8303","image_url":"E6IAFWaL","file":"22.webp"},
+    {"position":23,"screen_id":"45d278b1","image_url":"IlZ2IblM","file":"23.webp"},
+    {"position":24,"screen_id":"004d1920","image_url":"7wcb6kij","file":"24.webp"},
+    {"position":25,"screen_id":"c1772274","image_url":"mU6LLWZ7","file":"25.webp"}
+  ]
+}

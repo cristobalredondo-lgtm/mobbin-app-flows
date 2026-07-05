@@ -1,0 +1,17 @@
+{
+ "flow_name": "Manage spaces",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/2061e4c3-e451-48f9-9501-fa4c2cb0126f",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Connection status",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/5aad6ce9-fbd4-4a71-9ee2-b80f34668f17",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

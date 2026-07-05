@@ -1,0 +1,17 @@
+{
+ "flow_name": "View saved insights",
+ "app": "Headway",
+ "mobbin_url": "https://mobbin.com/flows/3bad77d2-670f-4951-9b91-22e25a857fad",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

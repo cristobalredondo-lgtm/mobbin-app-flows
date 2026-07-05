@@ -1,0 +1,17 @@
+{
+ "flow_name": "Ending a call",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/3da42385-7e0c-4592-ad86-11f56cb12134",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "flow_name": "Limits",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/36fb24f3-70aa-4772-9c0f-e664f5ae5e3d",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

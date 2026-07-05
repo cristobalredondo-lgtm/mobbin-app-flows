@@ -1,0 +1,21 @@
+{
+ "flow_name": "Notification",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/8f2c8fb0-240e-4da5-b642-36397a9d0ed1",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

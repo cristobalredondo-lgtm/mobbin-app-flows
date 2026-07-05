@@ -1,0 +1,17 @@
+{
+ "flow_name": "Help center",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/9b795a0e-8bd3-4aa6-973d-413de49a6be4",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

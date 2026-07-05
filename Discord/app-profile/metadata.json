@@ -1,0 +1,21 @@
+{
+ "flow_name": "App profile",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/faba4ca1-fcf4-411e-aaaf-afc9c805dd63",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

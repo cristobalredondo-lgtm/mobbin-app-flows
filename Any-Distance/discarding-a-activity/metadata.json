@@ -1,0 +1,25 @@
+{
+ "flow_name": "Discarding a activity",
+ "app": "Any Distance",
+ "mobbin_url": "https://mobbin.com/flows/d5eebfce-ecbf-4e85-abd4-a7df2fffbe04",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

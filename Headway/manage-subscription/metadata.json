@@ -1,0 +1,17 @@
+{
+ "flow_name": "Manage subscription",
+ "app": "Headway",
+ "mobbin_url": "https://mobbin.com/flows/c29a389c-0ad6-46c7-b9b2-325a009fb3f1",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

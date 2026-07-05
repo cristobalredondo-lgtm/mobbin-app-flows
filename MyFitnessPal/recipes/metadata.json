@@ -1,0 +1,21 @@
+{
+ "flow_name": "Recipes",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/94f6587e-5760-48cf-829d-744f6cf5f277",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

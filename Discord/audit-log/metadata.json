@@ -1,0 +1,17 @@
+{
+ "flow_name": "Audit log",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/cd9e6fd7-fe6e-4545-a153-3b1338ab5773",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

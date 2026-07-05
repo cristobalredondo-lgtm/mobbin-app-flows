@@ -1,0 +1,29 @@
+{
+ "flow_name": "Creating post",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/60fcd01a-19bb-4d76-a560-82192ff0aa8b",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Dropoff information",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/c236c53e-1be5-4712-821d-17b39e903a71",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

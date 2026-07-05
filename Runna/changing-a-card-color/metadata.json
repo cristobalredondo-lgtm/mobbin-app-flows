@@ -1,0 +1,17 @@
+{
+ "flow_name": "Changing a card color",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/9602fe26-8706-4bba-96e8-c56b3abadb02",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Price alerts",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/fbf0612e-de46-4b82-942c-70dde5c00f7e",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

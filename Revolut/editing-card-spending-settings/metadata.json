@@ -1,0 +1,29 @@
+{
+ "flow_name": "Editing card spending settings",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/8788007b-e827-460c-8587-9e548a7d4496",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

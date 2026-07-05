@@ -1,0 +1,17 @@
+{
+ "flow_name": "Skipping a workout",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/afde12e7-37f4-44d0-b89f-ea745493f48c",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

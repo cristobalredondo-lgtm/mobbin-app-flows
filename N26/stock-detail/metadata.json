@@ -1,0 +1,33 @@
+{
+ "flow_name": "Stock detail",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/4d71cb3e-a384-46d5-80ab-02182ed4dec1",
+ "screen_count": 6,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  },
+  {
+   "position": 6,
+   "file": "06.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Deleting a routine",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/5cde1bed-5d3a-4906-b42e-4f78d054ca47",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

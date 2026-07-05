@@ -1,0 +1,21 @@
+{
+ "flow_name": "Logging out",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/210b4eff-95d2-40c3-b137-afb6ad4b7c7a",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

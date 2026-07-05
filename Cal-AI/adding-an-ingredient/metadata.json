@@ -1,0 +1,29 @@
+{
+ "flow_name": "Adding an ingredient",
+ "app": "Cal AI",
+ "mobbin_url": "https://mobbin.com/flows/b8ebbf83-6d70-49ff-a4ea-0711675be40b",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

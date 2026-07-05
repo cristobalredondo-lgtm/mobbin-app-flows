@@ -1,0 +1,25 @@
+{
+ "flow_name": "Step count",
+ "app": "Apple Fitness",
+ "mobbin_url": "https://mobbin.com/flows/522e29cd-0280-4e5e-9289-77702aa2b286",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

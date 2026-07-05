@@ -1,0 +1,17 @@
+{
+ "flow_name": "Pausing workout timer",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/d670ee07-0b26-48c1-89c9-723fcf216ec4",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

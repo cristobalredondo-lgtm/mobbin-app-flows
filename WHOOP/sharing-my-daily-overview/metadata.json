@@ -1,0 +1,17 @@
+{
+ "flow_name": "Sharing my daily overview",
+ "app": "WHOOP",
+ "mobbin_url": "https://mobbin.com/flows/3b7f228e-f2ef-4127-bb33-e6fc30186285",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

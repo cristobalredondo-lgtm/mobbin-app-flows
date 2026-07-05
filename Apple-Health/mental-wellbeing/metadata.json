@@ -1,0 +1,21 @@
+{
+ "flow_name": "Mental wellbeing",
+ "app": "Apple Health",
+ "mobbin_url": "https://mobbin.com/flows/5ba3146e-3223-4c32-b471-edebc67decf5",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

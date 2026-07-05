@@ -1,0 +1,29 @@
+{
+ "flow_name": "Logging in (another account)",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/0623c730-7424-4d62-8fc7-31e34e5278bd",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

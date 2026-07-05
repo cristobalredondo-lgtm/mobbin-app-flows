@@ -1,0 +1,29 @@
+{
+ "flow_name": "Subscription overview",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/49d6237f-85bb-4f64-862f-9faec64aa171",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

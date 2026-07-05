@@ -1,0 +1,21 @@
+{
+ "flow_name": "Downloading a meditation",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/c56ffd73-80af-49ee-a9eb-25237cd73e9c",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

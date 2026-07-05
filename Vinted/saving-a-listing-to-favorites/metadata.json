@@ -1,0 +1,17 @@
+{
+ "flow_name": "Saving a listing to favorites",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/058cbbfb-3c98-4ef3-9a23-c26cb36e113f",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

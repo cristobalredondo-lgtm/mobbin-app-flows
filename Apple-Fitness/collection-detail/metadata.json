@@ -1,0 +1,21 @@
+{
+ "flow_name": "Collection detail",
+ "app": "Apple Fitness",
+ "mobbin_url": "https://mobbin.com/flows/a3554232-4cc9-431a-82dd-d7bcde46bf89",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

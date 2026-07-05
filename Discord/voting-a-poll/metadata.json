@@ -1,0 +1,21 @@
+{
+ "flow_name": "Voting a poll",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/1ef19e3d-2ab7-4ba1-b4dd-e8ef47d2c986",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

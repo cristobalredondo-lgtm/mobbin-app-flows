@@ -1,0 +1,17 @@
+{
+ "flow_name": "Clearing filters",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/bdcebd9e-1c78-4fd7-9856-cd0b2a8a2df9",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

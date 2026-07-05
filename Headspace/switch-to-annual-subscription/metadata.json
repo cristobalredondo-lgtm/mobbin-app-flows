@@ -1,0 +1,17 @@
+{
+ "flow_name": "Switch to annual subscription",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/409d56a8-075e-4815-9ccb-4c509af47b3d",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

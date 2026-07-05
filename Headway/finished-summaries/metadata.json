@@ -1,0 +1,17 @@
+{
+ "flow_name": "Finished summaries",
+ "app": "Headway",
+ "mobbin_url": "https://mobbin.com/flows/6680bc82-5e93-4863-9588-2f4554654c40",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

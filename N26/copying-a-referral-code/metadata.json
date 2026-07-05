@@ -1,0 +1,17 @@
+{
+ "flow_name": "Copying a referral code",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/36a0a43a-17ee-406f-8ff5-20d594e203b6",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

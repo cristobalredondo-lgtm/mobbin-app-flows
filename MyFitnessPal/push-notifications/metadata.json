@@ -1,0 +1,17 @@
+{
+ "flow_name": "Push notifications",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/189bf30d-8191-4e9e-a7f3-8348f3333f74",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

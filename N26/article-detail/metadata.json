@@ -1,0 +1,21 @@
+{
+ "flow_name": "Article detail",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/541afe21-3ed3-4187-b872-27837944a1ec",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

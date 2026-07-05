@@ -1,0 +1,17 @@
+{
+ "flow_name": "Liking a meditation",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/2b789eca-3dd0-4c50-b146-ac675e1f5abb",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

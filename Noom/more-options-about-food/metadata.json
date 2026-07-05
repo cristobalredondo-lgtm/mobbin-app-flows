@@ -1,0 +1,17 @@
+{
+ "flow_name": "More options about food",
+ "app": "Noom",
+ "mobbin_url": "https://mobbin.com/flows/2bf287d6-7cc4-4636-b370-7e49a17ae695",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

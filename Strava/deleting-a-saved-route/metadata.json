@@ -1,0 +1,25 @@
+{
+ "flow_name": "Deleting a saved route",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/cbf25280-cc42-49e0-afff-0e7e6ff96bf0",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

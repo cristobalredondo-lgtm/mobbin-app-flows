@@ -1,0 +1,17 @@
+{
+ "flow_name": "Progress information",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/0d653b62-ebab-4504-9820-e86c519a323d",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

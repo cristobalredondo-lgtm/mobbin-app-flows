@@ -1,0 +1,21 @@
+{
+ "flow_name": "Recs",
+ "app": "Yuka",
+ "mobbin_url": "https://mobbin.com/flows/0bdf1693-2760-40f1-aa1f-7b77f04db62a",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

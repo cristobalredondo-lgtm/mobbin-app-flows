@@ -1,0 +1,21 @@
+{
+ "flow_name": "Sharing to Instagram stories",
+ "app": "Headway",
+ "mobbin_url": "https://mobbin.com/flows/1da533ac-3563-417e-9a3c-6eb30e744866",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

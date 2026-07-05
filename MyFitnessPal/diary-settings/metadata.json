@@ -1,0 +1,17 @@
+{
+ "flow_name": "Diary settings",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/a4279cc0-538e-484a-8f0f-b575b5c53515",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

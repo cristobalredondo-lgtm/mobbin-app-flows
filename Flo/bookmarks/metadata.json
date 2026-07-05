@@ -1,0 +1,17 @@
+{
+ "flow_name": "Bookmarks",
+ "app": "Flo",
+ "mobbin_url": "https://mobbin.com/flows/abae14aa-c811-4f04-bbe0-3197bd24b186",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

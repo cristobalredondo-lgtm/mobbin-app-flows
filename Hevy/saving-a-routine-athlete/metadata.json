@@ -1,0 +1,21 @@
+{
+ "flow_name": "Saving a routine (athlete)",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/27b0d05c-6b80-4fb5-853f-bd8c90ca92d7",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

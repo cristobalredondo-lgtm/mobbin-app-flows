@@ -1,0 +1,25 @@
+{
+ "flow_name": "Filtering stocks",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/39360ed0-1ee6-4fef-8ed7-20861d2a07fa",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

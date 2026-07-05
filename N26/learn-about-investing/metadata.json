@@ -1,0 +1,17 @@
+{
+ "flow_name": "Learn about investing",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/b94a8cd3-920f-489f-9421-6fba1fad9e96",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

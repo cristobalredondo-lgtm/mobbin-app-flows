@@ -1,0 +1,17 @@
+{
+ "flow_name": "Browse",
+ "app": "Apple Health",
+ "mobbin_url": "https://mobbin.com/flows/b024d051-a3f1-4745-b6c7-39ab76854e7c",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "flow_name": "Filtering tags",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/6601a4a4-4fe8-4bf5-a8b1-9efd9b77e1b8",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

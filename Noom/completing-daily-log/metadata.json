@@ -1,0 +1,21 @@
+{
+ "flow_name": "Completing daily log",
+ "app": "Noom",
+ "mobbin_url": "https://mobbin.com/flows/e6879f8d-71d0-4c9e-9910-b80e9192c989",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

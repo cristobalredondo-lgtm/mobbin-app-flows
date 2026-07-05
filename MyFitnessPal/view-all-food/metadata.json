@@ -1,0 +1,21 @@
+{
+ "flow_name": "View all food",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/6735b41b-a310-49c7-b119-99168f1eee0c",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

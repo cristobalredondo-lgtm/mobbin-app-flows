@@ -1,0 +1,21 @@
+{
+ "flow_name": "Adding to favorites",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/a0e39e79-59e7-47c0-bd5d-a476bba6826a",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

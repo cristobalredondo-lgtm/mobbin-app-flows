@@ -1,0 +1,17 @@
+{
+ "flow_name": "Starring a segment",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/4e318bee-2cf8-4c30-8abc-2558efd7db55",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

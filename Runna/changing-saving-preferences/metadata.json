@@ -1,0 +1,21 @@
+{
+ "flow_name": "Changing saving preferences",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/18c71b1d-d65a-48a3-8211-53250c209119",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

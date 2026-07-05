@@ -1,0 +1,17 @@
+{
+ "flow_name": "Copying a store location",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/d9b0e591-d349-4c75-8d0d-23b90b95c818",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Moderation",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/6649c505-e241-43e5-a4bd-cca7beeb938c",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Managing subscription",
+ "app": "Noom",
+ "mobbin_url": "https://mobbin.com/flows/3417dd5a-3239-41df-90ef-e77adefb07d4",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Equipment",
+ "app": "Tempo",
+ "mobbin_url": "https://mobbin.com/flows/ef120551-0784-471b-b1f8-354b3a68b238",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

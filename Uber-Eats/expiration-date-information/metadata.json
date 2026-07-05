@@ -1,0 +1,17 @@
+{
+ "flow_name": "Expiration date information",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/7805cc96-aed9-4215-b437-6831bb7b37e3",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Disconnecting from Apple Watch",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/02c569dc-bad8-4e4b-a038-f93ea3ff7edf",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

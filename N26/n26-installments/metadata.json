@@ -1,0 +1,21 @@
+{
+ "flow_name": "N26 Installments",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/0a1e06c9-80da-4a00-bf7e-4654c7f07ed6",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

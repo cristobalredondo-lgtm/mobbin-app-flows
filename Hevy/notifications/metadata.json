@@ -1,0 +1,17 @@
+{
+ "flow_name": "Notifications",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/bf3fbde1-c113-42fc-aadf-63fa54ab33be",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

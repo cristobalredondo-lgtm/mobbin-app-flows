@@ -1,0 +1,21 @@
+{
+ "flow_name": "Transfer",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/1b68edd8-e392-4d45-8ad8-af158770955d",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

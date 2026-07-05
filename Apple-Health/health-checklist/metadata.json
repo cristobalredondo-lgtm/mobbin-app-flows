@@ -1,0 +1,21 @@
+{
+ "flow_name": "Health checklist",
+ "app": "Apple Health",
+ "mobbin_url": "https://mobbin.com/flows/3ca09d01-90e6-4903-9a72-cb16b7d61d4c",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

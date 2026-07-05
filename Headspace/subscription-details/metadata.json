@@ -1,0 +1,17 @@
+{
+ "flow_name": "Subscription details",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/f3815335-5ab5-41f4-9299-7d81f32340ab",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

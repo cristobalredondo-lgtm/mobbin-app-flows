@@ -1,0 +1,25 @@
+{
+ "flow_name": "Sleep",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/75a5916e-4569-4173-8aaf-ac7049f48c07",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Weight",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/bf956a96-372a-47ec-99b0-cc884efda5b8",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Portfolio allocation",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/6e4e7316-310e-4f9d-aa24-9ff51fb741eb",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Join a student hub",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/a59f529a-a513-46ec-8348-bd2f1875fdd9",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

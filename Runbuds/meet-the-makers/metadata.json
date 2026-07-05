@@ -1,0 +1,17 @@
+{
+ "flow_name": "Meet the makers",
+ "app": "Runbuds",
+ "mobbin_url": "https://mobbin.com/flows/81144776-d676-476f-a27a-b1314ee0b131",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

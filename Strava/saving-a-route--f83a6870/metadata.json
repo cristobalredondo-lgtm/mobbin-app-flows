@@ -1,0 +1,21 @@
+{
+ "flow_name": "Saving a route",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/f83a6870-0ae1-4a7e-86d1-e8f272a50ce5",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

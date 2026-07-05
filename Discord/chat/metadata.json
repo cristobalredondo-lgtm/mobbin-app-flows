@@ -1,0 +1,17 @@
+{
+ "flow_name": "Chat",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/92da3809-dfb9-4df7-aa5b-52736eb848af",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

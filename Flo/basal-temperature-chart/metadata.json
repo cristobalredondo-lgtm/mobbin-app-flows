@@ -1,0 +1,17 @@
+{
+ "flow_name": "Basal temperature chart",
+ "app": "Flo",
+ "mobbin_url": "https://mobbin.com/flows/5a669a0f-668b-4cd3-a31c-2c8923c9c30c",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

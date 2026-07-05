@@ -1,0 +1,13 @@
+{
+  "flow_name": "Premium offers",
+  "mobbin_url": "https://mobbin.com/flows/552c84f3-987e-4b2f-99c7-0f2aff7c5923",
+  "screen_count": 5,
+  "complete": true,
+  "screens": [
+    {"position":1,"screen_id":"97787ee4","file":"01.webp"},
+    {"position":2,"screen_id":"fd053c3d","file":"02.webp"},
+    {"position":3,"screen_id":"7cc550ba","file":"03.webp"},
+    {"position":4,"screen_id":"26a0c11c","file":"04.webp"},
+    {"position":5,"screen_id":"8cf64b79","file":"05.webp"}
+  ]
+}

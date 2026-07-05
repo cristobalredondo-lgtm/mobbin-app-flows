@@ -1,0 +1,21 @@
+{
+ "flow_name": "Change app icon",
+ "app": "Peloton",
+ "mobbin_url": "https://mobbin.com/flows/80e97ddc-c93d-464a-b3ed-22849be9f6f8",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

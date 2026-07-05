@@ -1,0 +1,17 @@
+{
+ "flow_name": "Filtering verified food",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/17d0272b-b07f-4233-8185-5b383003894c",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

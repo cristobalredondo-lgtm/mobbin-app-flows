@@ -1,0 +1,17 @@
+{
+ "flow_name": "Trade",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/094a3151-e139-453c-af6e-c602caa742dd",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Manage email address",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/2231fccb-841a-4c18-af63-95d6880b88d2",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "flow_name": "Adding money to a space",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/cc6f4330-8724-4776-84c7-6d9cf9f96874",
+ "screen_count": 6,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  },
+  {
+   "position": 6,
+   "file": "06.webp"
+  }
+ ]
+}

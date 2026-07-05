@@ -1,0 +1,17 @@
+{
+ "flow_name": "Action button",
+ "app": "WHOOP",
+ "mobbin_url": "https://mobbin.com/flows/9596277c-fe35-44b9-b593-d01361c3ccaf",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

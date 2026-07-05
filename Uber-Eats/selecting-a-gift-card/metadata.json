@@ -1,0 +1,25 @@
+{
+ "flow_name": "Selecting a gift card",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/4d16e339-2074-4a13-8dcd-e7e87ca03257",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

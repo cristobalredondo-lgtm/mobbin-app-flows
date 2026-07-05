@@ -1,0 +1,37 @@
+{
+ "flow_name": "Activating a card",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/af996b4a-51f2-481d-92a0-92b8eb4b315c",
+ "screen_count": 7,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  },
+  {
+   "position": 6,
+   "file": "06.webp"
+  },
+  {
+   "position": 7,
+   "file": "07.webp"
+  }
+ ]
+}

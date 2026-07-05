@@ -1,0 +1,21 @@
+{
+ "flow_name": "Leaving a club",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/9957b875-1fb1-4bf9-96b1-a290cd14865c",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Locked achievement",
+ "app": "Any Distance",
+ "mobbin_url": "https://mobbin.com/flows/ad0db8ce-4c03-4271-bbc5-43c6893f8914",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

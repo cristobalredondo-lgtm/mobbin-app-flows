@@ -1,0 +1,21 @@
+{
+ "flow_name": "Logging out",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/f57ffb16-939a-40e9-8f7f-99c162b7c1e3",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

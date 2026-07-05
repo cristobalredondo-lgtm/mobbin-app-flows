@@ -1,0 +1,17 @@
+{
+ "flow_name": "Adding a meal to cart",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/570f5d65-f4d6-4e06-9565-2221d3eff9b2",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

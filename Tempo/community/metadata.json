@@ -1,0 +1,21 @@
+{
+ "flow_name": "Community",
+ "app": "Tempo",
+ "mobbin_url": "https://mobbin.com/flows/a04ef14b-6407-4e91-803a-3e5a6f74c740",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

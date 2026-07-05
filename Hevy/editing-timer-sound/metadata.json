@@ -1,0 +1,25 @@
+{
+ "flow_name": "Editing timer sound",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/e891c6b2-4029-4566-bb9e-9faf3c024be4",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

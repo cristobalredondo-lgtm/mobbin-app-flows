@@ -1,0 +1,17 @@
+{
+ "flow_name": "Deleting a card",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/f0e8bfbb-459a-434c-a836-38c183bc95d5",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

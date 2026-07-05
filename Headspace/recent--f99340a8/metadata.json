@@ -1,0 +1,17 @@
+{
+ "flow_name": "Recent",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/f99340a8-f396-4014-9ea6-2a4739e9eaa9",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Members",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/bdcee722-afe3-4c02-8359-11bcc74db54b",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

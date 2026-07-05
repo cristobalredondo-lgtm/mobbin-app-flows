@@ -1,0 +1,17 @@
+{
+ "flow_name": "Remembering an insight",
+ "app": "Headway",
+ "mobbin_url": "https://mobbin.com/flows/897d729f-b218-40a6-a723-ab23c0435cf2",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

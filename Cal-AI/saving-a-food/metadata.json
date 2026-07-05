@@ -1,0 +1,17 @@
+{
+ "flow_name": "Saving a food",
+ "app": "Cal AI",
+ "mobbin_url": "https://mobbin.com/flows/1af869f8-063a-4578-8b41-ee5fe2ad70b1",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

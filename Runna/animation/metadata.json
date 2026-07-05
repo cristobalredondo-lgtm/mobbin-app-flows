@@ -1,0 +1,17 @@
+{
+ "flow_name": "Animation",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/0986b68e-f86b-412d-9c39-b7375741c38a",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

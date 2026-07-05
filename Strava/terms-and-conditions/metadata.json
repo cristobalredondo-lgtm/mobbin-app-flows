@@ -1,0 +1,17 @@
+{
+ "flow_name": "Terms and conditions",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/930fb4d9-56d2-4a55-8e77-4ae6f25fb63a",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

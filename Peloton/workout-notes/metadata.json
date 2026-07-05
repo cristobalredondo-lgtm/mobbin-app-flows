@@ -1,0 +1,17 @@
+{
+ "flow_name": "Workout notes",
+ "app": "Peloton",
+ "mobbin_url": "https://mobbin.com/flows/59c5f7f9-e672-4d85-9e17-b14cf1a4570c",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

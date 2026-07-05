@@ -1,0 +1,33 @@
+{
+ "flow_name": "Showing card details",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/5e46acec-8775-4a8f-8dab-1d8059aa8764",
+ "screen_count": 6,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  },
+  {
+   "position": 6,
+   "file": "06.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Server detail",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/c7d4c11b-1398-416b-b8a6-1740c0f7257f",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

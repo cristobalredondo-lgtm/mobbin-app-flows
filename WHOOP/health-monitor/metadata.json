@@ -1,0 +1,17 @@
+{
+ "flow_name": "Health monitor",
+ "app": "WHOOP",
+ "mobbin_url": "https://mobbin.com/flows/6a7eba9f-c3c6-4ba3-b443-5a98234f39e5",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

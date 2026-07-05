@@ -1,0 +1,21 @@
+{
+ "flow_name": "Measurements",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/ce7faa02-a7d7-4e8e-b2f3-2f27b0c08970",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

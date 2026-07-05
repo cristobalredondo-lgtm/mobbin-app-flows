@@ -1,0 +1,29 @@
+{
+ "flow_name": "Sending a gif",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/ce1a07cd-841a-4382-90e8-41968d73e5d9",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

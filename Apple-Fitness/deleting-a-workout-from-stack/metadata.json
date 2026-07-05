@@ -1,0 +1,21 @@
+{
+ "flow_name": "Deleting a workout from stack",
+ "app": "Apple Fitness",
+ "mobbin_url": "https://mobbin.com/flows/754582a2-29b7-4cb1-b9ad-a2ad8bc09f8c",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

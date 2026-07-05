@@ -1,0 +1,21 @@
+{
+ "flow_name": "Refer a friend",
+ "app": "Tempo",
+ "mobbin_url": "https://mobbin.com/flows/4a0d6205-d535-42a0-b210-1cd838c32e0f",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

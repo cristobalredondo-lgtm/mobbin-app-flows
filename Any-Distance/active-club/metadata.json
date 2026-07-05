@@ -1,0 +1,21 @@
+{
+ "flow_name": "Active club",
+ "app": "Any Distance",
+ "mobbin_url": "https://mobbin.com/flows/2b0aea70-7526-4a4e-947a-63f259fe3036",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

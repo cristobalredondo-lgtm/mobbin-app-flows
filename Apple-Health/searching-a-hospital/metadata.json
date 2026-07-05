@@ -1,0 +1,17 @@
+{
+ "flow_name": "Searching  a hospital",
+ "app": "Apple Health",
+ "mobbin_url": "https://mobbin.com/flows/07e5c9c5-6d06-4b40-8fe1-bafb420663c9",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Saving a recipe to favorites",
+ "app": "Noom",
+ "mobbin_url": "https://mobbin.com/flows/8ddcfae9-06a2-4690-af83-66e357c92bd1",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

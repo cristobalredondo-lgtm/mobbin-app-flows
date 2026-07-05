@@ -1,0 +1,17 @@
+{
+ "flow_name": "View BMI",
+ "app": "Cal AI",
+ "mobbin_url": "https://mobbin.com/flows/3174f203-9051-45bb-b7cd-ef33e22c677c",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

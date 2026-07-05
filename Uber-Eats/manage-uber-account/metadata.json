@@ -1,0 +1,25 @@
+{
+ "flow_name": "Manage Uber Account",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/fc0ae994-a0eb-4f9e-aa28-376fda4ba4f2",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

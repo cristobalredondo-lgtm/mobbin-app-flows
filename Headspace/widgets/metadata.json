@@ -1,0 +1,13 @@
+{
+ "flow_name": "Widgets",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/9f679e98-0468-47f4-93c2-4731bee00d42",
+ "screen_count": 1,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  }
+ ]
+}

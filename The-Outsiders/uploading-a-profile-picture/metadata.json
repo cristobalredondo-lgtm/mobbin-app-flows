@@ -1,0 +1,21 @@
+{
+ "flow_name": "Uploading a profile picture",
+ "app": "The Outsiders",
+ "mobbin_url": "https://mobbin.com/flows/31e49fd1-bf26-47b1-86bd-7ce1c3cfc197",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

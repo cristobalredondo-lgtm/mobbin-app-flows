@@ -1,0 +1,17 @@
+{
+ "flow_name": "Logging out",
+ "app": "Peloton",
+ "mobbin_url": "https://mobbin.com/flows/be721449-0c7f-4c44-9708-520c18e90541",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Activity sharing & privacy",
+ "app": "Apple Fitness",
+ "mobbin_url": "https://mobbin.com/flows/4a86e948-3404-45b8-98bd-1a0f4e3d5cce",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

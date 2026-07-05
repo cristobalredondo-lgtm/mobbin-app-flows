@@ -1,0 +1,17 @@
+{
+ "flow_name": "Exercise description (warm-up)",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/492aefc1-a580-4f62-a997-4db04425a9fc",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

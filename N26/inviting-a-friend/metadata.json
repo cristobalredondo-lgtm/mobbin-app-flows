@@ -1,0 +1,17 @@
+{
+ "flow_name": "Inviting a friend",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/b88f7f13-b788-4c49-9288-c1e944ad8d9d",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

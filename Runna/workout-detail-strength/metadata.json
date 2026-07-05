@@ -1,0 +1,21 @@
+{
+ "flow_name": "Workout detail (strength)",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/cdced754-b850-4360-8364-21e6c2cd4989",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

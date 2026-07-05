@@ -1,0 +1,29 @@
+{
+ "flow_name": "Finances",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/22ec9cbb-824d-4eb2-a4ed-3e866637f111",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

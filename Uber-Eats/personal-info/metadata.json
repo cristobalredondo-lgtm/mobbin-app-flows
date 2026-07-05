@@ -1,0 +1,17 @@
+{
+ "flow_name": "Personal info",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/4c1bfa70-0e06-4515-9c7e-51a4a1d58cd2",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

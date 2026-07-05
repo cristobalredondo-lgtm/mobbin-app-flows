@@ -1,0 +1,17 @@
+{
+ "flow_name": "Connect to Garmin",
+ "app": "Any Distance",
+ "mobbin_url": "https://mobbin.com/flows/a9fee3fb-8f2f-4fbd-84a1-2c64f0311df9",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

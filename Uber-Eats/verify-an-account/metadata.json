@@ -1,0 +1,25 @@
+{
+ "flow_name": "Verify an account",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/b2bd276b-05e2-42e2-b2da-177f99f01211",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

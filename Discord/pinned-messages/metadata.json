@@ -1,0 +1,17 @@
+{
+ "flow_name": "Pinned messages",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/10862e0d-5773-4d67-82cc-b788cf245c54",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

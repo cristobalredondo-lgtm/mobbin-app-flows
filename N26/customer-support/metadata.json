@@ -1,0 +1,17 @@
+{
+ "flow_name": "Customer support",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/5c80a78e-1f5a-4413-8d06-d01bb3d755a0",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

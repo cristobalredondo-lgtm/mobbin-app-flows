@@ -1,0 +1,21 @@
+{
+ "flow_name": "Privacy policy",
+ "app": "WHOOP",
+ "mobbin_url": "https://mobbin.com/flows/2c0d2a33-0d87-4961-b21e-bf11b9bd0751",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

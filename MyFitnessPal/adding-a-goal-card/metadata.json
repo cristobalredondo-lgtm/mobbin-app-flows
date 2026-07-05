@@ -1,0 +1,21 @@
+{
+ "flow_name": "Adding a goal card",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/bcf8ccfe-8671-45d9-9e4b-48c4709c59e2",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

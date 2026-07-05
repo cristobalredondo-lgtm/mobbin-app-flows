@@ -1,0 +1,17 @@
+{
+ "flow_name": "Copying a card number",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/d9b324ea-f011-464d-996d-d392eef20318",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

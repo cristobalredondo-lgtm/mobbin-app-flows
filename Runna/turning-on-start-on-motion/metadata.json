@@ -1,0 +1,17 @@
+{
+ "flow_name": "Turning on start on motion",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/aa8132a3-157b-4690-8f62-75bb36fb02aa",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

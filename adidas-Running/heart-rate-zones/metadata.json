@@ -1,0 +1,21 @@
+{
+ "flow_name": "Heart rate zones",
+ "app": "adidas Running",
+ "mobbin_url": "https://mobbin.com/flows/cb0d4b48-165f-4d38-99ac-b33b4ef97b14",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

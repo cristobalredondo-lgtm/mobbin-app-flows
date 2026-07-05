@@ -1,0 +1,17 @@
+{
+ "flow_name": "Stats explanation",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/65ebcb48-f683-4963-953b-a34a9dcd42ea",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

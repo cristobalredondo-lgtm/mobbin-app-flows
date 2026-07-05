@@ -1,0 +1,29 @@
+{
+ "flow_name": "Creating a new channel",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/4f5f56da-0350-45d9-8f64-917536badc7e",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

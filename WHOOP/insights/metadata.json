@@ -1,0 +1,17 @@
+{
+ "flow_name": "Insights",
+ "app": "WHOOP",
+ "mobbin_url": "https://mobbin.com/flows/e3398b84-6feb-47bf-b97c-9989f507bca4",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

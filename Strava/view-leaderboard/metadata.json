@@ -1,0 +1,25 @@
+{
+ "flow_name": "View leaderboard",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/3a3192f9-3f95-4679-a051-398755ef67f8",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

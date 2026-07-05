@@ -1,0 +1,29 @@
+{
+ "flow_name": "Playing a sleepcast",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/da3146c1-0d4d-41e8-9ea3-a7cb039573e1",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

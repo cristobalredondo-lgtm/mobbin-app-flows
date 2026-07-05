@@ -1,0 +1,17 @@
+{
+ "flow_name": "Settings",
+ "app": "Apple Fitness",
+ "mobbin_url": "https://mobbin.com/flows/2553a302-c774-4dc5-8ac6-62f6270550da",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

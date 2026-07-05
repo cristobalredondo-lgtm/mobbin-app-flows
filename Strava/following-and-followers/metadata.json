@@ -1,0 +1,25 @@
+{
+ "flow_name": "Following and followers",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/6602c782-5148-4ba3-9c64-c26b2323838d",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

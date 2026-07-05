@@ -1,0 +1,21 @@
+{
+ "flow_name": "Changing password",
+ "app": "Glovo",
+ "mobbin_url": "https://mobbin.com/flows/b1d745ca-4873-43e3-a432-3dff78b10066",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

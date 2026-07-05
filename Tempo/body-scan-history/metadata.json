@@ -1,0 +1,17 @@
+{
+ "flow_name": "Body scan history",
+ "app": "Tempo",
+ "mobbin_url": "https://mobbin.com/flows/eb5cf8ac-32aa-4ac1-bf33-7aa42a82e030",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

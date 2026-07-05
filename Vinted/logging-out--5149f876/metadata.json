@@ -1,0 +1,21 @@
+{
+ "flow_name": "Logging out",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/5149f876-7f29-42f3-a4fe-5af9e6270aca",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

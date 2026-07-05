@@ -1,0 +1,21 @@
+{
+ "flow_name": "Awards",
+ "app": "Apple Fitness",
+ "mobbin_url": "https://mobbin.com/flows/38d4f45e-ecfe-4484-a43c-7e91d4472546",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

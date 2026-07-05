@@ -1,0 +1,17 @@
+{
+ "flow_name": "Following",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/98db9375-e92d-4ef7-b8a9-fa93451d6203",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

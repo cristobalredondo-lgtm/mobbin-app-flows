@@ -1,0 +1,21 @@
+{
+ "flow_name": "Adding to watchlist",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/43d7d9b0-e8d2-4a87-b73b-58ee40f516a8",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

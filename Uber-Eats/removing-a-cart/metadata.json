@@ -1,0 +1,21 @@
+{
+ "flow_name": "Removing a cart",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/9cc2bb8f-6cef-43f8-bef1-5e5f03153263",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+  "flow_name": "Subscribing to Strava",
+  "mobbin_url": "https://mobbin.com/flows/035addee-8e1e-4dba-8e78-cafa433e2135",
+  "screen_count": 4,
+  "complete": true,
+  "screens": [
+    {"position":1,"screen_id":"2cdfe74f","file":"01.webp"},
+    {"position":2,"screen_id":"4e1674b7","file":"02.webp"},
+    {"position":3,"screen_id":"40ac6d95","file":"03.webp"},
+    {"position":4,"screen_id":"b07f5aba","file":"04.webp"}
+  ]
+}

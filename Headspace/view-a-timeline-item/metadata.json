@@ -1,0 +1,17 @@
+{
+ "flow_name": "View a timeline item",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/cf0e0a51-3912-4625-be75-2a6e66357b03",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "flow_name": "Logging out",
+ "app": "Headway",
+ "mobbin_url": "https://mobbin.com/flows/acb3f569-eaf1-4f5b-a516-c6c90c20f6f9",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

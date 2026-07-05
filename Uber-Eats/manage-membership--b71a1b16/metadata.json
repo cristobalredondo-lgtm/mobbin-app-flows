@@ -1,0 +1,17 @@
+{
+ "flow_name": "Manage membership",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/b71a1b16-bd41-41cc-b872-244621cdcf16",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

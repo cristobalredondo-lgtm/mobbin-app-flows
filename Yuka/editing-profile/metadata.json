@@ -1,0 +1,25 @@
+{
+ "flow_name": "Editing profile",
+ "app": "Yuka",
+ "mobbin_url": "https://mobbin.com/flows/154e001a-75e2-4661-bfab-a98fa4cf8c06",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

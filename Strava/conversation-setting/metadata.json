@@ -1,0 +1,17 @@
+{
+ "flow_name": "Conversation setting",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/ce280a4e-5b07-480f-9282-bcfb10d46404",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "View daily sleep data",
+ "app": "WHOOP",
+ "mobbin_url": "https://mobbin.com/flows/f4ed0184-ea2e-4926-b1ac-4081520add3a",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

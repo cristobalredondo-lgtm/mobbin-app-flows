@@ -1,0 +1,17 @@
+{
+ "flow_name": "Adding to favorites",
+ "app": "Yuka",
+ "mobbin_url": "https://mobbin.com/flows/a4dcd0ac-a01d-4af3-8337-b577b0f4b57c",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

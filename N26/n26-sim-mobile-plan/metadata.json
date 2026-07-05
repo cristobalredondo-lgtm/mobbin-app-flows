@@ -1,0 +1,21 @@
+{
+ "flow_name": "N26 SIM mobile plan",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/b8794535-c0d8-4f6c-9c35-9a337e36e4ad",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

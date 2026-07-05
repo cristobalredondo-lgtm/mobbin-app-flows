@@ -1,0 +1,17 @@
+{
+ "flow_name": "How to",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/2304f3e2-182c-4032-b271-45b1242d75c2",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

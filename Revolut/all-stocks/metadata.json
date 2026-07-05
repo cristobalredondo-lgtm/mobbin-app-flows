@@ -1,0 +1,25 @@
+{
+ "flow_name": "All stocks",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/45091e6e-bc77-4516-a862-685791a7bcf9",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

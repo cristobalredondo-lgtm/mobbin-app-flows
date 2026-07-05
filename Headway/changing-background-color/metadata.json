@@ -1,0 +1,21 @@
+{
+ "flow_name": "Changing background color",
+ "app": "Headway",
+ "mobbin_url": "https://mobbin.com/flows/d64ace60-03b4-4e21-ac59-1ddde6d4a200",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

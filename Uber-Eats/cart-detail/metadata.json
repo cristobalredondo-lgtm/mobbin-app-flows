@@ -1,0 +1,21 @@
+{
+ "flow_name": "Cart detail",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/42060dc9-9a2e-47d6-929f-5ee88b70913b",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

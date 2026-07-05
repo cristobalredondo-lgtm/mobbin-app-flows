@@ -1,0 +1,17 @@
+{
+ "flow_name": "Exercise detail",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/5d4a597d-f135-41c3-b929-c945d469daa3",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+ "flow_name": "Product detail",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/25fe80cc-b3ff-4aa7-b10a-89b3a1fc0621",
+ "screen_count": 8,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  },
+  {
+   "position": 6,
+   "file": "06.webp"
+  },
+  {
+   "position": 7,
+   "file": "07.webp"
+  },
+  {
+   "position": 8,
+   "file": "08.webp"
+  }
+ ]
+}

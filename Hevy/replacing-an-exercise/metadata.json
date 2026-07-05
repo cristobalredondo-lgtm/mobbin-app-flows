@@ -1,0 +1,21 @@
+{
+ "flow_name": "Replacing an exercise",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/c527b87c-6436-4bca-9ec1-b18e56fe3ee4",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

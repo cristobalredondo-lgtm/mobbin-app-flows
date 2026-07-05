@@ -1,0 +1,25 @@
+{
+ "flow_name": "Notifications",
+ "app": "Flo",
+ "mobbin_url": "https://mobbin.com/flows/19a1c705-aaaf-4141-a6fe-7f6c9d32de3b",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

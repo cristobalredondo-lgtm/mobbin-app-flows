@@ -1,0 +1,21 @@
+{
+ "flow_name": "Coach detail",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/1db22674-1d93-4e45-9b9f-19db0d56b311",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

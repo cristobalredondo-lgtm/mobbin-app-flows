@@ -1,0 +1,21 @@
+{
+ "flow_name": "Following a topic",
+ "app": "Flo",
+ "mobbin_url": "https://mobbin.com/flows/d5111e7b-6140-4494-a9ec-a6d25075a2ee",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

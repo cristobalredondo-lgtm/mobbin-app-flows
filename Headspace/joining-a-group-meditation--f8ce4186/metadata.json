@@ -1,0 +1,17 @@
+{
+ "flow_name": "Joining a group meditation",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/f8ce4186-613d-46be-8b7e-d911c6683496",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

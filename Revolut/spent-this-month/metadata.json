@@ -1,0 +1,21 @@
+{
+ "flow_name": "Spent this month",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/f53ccc16-9c9c-4a6c-8443-963ce7fdec0e",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

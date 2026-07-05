@@ -1,0 +1,25 @@
+{
+ "flow_name": "Editing diary log",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/a156792a-d8ad-45fc-9f32-45b45a423977",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

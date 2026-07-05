@@ -1,0 +1,21 @@
+{
+ "flow_name": "Live Activities",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/74e52f2a-90a5-44b1-95b6-09c76f603dea",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Program history",
+ "app": "Equinox+",
+ "mobbin_url": "https://mobbin.com/flows/1268e912-09c1-4985-a7ea-080a8284e6b5",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

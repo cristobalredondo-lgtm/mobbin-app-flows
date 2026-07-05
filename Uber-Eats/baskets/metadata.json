@@ -1,0 +1,21 @@
+{
+ "flow_name": "Baskets",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/f5d25f85-381d-4f47-8fed-a3a5b7ede0f2",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

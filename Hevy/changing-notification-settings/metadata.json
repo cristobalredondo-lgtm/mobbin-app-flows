@@ -1,0 +1,21 @@
+{
+ "flow_name": "Changing notification settings",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/cad2034b-038f-4127-b42a-863b0f08be36",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

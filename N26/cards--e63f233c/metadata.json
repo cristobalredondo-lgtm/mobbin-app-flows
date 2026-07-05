@@ -1,0 +1,25 @@
+{
+ "flow_name": "Cards",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/e63f233c-26e4-4e39-a6b8-3f0b51614703",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

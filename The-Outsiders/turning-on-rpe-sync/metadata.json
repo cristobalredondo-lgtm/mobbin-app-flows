@@ -1,0 +1,17 @@
+{
+ "flow_name": "Turning on RPE sync",
+ "app": "The Outsiders",
+ "mobbin_url": "https://mobbin.com/flows/bcb3c6ff-8ca8-4880-a31a-4f97ee766555",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

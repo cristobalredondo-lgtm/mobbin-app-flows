@@ -1,0 +1,21 @@
+{
+ "flow_name": "Space detail",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/5eb6a30a-8e22-4bdd-8d1d-c937e69a7f13",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Deleting an activity",
+ "app": "Any Distance",
+ "mobbin_url": "https://mobbin.com/flows/2c6285ce-fae2-4384-b2f7-27b8d3ac7c88",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

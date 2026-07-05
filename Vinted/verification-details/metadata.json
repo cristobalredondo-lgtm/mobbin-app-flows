@@ -1,0 +1,17 @@
+{
+ "flow_name": "Verification details",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/ce67a2fc-e0fc-4e3b-adbf-f939ff0c32f3",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

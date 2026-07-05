@@ -1,0 +1,29 @@
+{
+ "flow_name": "Adding tax information",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/08ac103a-625d-476e-b6c6-90c528ce8a8c",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

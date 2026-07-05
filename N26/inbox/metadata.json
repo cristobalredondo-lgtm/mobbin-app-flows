@@ -1,0 +1,17 @@
+{
+ "flow_name": "Inbox",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/24398010-82cc-4b6a-8602-0ea4722c9956",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

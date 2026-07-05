@@ -1,0 +1,17 @@
+{
+ "flow_name": "Rewards",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/22346408-934f-459a-ba0d-fd873fa10cae",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

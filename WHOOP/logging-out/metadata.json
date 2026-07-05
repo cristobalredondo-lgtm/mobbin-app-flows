@@ -1,0 +1,21 @@
+{
+ "flow_name": "Logging out",
+ "app": "WHOOP",
+ "mobbin_url": "https://mobbin.com/flows/65486df7-8553-417b-92b2-dae03586135e",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

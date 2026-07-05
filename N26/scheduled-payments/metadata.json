@@ -1,0 +1,17 @@
+{
+ "flow_name": "Scheduled payments",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/92ba1566-2204-4174-a5e3-c31f4e3ee94d",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

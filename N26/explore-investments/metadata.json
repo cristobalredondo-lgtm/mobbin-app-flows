@@ -1,0 +1,21 @@
+{
+ "flow_name": "Explore investments",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/b5452b7f-8d39-490b-97d6-e872d4f6a64d",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

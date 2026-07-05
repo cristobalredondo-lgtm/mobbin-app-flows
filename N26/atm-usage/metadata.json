@@ -1,0 +1,21 @@
+{
+ "flow_name": "ATM usage",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/42655e2b-f1de-4c2c-8022-623cbca99d51",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

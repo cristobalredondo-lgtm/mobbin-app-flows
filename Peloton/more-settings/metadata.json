@@ -1,0 +1,21 @@
+{
+ "flow_name": "More settings",
+ "app": "Peloton",
+ "mobbin_url": "https://mobbin.com/flows/d8690fb1-8f46-4b22-b7d9-225b3c441661",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

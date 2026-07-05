@@ -1,0 +1,17 @@
+{
+ "flow_name": "Peloton Bike",
+ "app": "Peloton",
+ "mobbin_url": "https://mobbin.com/flows/f176a3ca-0f79-4a55-a7ab-dd58671f6049",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

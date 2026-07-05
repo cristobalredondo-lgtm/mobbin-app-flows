@@ -1,0 +1,21 @@
+{
+ "flow_name": "Sharing goal progress",
+ "app": "Any Distance",
+ "mobbin_url": "https://mobbin.com/flows/ec54f44a-b426-4d5a-8285-2fbc9095c14d",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

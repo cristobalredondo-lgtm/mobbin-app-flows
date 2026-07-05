@@ -1,0 +1,21 @@
+{
+ "flow_name": "Workout gallery",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/9863692a-92fd-4a6d-9ed5-3141c72e7528",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

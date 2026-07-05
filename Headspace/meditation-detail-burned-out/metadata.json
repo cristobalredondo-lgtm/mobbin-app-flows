@@ -1,0 +1,21 @@
+{
+ "flow_name": "Meditation detail (burned out)",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/83fd88c8-b208-41b2-a035-a07fc4b325a6",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

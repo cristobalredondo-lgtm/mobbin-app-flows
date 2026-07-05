@@ -1,0 +1,17 @@
+{
+ "flow_name": "Liking a post",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/2158b6f0-674e-4a3e-9bc7-932f23f310fd",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

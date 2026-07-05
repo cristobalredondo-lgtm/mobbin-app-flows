@@ -1,0 +1,21 @@
+{
+ "flow_name": "Deleting account",
+ "app": "Equinox+",
+ "mobbin_url": "https://mobbin.com/flows/5f5de754-cb68-460a-a5f1-c46a54529032",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

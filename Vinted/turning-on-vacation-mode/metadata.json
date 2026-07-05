@@ -1,0 +1,21 @@
+{
+ "flow_name": "Turning on vacation mode",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/6426b8ce-90c8-494a-adb8-f41377c8231d",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Track more progress",
+ "app": "Noom",
+ "mobbin_url": "https://mobbin.com/flows/2d7217bd-9515-489b-8b4d-71f1fb41640e",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

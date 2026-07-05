@@ -1,0 +1,17 @@
+{
+ "flow_name": "Following an athlete",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/208c19f1-abe2-4882-940a-b0be23541481",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

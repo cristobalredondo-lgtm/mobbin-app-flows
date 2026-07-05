@@ -1,0 +1,17 @@
+{
+ "flow_name": "Switch accounts",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/3e36d364-1b9a-4a56-be20-94170c61a363",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Enabling private profile",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/d9e1e6c9-eb27-47e5-9ed6-321c7500af16",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

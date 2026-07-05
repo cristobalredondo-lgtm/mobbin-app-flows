@@ -1,0 +1,17 @@
+{
+ "flow_name": "My information",
+ "app": "Glovo",
+ "mobbin_url": "https://mobbin.com/flows/fce33da5-51a7-48e6-8386-f9ad4cf95937",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

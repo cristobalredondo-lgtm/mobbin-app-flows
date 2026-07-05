@@ -1,0 +1,17 @@
+{
+ "flow_name": "Notification settings",
+ "app": "WHOOP",
+ "mobbin_url": "https://mobbin.com/flows/c22a20e4-81f4-470a-a405-437ae8f62880",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

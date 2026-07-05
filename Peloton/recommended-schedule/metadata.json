@@ -1,0 +1,21 @@
+{
+ "flow_name": "Recommended schedule",
+ "app": "Peloton",
+ "mobbin_url": "https://mobbin.com/flows/68c8dbae-b2e4-479f-8353-b65220e0572f",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

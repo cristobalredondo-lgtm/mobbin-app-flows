@@ -1,0 +1,21 @@
+{
+ "flow_name": "Notifications",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/04e7217b-4ccc-4862-8576-b60f3feaf6bc",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

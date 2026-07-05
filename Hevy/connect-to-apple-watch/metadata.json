@@ -1,0 +1,21 @@
+{
+ "flow_name": "Connect to Apple Watch",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/c710541e-9c42-4586-88e9-c2bd1233502a",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

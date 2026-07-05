@@ -1,0 +1,17 @@
+{
+ "flow_name": "QR Code",
+ "app": "Runbuds",
+ "mobbin_url": "https://mobbin.com/flows/9bee5e05-89d1-4364-bb4a-3436802c8eca",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

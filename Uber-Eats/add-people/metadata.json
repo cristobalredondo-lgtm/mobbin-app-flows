@@ -1,0 +1,17 @@
+{
+ "flow_name": "Add people",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/1b21676c-3856-4774-98ff-2c687d63b3da",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

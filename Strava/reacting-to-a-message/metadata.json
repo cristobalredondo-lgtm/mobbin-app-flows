@@ -1,0 +1,17 @@
+{
+ "flow_name": "Reacting to a message",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/ff2146af-5a2c-44f9-baee-a86b580f6e9b",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

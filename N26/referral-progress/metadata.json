@@ -1,0 +1,17 @@
+{
+ "flow_name": "Referral progress",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/0bc527bd-0649-4e80-9209-4a01e3dc8335",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

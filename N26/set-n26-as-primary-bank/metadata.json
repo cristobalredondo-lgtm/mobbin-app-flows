@@ -1,0 +1,17 @@
+{
+ "flow_name": "Set N26 as primary bank",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/a5d94e21-74cb-4bc4-bfd1-cfb9a8c221ff",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

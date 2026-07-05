@@ -1,0 +1,21 @@
+{
+ "flow_name": "Privacy policy",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/4dfbb725-12d7-406c-8396-e7bc085f8b3d",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

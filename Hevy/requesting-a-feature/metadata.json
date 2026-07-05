@@ -1,0 +1,29 @@
+{
+ "flow_name": "Requesting a feature",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/f6fdece7-2f66-4bb7-820a-d70be88e74d1",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

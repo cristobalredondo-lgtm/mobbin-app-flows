@@ -1,0 +1,37 @@
+{
+ "flow_name": "Requesting for money",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/fff17da3-f33b-4320-8767-17315c56a973",
+ "screen_count": 7,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  },
+  {
+   "position": 6,
+   "file": "06.webp"
+  },
+  {
+   "position": 7,
+   "file": "07.webp"
+  }
+ ]
+}

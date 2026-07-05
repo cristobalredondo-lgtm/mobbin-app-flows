@@ -1,0 +1,17 @@
+{
+ "flow_name": "Memes",
+ "app": "Noom",
+ "mobbin_url": "https://mobbin.com/flows/bff9df36-00b1-4394-bff7-c6c75a452c77",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

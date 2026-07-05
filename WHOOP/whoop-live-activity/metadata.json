@@ -1,0 +1,17 @@
+{
+ "flow_name": "WHOOP Live (Activity)",
+ "app": "WHOOP",
+ "mobbin_url": "https://mobbin.com/flows/668cec96-b530-40a2-b006-3fcc8c8a793b",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

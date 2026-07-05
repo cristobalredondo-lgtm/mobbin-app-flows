@@ -1,0 +1,25 @@
+{
+ "flow_name": "Selecting a tag",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/37c07d56-0450-4319-bd98-c53d23453a8e",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

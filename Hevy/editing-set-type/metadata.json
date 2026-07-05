@@ -1,0 +1,21 @@
+{
+ "flow_name": "Editing set type",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/aee687c7-d710-407a-a723-e23965cdf3bc",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

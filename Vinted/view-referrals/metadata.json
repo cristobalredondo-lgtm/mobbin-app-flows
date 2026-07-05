@@ -1,0 +1,17 @@
+{
+ "flow_name": "View referrals",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/006c3289-ff71-4264-83d5-d56d02ec7fde",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

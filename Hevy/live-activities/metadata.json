@@ -1,0 +1,21 @@
+{
+ "flow_name": "Live Activities",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/3484cdd5-2cd5-49f3-a55b-9bfba55ccd03",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

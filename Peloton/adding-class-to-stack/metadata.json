@@ -1,0 +1,17 @@
+{
+ "flow_name": "Adding class to Stack",
+ "app": "Peloton",
+ "mobbin_url": "https://mobbin.com/flows/e3135a22-5023-4e09-92f0-73e45e0cb286",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

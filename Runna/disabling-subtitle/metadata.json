@@ -1,0 +1,21 @@
+{
+ "flow_name": "Disabling subtitle",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/78a08a70-1ef7-4eb0-9788-d53c01e39c27",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

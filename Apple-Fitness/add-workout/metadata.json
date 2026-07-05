@@ -1,0 +1,17 @@
+{
+ "flow_name": "Add workout",
+ "app": "Apple Fitness",
+ "mobbin_url": "https://mobbin.com/flows/7090990a-09cd-473e-9ff4-f7c1083558cc",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

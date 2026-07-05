@@ -1,0 +1,17 @@
+{
+ "flow_name": "Saved places",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/08a5238e-017e-428f-a620-60ee7c19f942",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

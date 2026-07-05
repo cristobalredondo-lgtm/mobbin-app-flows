@@ -1,0 +1,41 @@
+{
+ "flow_name": "Buying a commodity",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/36d67516-86dd-4779-b5a6-c3cb0a97ab41",
+ "screen_count": 8,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  },
+  {
+   "position": 6,
+   "file": "06.webp"
+  },
+  {
+   "position": 7,
+   "file": "07.webp"
+  },
+  {
+   "position": 8,
+   "file": "08.webp"
+  }
+ ]
+}

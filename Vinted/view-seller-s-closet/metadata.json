@@ -1,0 +1,17 @@
+{
+ "flow_name": "View seller's closet",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/1400adb8-2e02-403a-8f1d-99e81edd08e6",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

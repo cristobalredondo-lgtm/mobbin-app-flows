@@ -1,0 +1,21 @@
+{
+ "flow_name": "View balance statements",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/4fd28932-1ea5-4dd6-b279-ce35c207a375",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

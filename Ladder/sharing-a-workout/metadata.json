@@ -1,0 +1,21 @@
+{
+ "flow_name": "Sharing a workout",
+ "app": "Ladder",
+ "mobbin_url": "https://mobbin.com/flows/643db053-0f6e-4597-a3a0-627eb5313f22",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Generating results using AI",
+ "app": "Cal AI",
+ "mobbin_url": "https://mobbin.com/flows/aedb9f16-ff81-4e4c-8033-8d740a211dda",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

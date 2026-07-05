@@ -1,0 +1,21 @@
+{
+ "flow_name": "Dine out",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/70972007-4d9e-496f-a8b1-382aaa7cdb91",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

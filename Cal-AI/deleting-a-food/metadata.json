@@ -1,0 +1,17 @@
+{
+ "flow_name": "Deleting a food",
+ "app": "Cal AI",
+ "mobbin_url": "https://mobbin.com/flows/0c7ca34d-4477-40bd-ad68-4315c56b8658",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

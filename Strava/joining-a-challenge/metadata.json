@@ -1,0 +1,17 @@
+{
+ "flow_name": "Joining a challenge",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/e8afa011-e2e7-40d6-bd6f-053bbaa26126",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Steps",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/1c3361c4-2608-46d3-a71e-6021a9dda40a",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

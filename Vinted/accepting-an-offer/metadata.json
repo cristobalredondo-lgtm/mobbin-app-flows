@@ -1,0 +1,21 @@
+{
+ "flow_name": "Accepting an offer",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/d3d1048c-94f2-4441-b27c-71e105acec6f",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

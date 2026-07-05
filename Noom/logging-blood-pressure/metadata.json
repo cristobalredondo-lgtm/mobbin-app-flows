@@ -1,0 +1,29 @@
+{
+ "flow_name": "Logging blood pressure",
+ "app": "Noom",
+ "mobbin_url": "https://mobbin.com/flows/8be5f21b-68f4-4637-916f-dae2d0049a8f",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

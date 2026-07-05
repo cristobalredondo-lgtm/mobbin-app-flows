@@ -1,0 +1,17 @@
+{
+ "flow_name": "Exercise",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/24a3181c-dea2-494f-9225-28ef0248aeda",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

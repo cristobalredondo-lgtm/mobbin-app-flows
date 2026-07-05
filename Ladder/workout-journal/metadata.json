@@ -1,0 +1,21 @@
+{
+ "flow_name": "Workout journal",
+ "app": "Ladder",
+ "mobbin_url": "https://mobbin.com/flows/9d4a7dcf-33cd-4bd1-8fdd-bfc05e2ae547",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

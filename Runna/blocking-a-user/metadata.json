@@ -1,0 +1,17 @@
+{
+ "flow_name": "Blocking a user",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/604c2726-a1c0-4dea-8acc-bd75399fd13d",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

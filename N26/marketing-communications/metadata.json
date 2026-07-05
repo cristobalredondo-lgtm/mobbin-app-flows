@@ -1,0 +1,17 @@
+{
+ "flow_name": "Marketing communications",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/6b83ae2b-edfb-4c81-90e3-0ad5db7dcace",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

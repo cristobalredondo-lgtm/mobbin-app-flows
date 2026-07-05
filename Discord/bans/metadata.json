@@ -1,0 +1,17 @@
+{
+ "flow_name": "Bans",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/bf1919db-d294-4c1d-acde-2ba54d6908df",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Choosing steps data source",
+ "app": "Noom",
+ "mobbin_url": "https://mobbin.com/flows/35caba3f-00fa-4aba-bbd2-138ea63ee3fa",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

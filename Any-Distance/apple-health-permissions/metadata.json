@@ -1,0 +1,25 @@
+{
+ "flow_name": "Apple Health permissions",
+ "app": "Any Distance",
+ "mobbin_url": "https://mobbin.com/flows/5051ce77-f6d1-4709-8c44-3aba27018970",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

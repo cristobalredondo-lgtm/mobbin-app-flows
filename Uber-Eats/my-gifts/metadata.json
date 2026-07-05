@@ -1,0 +1,17 @@
+{
+ "flow_name": "My gifts",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/0dd96946-ab0b-46fa-ac43-beef785cbb2e",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

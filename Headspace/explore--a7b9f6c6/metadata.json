@@ -1,0 +1,17 @@
+{
+ "flow_name": "Explore",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/a7b9f6c6-a349-41c1-9489-2e9d9e7d84e0",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

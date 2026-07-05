@@ -1,0 +1,25 @@
+{
+ "flow_name": "Adding steps",
+ "app": "Apple Health",
+ "mobbin_url": "https://mobbin.com/flows/34587752-9833-4532-b1b6-ece70591aa12",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

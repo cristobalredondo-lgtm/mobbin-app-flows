@@ -1,0 +1,17 @@
+{
+ "flow_name": "Removing an exercise",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/776ce766-3967-473f-90ba-631308279e1e",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

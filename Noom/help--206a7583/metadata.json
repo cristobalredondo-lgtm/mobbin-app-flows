@@ -1,0 +1,21 @@
+{
+ "flow_name": "Help",
+ "app": "Noom",
+ "mobbin_url": "https://mobbin.com/flows/206a7583-c764-4b4c-b4f8-0c9f8f1c665e",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

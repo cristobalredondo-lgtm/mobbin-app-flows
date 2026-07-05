@@ -1,0 +1,21 @@
+{
+ "flow_name": "Clearing saved posts",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/79cbac4a-171c-4328-bcc2-56517d18a753",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

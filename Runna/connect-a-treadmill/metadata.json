@@ -1,0 +1,21 @@
+{
+ "flow_name": "Connect a treadmill",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/91fca00e-fa01-4951-9128-bb0d97a028fc",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

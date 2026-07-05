@@ -1,0 +1,21 @@
+{
+ "flow_name": "Manage subscription",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/e6540445-bc88-43e6-a5bb-8bf75e7b4f87",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

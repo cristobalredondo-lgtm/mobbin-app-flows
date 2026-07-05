@@ -1,0 +1,17 @@
+{
+ "flow_name": "Account settings",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/27b21b9e-63ff-4662-8e42-b568cdd5065e",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

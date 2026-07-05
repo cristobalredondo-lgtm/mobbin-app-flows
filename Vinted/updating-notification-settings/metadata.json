@@ -1,0 +1,21 @@
+{
+ "flow_name": "Updating notification settings",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/32f66e7e-ec94-45c4-a50a-12d706afef85",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

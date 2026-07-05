@@ -1,0 +1,25 @@
+{
+ "flow_name": "Creating a group",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/859f1dde-05e5-477d-bb40-e2096b91e166",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

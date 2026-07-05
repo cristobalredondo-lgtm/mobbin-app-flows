@@ -1,0 +1,21 @@
+{
+ "flow_name": "Integrations",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/3239b2ed-5ab6-4883-9268-415da3923f08",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

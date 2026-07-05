@@ -1,0 +1,17 @@
+{
+ "flow_name": "Changing my password",
+ "app": "WHOOP",
+ "mobbin_url": "https://mobbin.com/flows/1cf59da6-84c8-43c7-a26f-1cf2fd96ef09",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

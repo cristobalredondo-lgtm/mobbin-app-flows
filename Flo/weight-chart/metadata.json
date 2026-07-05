@@ -1,0 +1,17 @@
+{
+ "flow_name": "Weight chart",
+ "app": "Flo",
+ "mobbin_url": "https://mobbin.com/flows/659f2fa9-6944-4326-a2c8-f72d803802f7",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

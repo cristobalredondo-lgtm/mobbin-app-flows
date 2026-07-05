@@ -1,0 +1,17 @@
+{
+  "flow_name": "Subscribing to Runna Premium",
+  "mobbin_url": "https://mobbin.com/flows/13424379-8d1a-43c3-b426-40082753a9e3",
+  "screen_count": 9,
+  "complete": true,
+  "screens": [
+    {"position":1,"screen_id":"04bbd2b6","file":"01.webp"},
+    {"position":2,"screen_id":"3fa764cd","file":"02.webp"},
+    {"position":3,"screen_id":"dea652a3","file":"03.webp"},
+    {"position":4,"screen_id":"0008d204","file":"04.webp"},
+    {"position":5,"screen_id":"e26d1536","file":"05.webp"},
+    {"position":6,"screen_id":"02275f70","file":"06.webp"},
+    {"position":7,"screen_id":"b864627a","file":"07.webp"},
+    {"position":8,"screen_id":"7c658b13","file":"08.webp"},
+    {"position":9,"screen_id":"952c8e5a","file":"09.webp"}
+  ]
+}

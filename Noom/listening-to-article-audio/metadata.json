@@ -1,0 +1,21 @@
+{
+ "flow_name": "Listening to article audio",
+ "app": "Noom",
+ "mobbin_url": "https://mobbin.com/flows/78c72755-68fe-4069-a2b0-d1999bf3ad77",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

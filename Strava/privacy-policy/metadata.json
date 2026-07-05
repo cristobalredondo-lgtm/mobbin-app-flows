@@ -1,0 +1,17 @@
+{
+ "flow_name": "Privacy policy",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/8c7181b8-3638-4c91-bab6-4b0eb995ca98",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

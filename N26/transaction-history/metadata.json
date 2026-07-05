@@ -1,0 +1,17 @@
+{
+ "flow_name": "Transaction history",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/0c984053-fc25-48ba-a93c-bfc59c94d1a2",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

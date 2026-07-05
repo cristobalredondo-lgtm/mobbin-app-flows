@@ -1,0 +1,25 @@
+{
+ "flow_name": "Logging out",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/efae2288-23ec-41b3-a13e-2d00057e68ac",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

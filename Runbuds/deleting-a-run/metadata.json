@@ -1,0 +1,21 @@
+{
+ "flow_name": "Deleting a run",
+ "app": "Runbuds",
+ "mobbin_url": "https://mobbin.com/flows/e6a3cd49-3ae2-4c63-abce-9b95489c1822",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,29 @@
+{
+ "flow_name": "Progress",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/2a223691-c04c-457d-b519-c34f751f1659",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

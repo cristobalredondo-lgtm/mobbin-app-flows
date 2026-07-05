@@ -1,0 +1,21 @@
+{
+ "flow_name": "Changing billing options",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/b1a64353-4a09-4c07-8a1e-0ec5b69a53d5",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

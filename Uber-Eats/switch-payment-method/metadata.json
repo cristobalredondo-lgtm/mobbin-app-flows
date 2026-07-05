@@ -1,0 +1,21 @@
+{
+ "flow_name": "Switch payment method",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/9b84d18b-02fe-4f0c-81ea-0b172149fc7a",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

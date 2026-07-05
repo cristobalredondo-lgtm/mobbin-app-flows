@@ -1,0 +1,13 @@
+{
+ "flow_name": "Repetition",
+ "app": "Headway",
+ "mobbin_url": "https://mobbin.com/flows/1fb55389-a1e3-4d45-98a6-22b003a70f09",
+ "screen_count": 1,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  }
+ ]
+}

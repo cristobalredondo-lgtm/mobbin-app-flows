@@ -1,0 +1,25 @@
+{
+ "flow_name": "Customizing a tip amount",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/ecea1122-15ca-4e3b-af96-4f45305497c0",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

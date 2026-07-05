@@ -1,0 +1,29 @@
+{
+ "flow_name": "Activity types",
+ "app": "WHOOP",
+ "mobbin_url": "https://mobbin.com/flows/65eb8e0a-8da3-4705-9f52-55aa89a6c9bb",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Reporting food",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/99e347fb-2983-4b17-99a2-4bb455900f01",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

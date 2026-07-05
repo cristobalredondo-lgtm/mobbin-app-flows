@@ -1,0 +1,25 @@
+{
+ "flow_name": "Filtering set count per muscle",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/a5f5db32-94ea-4c18-98c5-cfb4f17270ad",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

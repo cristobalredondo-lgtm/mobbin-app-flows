@@ -1,0 +1,21 @@
+{
+ "flow_name": "Copying a promo code",
+ "app": "Cal AI",
+ "mobbin_url": "https://mobbin.com/flows/a81fa575-96db-4eda-a306-c92606a96059",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

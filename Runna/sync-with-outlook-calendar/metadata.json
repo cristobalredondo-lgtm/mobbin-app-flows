@@ -1,0 +1,25 @@
+{
+ "flow_name": "Sync with Outlook calendar",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/b82d7c21-8b81-4e4a-bf7a-085923edf0fb",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Browse routines",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/d88855f6-f1fe-4610-9d7a-b62125e5ed3d",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Uploading a profile picture",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/a2a893a2-d70b-4a3a-ad61-7909e174c27c",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

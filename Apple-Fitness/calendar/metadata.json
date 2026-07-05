@@ -1,0 +1,17 @@
+{
+ "flow_name": "Calendar",
+ "app": "Apple Fitness",
+ "mobbin_url": "https://mobbin.com/flows/e2e6a553-9d4d-450b-b248-0592bae7a0b6",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

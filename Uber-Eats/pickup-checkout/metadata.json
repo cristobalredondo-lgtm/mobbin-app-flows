@@ -1,0 +1,17 @@
+{
+ "flow_name": "Pickup (checkout)",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/e9a686ee-4340-4498-99ea-9499730db32e",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

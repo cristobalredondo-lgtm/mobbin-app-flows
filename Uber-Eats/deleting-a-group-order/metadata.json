@@ -1,0 +1,21 @@
+{
+ "flow_name": "Deleting a group order",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/49d547ee-5bfe-4913-96ad-302b71e6c8fd",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

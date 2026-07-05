@@ -1,0 +1,17 @@
+{
+ "flow_name": "Searching ATMs",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/45880c0c-574d-4592-9835-cd0470a35012",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

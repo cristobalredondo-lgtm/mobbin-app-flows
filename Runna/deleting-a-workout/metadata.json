@@ -1,0 +1,21 @@
+{
+ "flow_name": "Deleting a workout",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/6d46078a-1b18-4b72-ad6c-70802f235096",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

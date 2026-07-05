@@ -1,0 +1,17 @@
+{
+ "flow_name": "Notifications",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/8190d7bf-4096-4e7b-aada-cbeb83966bc6",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

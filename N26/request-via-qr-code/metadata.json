@@ -1,0 +1,21 @@
+{
+ "flow_name": "Request via QR code",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/4f11ed46-a6ee-4030-bfb1-c89063860955",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

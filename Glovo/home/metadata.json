@@ -1,0 +1,29 @@
+{
+ "flow_name": "Home",
+ "app": "Glovo",
+ "mobbin_url": "https://mobbin.com/flows/8aa504fc-6963-4e3f-8ef0-c63a9db48d6a",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

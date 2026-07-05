@@ -1,0 +1,21 @@
+{
+ "flow_name": "Changing date",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/cf05bc65-50b4-4d48-9f7d-d39c797c4dee",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

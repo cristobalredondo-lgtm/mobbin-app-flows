@@ -1,0 +1,17 @@
+{
+ "flow_name": "Account detail",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/d124d2af-2c6c-491a-a753-6c3df6715685",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

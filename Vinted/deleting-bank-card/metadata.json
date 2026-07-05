@@ -1,0 +1,21 @@
+{
+ "flow_name": "Deleting bank card",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/91e99278-d47d-4941-b554-57f0a5c6585a",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

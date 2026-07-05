@@ -1,0 +1,21 @@
+{
+ "flow_name": "Referring a friend",
+ "app": "Noom",
+ "mobbin_url": "https://mobbin.com/flows/388fed67-0b7a-45f3-a67d-0e2f5610f040",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

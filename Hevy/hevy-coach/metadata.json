@@ -1,0 +1,25 @@
+{
+ "flow_name": "Hevy Coach",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/4b6511cb-82e4-4c11-8df5-25bedd3d134a",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

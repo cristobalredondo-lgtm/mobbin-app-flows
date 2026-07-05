@@ -1,0 +1,21 @@
+{
+ "flow_name": "Live Activities",
+ "app": "Apple Fitness",
+ "mobbin_url": "https://mobbin.com/flows/3f3eb7da-5ebd-4bcb-bf0d-8ec2bf1c6bc0",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

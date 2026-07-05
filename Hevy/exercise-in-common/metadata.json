@@ -1,0 +1,17 @@
+{
+ "flow_name": "Exercise in common",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/02b3dfa8-7af0-4796-8a28-bfc18a0780d4",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

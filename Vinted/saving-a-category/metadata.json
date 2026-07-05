@@ -1,0 +1,21 @@
+{
+ "flow_name": "Saving a category",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/81a52561-e915-4d2b-84f1-0b74b33a08e8",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

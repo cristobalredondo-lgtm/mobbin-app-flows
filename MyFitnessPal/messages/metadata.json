@@ -1,0 +1,17 @@
+{
+ "flow_name": "Messages",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/2a8c127f-caf0-468a-bc49-8da3624c01a8",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

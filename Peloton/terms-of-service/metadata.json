@@ -1,0 +1,17 @@
+{
+ "flow_name": "Terms of service",
+ "app": "Peloton",
+ "mobbin_url": "https://mobbin.com/flows/30acf097-79ed-40a0-9b68-6adc06fcfa8a",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

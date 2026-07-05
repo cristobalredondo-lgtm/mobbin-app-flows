@@ -1,0 +1,17 @@
+{
+ "flow_name": "Profile",
+ "app": "Headway",
+ "mobbin_url": "https://mobbin.com/flows/cb0d31b9-2262-4a57-aebc-fc3931687804",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

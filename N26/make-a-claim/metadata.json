@@ -1,0 +1,21 @@
+{
+ "flow_name": "Make a claim",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/3d4c0fe1-cec8-44dd-b64d-722aef50f56f",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

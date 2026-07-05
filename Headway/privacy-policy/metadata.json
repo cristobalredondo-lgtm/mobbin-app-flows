@@ -1,0 +1,17 @@
+{
+ "flow_name": "Privacy policy",
+ "app": "Headway",
+ "mobbin_url": "https://mobbin.com/flows/9703b2af-ec5e-4ceb-8109-cf7b80b24107",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

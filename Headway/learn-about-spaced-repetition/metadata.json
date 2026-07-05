@@ -1,0 +1,21 @@
+{
+ "flow_name": "Learn about spaced repetition",
+ "app": "Headway",
+ "mobbin_url": "https://mobbin.com/flows/d1aac739-414e-453f-a894-593e7ec237f7",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

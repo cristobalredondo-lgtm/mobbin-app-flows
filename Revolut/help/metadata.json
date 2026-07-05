@@ -1,0 +1,17 @@
+{
+ "flow_name": "Help",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/aebedc17-8d59-4e94-8c8f-0f88ed239fa0",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Frequently asked questions",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/25c1ebc3-af72-4d56-86d0-655f00450d4d",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

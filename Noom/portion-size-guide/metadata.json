@@ -1,0 +1,21 @@
+{
+ "flow_name": "Portion size guide",
+ "app": "Noom",
+ "mobbin_url": "https://mobbin.com/flows/573d50ad-4e11-4663-bf09-6fcbc150aaa4",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

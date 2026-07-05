@@ -1,0 +1,21 @@
+{
+ "flow_name": "PDF",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/202a5aa3-1676-454d-a9f4-0199eab2c236",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Gift card preview",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/f816fd84-3077-4203-a651-639094b8c04a",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

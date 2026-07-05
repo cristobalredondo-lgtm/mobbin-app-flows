@@ -1,0 +1,17 @@
+{
+ "flow_name": "Communications",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/7366e619-749d-49ce-b37f-6e553f1c98bf",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Terms of use",
+ "app": "WHOOP",
+ "mobbin_url": "https://mobbin.com/flows/88873287-51c0-4aad-89ff-16cfe1638582",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

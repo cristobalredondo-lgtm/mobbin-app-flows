@@ -1,0 +1,17 @@
+{
+ "flow_name": "Filtering history",
+ "app": "The Outsiders",
+ "mobbin_url": "https://mobbin.com/flows/395a6d5f-b0a3-4d20-87cd-6192e9f7d725",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

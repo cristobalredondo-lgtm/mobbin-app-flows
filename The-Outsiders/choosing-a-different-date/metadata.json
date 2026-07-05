@@ -1,0 +1,25 @@
+{
+ "flow_name": "Choosing a different date",
+ "app": "The Outsiders",
+ "mobbin_url": "https://mobbin.com/flows/24c03469-0108-40dc-a432-c22efc9633aa",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

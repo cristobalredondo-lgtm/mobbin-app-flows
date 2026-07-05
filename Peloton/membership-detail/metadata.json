@@ -1,0 +1,21 @@
+{
+ "flow_name": "Membership detail",
+ "app": "Peloton",
+ "mobbin_url": "https://mobbin.com/flows/a23d22a4-e913-4a66-9918-7c4af9113bf2",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

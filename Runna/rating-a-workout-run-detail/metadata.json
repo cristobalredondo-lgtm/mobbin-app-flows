@@ -1,0 +1,21 @@
+{
+ "flow_name": "Rating a workout (run detail)",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/90a5ace5-456e-43f8-89b5-dca6df020b1f",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Logging out",
+ "app": "Equinox+",
+ "mobbin_url": "https://mobbin.com/flows/b9303b9a-0495-4060-92cc-985662e3a287",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

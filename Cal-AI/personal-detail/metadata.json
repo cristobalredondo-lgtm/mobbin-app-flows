@@ -1,0 +1,17 @@
+{
+ "flow_name": "Personal detail",
+ "app": "Cal AI",
+ "mobbin_url": "https://mobbin.com/flows/51523929-aa41-403d-800c-f17047223306",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

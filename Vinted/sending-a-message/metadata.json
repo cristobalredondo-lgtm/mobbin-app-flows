@@ -1,0 +1,21 @@
+{
+ "flow_name": "Sending a message",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/2b63cf84-4ba6-48a5-a1c4-19be3fa07949",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Inbox",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/dd38844d-2e73-4de9-83dd-ae819d118deb",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

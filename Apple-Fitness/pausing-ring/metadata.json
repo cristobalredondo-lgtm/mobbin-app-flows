@@ -1,0 +1,21 @@
+{
+ "flow_name": "Pausing ring",
+ "app": "Apple Fitness",
+ "mobbin_url": "https://mobbin.com/flows/84789cb9-1f75-49ea-a5d2-43491facb92c",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

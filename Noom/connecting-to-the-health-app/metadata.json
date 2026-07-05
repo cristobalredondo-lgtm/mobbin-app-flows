@@ -1,0 +1,21 @@
+{
+ "flow_name": "Connecting to the health app",
+ "app": "Noom",
+ "mobbin_url": "https://mobbin.com/flows/5f7022a5-3d59-4516-9370-d78b087ba294",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

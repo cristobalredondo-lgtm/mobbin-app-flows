@@ -1,0 +1,26 @@
+{
+  "flow_name": "Completing profile setup",
+  "mobbin_url": "https://mobbin.com/flows/52ee0741-9339-4426-b48a-5d5521648245",
+  "screen_count": 18,
+  "complete": true,
+  "screens": [
+    {"position":1,"screen_id":"a9a2bc79","file":"01.webp"},
+    {"position":2,"screen_id":"35166d20","file":"02.webp"},
+    {"position":3,"screen_id":"f1e9c0dd","file":"03.webp"},
+    {"position":4,"screen_id":"c746c04a","file":"04.webp"},
+    {"position":5,"screen_id":"5211f64d","file":"05.webp"},
+    {"position":6,"screen_id":"a0c214dd","file":"06.webp"},
+    {"position":7,"screen_id":"c8a449d9","file":"07.webp"},
+    {"position":8,"screen_id":"c0d38751","file":"08.webp"},
+    {"position":9,"screen_id":"24a7f052","file":"09.webp"},
+    {"position":10,"screen_id":"31220e79","file":"10.webp"},
+    {"position":11,"screen_id":"222b1212","file":"11.webp"},
+    {"position":12,"screen_id":"24ef3732","file":"12.webp"},
+    {"position":13,"screen_id":"e5ffa0fc","file":"13.webp"},
+    {"position":14,"screen_id":"6f25849b","file":"14.webp"},
+    {"position":15,"screen_id":"a1da48cd","file":"15.webp"},
+    {"position":16,"screen_id":"8c49e5cf","file":"16.webp"},
+    {"position":17,"screen_id":"57c50407","file":"17.webp"},
+    {"position":18,"screen_id":"0cd621cb","file":"18.webp"}
+  ]
+}

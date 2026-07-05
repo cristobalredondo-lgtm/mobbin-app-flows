@@ -1,0 +1,17 @@
+{
+ "flow_name": "Data sources and access",
+ "app": "Apple Health",
+ "mobbin_url": "https://mobbin.com/flows/743b913f-f645-4430-b2bd-543ab0dcd491",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

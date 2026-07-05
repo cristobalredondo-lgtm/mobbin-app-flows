@@ -1,0 +1,21 @@
+{
+ "flow_name": "Joining a team",
+ "app": "Ladder",
+ "mobbin_url": "https://mobbin.com/flows/977f00e3-6d78-45f3-bd96-d6dc15dafb78",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Scan a card",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/7bc7d160-4e93-4fa2-96b5-9bd3e11022cf",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

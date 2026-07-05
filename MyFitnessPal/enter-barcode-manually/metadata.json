@@ -1,0 +1,17 @@
+{
+ "flow_name": "Enter barcode manually",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/378041c8-96c7-4cfa-9ed5-c08bfa5f929e",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Searching Equinox+",
+ "app": "Equinox+",
+ "mobbin_url": "https://mobbin.com/flows/d6955e6e-b459-4119-87cb-80701038c459",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

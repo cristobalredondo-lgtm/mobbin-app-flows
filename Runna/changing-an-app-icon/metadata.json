@@ -1,0 +1,21 @@
+{
+ "flow_name": "Changing an app icon",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/9de26291-9e90-4362-94f8-3accb60b5eb5",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

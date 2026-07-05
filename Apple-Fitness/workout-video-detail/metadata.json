@@ -1,0 +1,25 @@
+{
+ "flow_name": "Workout video detail",
+ "app": "Apple Fitness",
+ "mobbin_url": "https://mobbin.com/flows/88524907-b8b4-4844-84c8-b31b238d3994",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

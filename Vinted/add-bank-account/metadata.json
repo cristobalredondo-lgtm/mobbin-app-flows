@@ -1,0 +1,17 @@
+{
+ "flow_name": "Add bank account",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/b9cd8709-3893-447a-8176-6e269f9e132e",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

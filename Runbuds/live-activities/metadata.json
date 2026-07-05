@@ -1,0 +1,13 @@
+{
+ "flow_name": "Live Activities",
+ "app": "Runbuds",
+ "mobbin_url": "https://mobbin.com/flows/f3cf10f7-5f15-4fbf-8d5b-4902279f06e0",
+ "screen_count": 1,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  }
+ ]
+}

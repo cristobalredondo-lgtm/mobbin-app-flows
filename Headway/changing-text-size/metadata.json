@@ -1,0 +1,21 @@
+{
+ "flow_name": "Changing text size",
+ "app": "Headway",
+ "mobbin_url": "https://mobbin.com/flows/105ea010-9050-42de-9425-e43bb6cc35f2",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

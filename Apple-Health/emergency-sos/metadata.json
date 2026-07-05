@@ -1,0 +1,21 @@
+{
+ "flow_name": "Emergency SOS",
+ "app": "Apple Health",
+ "mobbin_url": "https://mobbin.com/flows/a1329db0-9725-4444-8798-216c201e5561",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Switching to full screen",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/c5d76bc2-eb52-49ea-a90f-c32be382512c",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

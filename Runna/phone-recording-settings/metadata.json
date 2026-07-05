@@ -1,0 +1,21 @@
+{
+ "flow_name": "Phone recording settings",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/dfca2ce6-5f9c-4474-b421-4e03fe2320ae",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Terms and conditions",
+ "app": "Any Distance",
+ "mobbin_url": "https://mobbin.com/flows/dd883b15-011a-4afa-98d0-58412e43d231",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

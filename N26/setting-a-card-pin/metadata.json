@@ -1,0 +1,29 @@
+{
+ "flow_name": "Setting a card PIN",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/03b70231-fde2-4e2b-98de-9146ebdad5b9",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

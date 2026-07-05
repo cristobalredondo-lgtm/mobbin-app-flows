@@ -1,0 +1,17 @@
+{
+ "flow_name": "Delete your account",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/cadbfdea-a5a3-481d-a48f-ad5a5a959f05",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

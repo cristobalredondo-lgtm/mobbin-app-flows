@@ -1,0 +1,21 @@
+{
+ "flow_name": "Shoe detail",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/f497d9c8-8b45-4a5a-9768-dcfce92ea30d",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Monthly activities",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/803747cd-4dac-4e15-8e38-401527e19164",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

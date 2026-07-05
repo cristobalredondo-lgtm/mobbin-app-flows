@@ -1,0 +1,21 @@
+{
+ "flow_name": "Logging out",
+ "app": "Yuka",
+ "mobbin_url": "https://mobbin.com/flows/5c4a9f1a-1ddd-4f45-9994-c5126ef5e7e3",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

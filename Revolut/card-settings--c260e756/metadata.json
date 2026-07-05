@@ -1,0 +1,17 @@
+{
+ "flow_name": "Card settings",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/c260e756-09e3-4e41-ae17-34df9676a5d5",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

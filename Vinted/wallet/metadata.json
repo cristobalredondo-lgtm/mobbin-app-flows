@@ -1,0 +1,17 @@
+{
+ "flow_name": "Wallet",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/6c756dd6-46fa-4c61-9e35-b6aefa45c113",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

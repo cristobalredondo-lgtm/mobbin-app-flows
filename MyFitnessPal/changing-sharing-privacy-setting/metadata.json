@@ -1,0 +1,25 @@
+{
+ "flow_name": "Changing sharing & privacy setting",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/1cfb05b9-fc6a-4a03-9bf8-87b1963c122b",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

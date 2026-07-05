@@ -1,0 +1,25 @@
+{
+ "flow_name": "Starting a workout",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/5ea38664-0a6d-4782-86bf-94f3bbed21b8",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

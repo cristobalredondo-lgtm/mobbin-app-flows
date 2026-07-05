@@ -1,0 +1,25 @@
+{
+ "flow_name": "Pairing a smartphone",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/09189a43-617d-469f-97d2-9e4974284c57",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

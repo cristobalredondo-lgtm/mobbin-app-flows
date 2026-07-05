@@ -1,0 +1,29 @@
+{
+ "flow_name": "Switching to horizontal view",
+ "app": "Peloton",
+ "mobbin_url": "https://mobbin.com/flows/6af11bce-2d78-4d02-8dae-000c6b77a6e8",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

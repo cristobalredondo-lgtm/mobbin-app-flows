@@ -1,0 +1,21 @@
+{
+ "flow_name": "Transactions by category",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/1840e03a-29bf-48ef-ade4-a6acdbb9a4e2",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

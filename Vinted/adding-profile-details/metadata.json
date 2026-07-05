@@ -1,0 +1,17 @@
+{
+ "flow_name": "Adding profile details",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/ede9437e-3866-432c-87e8-c78a5bbcaa66",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

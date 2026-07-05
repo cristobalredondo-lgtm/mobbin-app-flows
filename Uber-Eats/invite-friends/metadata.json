@@ -1,0 +1,18 @@
+{
+ "flow_name": "Invite friends",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/9eadcf0a-e5b6-49b8-94f1-003f8902d427",
+ "screen_count": 2,
+ "complete": false,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ],
+ "missing": 1
+}

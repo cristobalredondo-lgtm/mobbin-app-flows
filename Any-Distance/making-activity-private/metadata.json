@@ -1,0 +1,17 @@
+{
+ "flow_name": "Making activity private",
+ "app": "Any Distance",
+ "mobbin_url": "https://mobbin.com/flows/cd75b6df-6c15-4ea3-b0c3-fc81fe3d9127",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

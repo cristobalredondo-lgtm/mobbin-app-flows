@@ -1,0 +1,17 @@
+{
+ "flow_name": "Plan guide",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/60a0b352-0267-480e-8f89-a9220433b728",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

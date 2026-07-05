@@ -1,0 +1,25 @@
+{
+ "flow_name": "Archiving a medication",
+ "app": "Apple Health",
+ "mobbin_url": "https://mobbin.com/flows/86642c72-14e2-4ecb-a686-9f686d641952",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

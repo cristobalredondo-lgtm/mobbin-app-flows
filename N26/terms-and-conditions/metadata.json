@@ -1,0 +1,17 @@
+{
+ "flow_name": "Terms and Conditions",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/55759f9f-0528-4d5d-9c4c-8d98426e7b1d",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

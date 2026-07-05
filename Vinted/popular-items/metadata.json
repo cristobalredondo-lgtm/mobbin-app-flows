@@ -1,0 +1,25 @@
+{
+ "flow_name": "Popular items",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/c583c13b-0231-4144-94b2-ce7f01c57503",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

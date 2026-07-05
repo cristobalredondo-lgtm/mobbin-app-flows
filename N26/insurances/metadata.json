@@ -1,0 +1,17 @@
+{
+ "flow_name": "Insurances",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/27d2caee-7c2d-4812-91a8-c130486c9fee",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

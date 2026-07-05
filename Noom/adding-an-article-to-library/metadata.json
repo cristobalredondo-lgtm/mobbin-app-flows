@@ -1,0 +1,17 @@
+{
+ "flow_name": "Adding an article to library",
+ "app": "Noom",
+ "mobbin_url": "https://mobbin.com/flows/078eaeb6-0e4f-4c6c-a3b8-6aa32b580edc",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "FAQ",
+ "app": "Any Distance",
+ "mobbin_url": "https://mobbin.com/flows/24af296e-baf2-40a1-a27c-a4eaca98cbbb",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

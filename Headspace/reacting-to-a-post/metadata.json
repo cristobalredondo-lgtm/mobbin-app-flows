@@ -1,0 +1,25 @@
+{
+ "flow_name": "Reacting to a post",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/f9165bae-ae27-45f3-a679-da6174b43c2c",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

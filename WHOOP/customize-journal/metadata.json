@@ -1,0 +1,17 @@
+{
+ "flow_name": "Customize journal",
+ "app": "WHOOP",
+ "mobbin_url": "https://mobbin.com/flows/446c33b5-c15c-4b4a-adda-8ebdf34c08bb",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Switching profile",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/b2d89791-5b56-441e-8b1b-0b9e65013302",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Reporting a user",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/1d2cef64-7724-485c-9589-d6a15dd848cd",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

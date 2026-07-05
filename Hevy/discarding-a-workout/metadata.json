@@ -1,0 +1,17 @@
+{
+ "flow_name": "Discarding a workout",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/93017c0f-88bb-4d12-8cec-d68083fb6583",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

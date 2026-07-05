@@ -1,0 +1,25 @@
+{
+ "flow_name": "Adding a target distance",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/258d22f1-692f-40c5-bc41-f9ebcd279cb2",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

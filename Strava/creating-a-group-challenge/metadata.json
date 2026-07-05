@@ -1,0 +1,61 @@
+{
+ "flow_name": "Creating a group challenge",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/99c7f52e-f59c-417d-ac9f-6159061dd3eb",
+ "screen_count": 13,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  },
+  {
+   "position": 6,
+   "file": "06.webp"
+  },
+  {
+   "position": 7,
+   "file": "07.webp"
+  },
+  {
+   "position": 8,
+   "file": "08.webp"
+  },
+  {
+   "position": 9,
+   "file": "09.webp"
+  },
+  {
+   "position": 10,
+   "file": "10.webp"
+  },
+  {
+   "position": 11,
+   "file": "11.webp"
+  },
+  {
+   "position": 12,
+   "file": "12.webp"
+  },
+  {
+   "position": 13,
+   "file": "13.webp"
+  }
+ ]
+}

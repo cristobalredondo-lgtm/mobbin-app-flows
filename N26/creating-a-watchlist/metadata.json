@@ -1,0 +1,21 @@
+{
+ "flow_name": "Creating a watchlist",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/84490c0d-2d07-4d8f-944d-5b625362196c",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

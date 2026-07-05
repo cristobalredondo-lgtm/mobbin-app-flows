@@ -1,0 +1,21 @@
+{
+ "flow_name": "Tax information",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/483fb39a-8ab5-4dd3-a333-84ac2541f331",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

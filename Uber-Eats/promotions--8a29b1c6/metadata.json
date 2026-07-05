@@ -1,0 +1,29 @@
+{
+ "flow_name": "Promotions",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/8a29b1c6-a4c5-45b5-abd4-729b612b0973",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

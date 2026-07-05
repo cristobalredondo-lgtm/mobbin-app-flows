@@ -1,0 +1,21 @@
+{
+ "flow_name": "Business hub",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/48565624-f3a1-41b9-9fc0-42b4fa3f7ff3",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

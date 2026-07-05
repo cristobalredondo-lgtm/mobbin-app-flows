@@ -1,0 +1,17 @@
+{
+ "flow_name": "Noom's color system",
+ "app": "Noom",
+ "mobbin_url": "https://mobbin.com/flows/9f46e66f-7be9-447e-9f7c-1faafd05cf2e",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

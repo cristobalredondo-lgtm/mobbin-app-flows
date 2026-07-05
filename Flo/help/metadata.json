@@ -1,0 +1,29 @@
+{
+ "flow_name": "Help",
+ "app": "Flo",
+ "mobbin_url": "https://mobbin.com/flows/843b045d-de52-4c66-8727-bb2e315b0e0d",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Editing a title",
+ "app": "The Outsiders",
+ "mobbin_url": "https://mobbin.com/flows/fc361537-6fb9-4569-aa1e-65c10e46499c",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Gift a membership",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/ae45349b-57f4-4dcc-b60b-f02c7eb86cfa",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

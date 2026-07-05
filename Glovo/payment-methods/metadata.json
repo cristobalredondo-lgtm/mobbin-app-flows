@@ -1,0 +1,21 @@
+{
+ "flow_name": "Payment methods",
+ "app": "Glovo",
+ "mobbin_url": "https://mobbin.com/flows/d0b8ef03-9545-448d-a063-22b176efc933",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

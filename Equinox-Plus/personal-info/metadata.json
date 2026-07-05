@@ -1,0 +1,17 @@
+{
+ "flow_name": "Personal info",
+ "app": "Equinox+",
+ "mobbin_url": "https://mobbin.com/flows/2b89bd11-68af-4a3c-8c95-54cac02038e0",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

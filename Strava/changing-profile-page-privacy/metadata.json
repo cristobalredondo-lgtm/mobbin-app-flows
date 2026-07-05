@@ -1,0 +1,21 @@
+{
+ "flow_name": "Changing profile page privacy",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/f0fd32e4-c958-4760-bfcd-61656664599e",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

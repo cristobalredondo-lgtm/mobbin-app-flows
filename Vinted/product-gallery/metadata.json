@@ -1,0 +1,21 @@
+{
+ "flow_name": "Product gallery",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/e3a85241-fe52-4096-8cde-fe9ce72e7507",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

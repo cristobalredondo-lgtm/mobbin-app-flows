@@ -1,0 +1,17 @@
+{
+ "flow_name": "Body distribution",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/2004e697-9d21-42a7-bcb6-e89ac2239fa5",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

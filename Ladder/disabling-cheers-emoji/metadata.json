@@ -1,0 +1,21 @@
+{
+ "flow_name": "Disabling cheers emoji",
+ "app": "Ladder",
+ "mobbin_url": "https://mobbin.com/flows/3a24fedc-f674-4273-81cb-cec22119c4e7",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

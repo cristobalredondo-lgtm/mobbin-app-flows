@@ -1,0 +1,21 @@
+{
+ "flow_name": "Logging out",
+ "app": "Cal AI",
+ "mobbin_url": "https://mobbin.com/flows/d4c08686-e6c1-45b9-a425-4ea80a0f6ac4",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

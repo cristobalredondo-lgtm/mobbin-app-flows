@@ -1,0 +1,17 @@
+{
+ "flow_name": "Nutrition facts",
+ "app": "Noom",
+ "mobbin_url": "https://mobbin.com/flows/f0f68475-b323-4915-8afd-8d7202f9885d",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

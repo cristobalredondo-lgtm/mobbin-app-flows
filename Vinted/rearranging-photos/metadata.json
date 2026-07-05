@@ -1,0 +1,21 @@
+{
+ "flow_name": "Rearranging photos",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/53ae9684-a3b3-42b4-997e-7e7915d96152",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

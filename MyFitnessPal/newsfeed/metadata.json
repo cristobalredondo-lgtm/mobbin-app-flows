@@ -1,0 +1,25 @@
+{
+ "flow_name": "Newsfeed",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/0e810817-8fd8-4c8a-aa16-05ddc83ea86e",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

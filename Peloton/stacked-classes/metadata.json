@@ -1,0 +1,17 @@
+{
+ "flow_name": "Stacked classes",
+ "app": "Peloton",
+ "mobbin_url": "https://mobbin.com/flows/d7d9c0db-b642-48d8-b0f2-6c070546ee1b",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

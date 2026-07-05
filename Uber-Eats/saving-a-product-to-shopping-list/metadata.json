@@ -1,0 +1,21 @@
+{
+ "flow_name": "Saving a product to shopping list",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/15659e45-0f88-4eb9-ab3a-0eec74255b5c",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

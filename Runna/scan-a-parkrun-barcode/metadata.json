@@ -1,0 +1,21 @@
+{
+ "flow_name": "Scan a parkrun barcode",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/a0dc55a5-7d38-4a99-8375-4f3b5fa754dc",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

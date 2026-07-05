@@ -1,0 +1,21 @@
+{
+ "flow_name": "Library",
+ "app": "Headway",
+ "mobbin_url": "https://mobbin.com/flows/ebc97dfe-c9b3-43f4-b8d4-dc2ee9eafbde",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

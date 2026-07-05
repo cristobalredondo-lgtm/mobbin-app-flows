@@ -1,0 +1,21 @@
+{
+ "flow_name": "Lap analysis",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/ad5beb80-c214-42d9-a13d-638b156fff05",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

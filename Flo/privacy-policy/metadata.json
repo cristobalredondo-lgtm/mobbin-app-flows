@@ -1,0 +1,17 @@
+{
+ "flow_name": "Privacy policy",
+ "app": "Flo",
+ "mobbin_url": "https://mobbin.com/flows/fcac6853-5702-429c-a8eb-12e0f040af63",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

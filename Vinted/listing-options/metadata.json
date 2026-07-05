@@ -1,0 +1,17 @@
+{
+ "flow_name": "Listing options",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/499c85c6-2d26-40a4-8c00-9837405027ae",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

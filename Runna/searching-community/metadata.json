@@ -1,0 +1,29 @@
+{
+ "flow_name": "Searching community",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/a4a38dc9-a469-4fd2-88fc-393f32bea177",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Widgets",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/705b882c-1e35-42da-a00f-429347ac081b",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

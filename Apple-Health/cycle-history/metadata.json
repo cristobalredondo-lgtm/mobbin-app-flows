@@ -1,0 +1,17 @@
+{
+ "flow_name": "Cycle history",
+ "app": "Apple Health",
+ "mobbin_url": "https://mobbin.com/flows/394d58c2-04dd-4040-89cf-869965d196a4",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

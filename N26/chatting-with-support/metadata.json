@@ -1,0 +1,21 @@
+{
+ "flow_name": "Chatting with support",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/1a8a6666-1f12-45a6-8c8f-958cb232ca01",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

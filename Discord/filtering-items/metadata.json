@@ -1,0 +1,21 @@
+{
+ "flow_name": "Filtering items",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/23acf9cf-beab-4cfa-b996-d4b4d13db689",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

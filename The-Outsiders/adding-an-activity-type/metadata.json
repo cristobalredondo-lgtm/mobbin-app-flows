@@ -1,0 +1,21 @@
+{
+ "flow_name": "Adding an activity type",
+ "app": "The Outsiders",
+ "mobbin_url": "https://mobbin.com/flows/f5db6ba7-a16a-4098-87f8-a1ccdb385bc4",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

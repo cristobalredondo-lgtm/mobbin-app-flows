@@ -1,0 +1,21 @@
+{
+ "flow_name": "Today",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/0d378fe4-9d58-47ee-8b76-50e77b3d7674",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

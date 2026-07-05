@@ -1,0 +1,21 @@
+{
+ "flow_name": "Inviting a friend",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/ec0fceb3-48b9-47ba-8668-f6ce92605110",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

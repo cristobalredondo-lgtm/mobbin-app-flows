@@ -1,0 +1,17 @@
+{
+ "flow_name": "Foreign currency transfer",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/6cfd73a3-7fd5-4ec7-b583-0f8039093568",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

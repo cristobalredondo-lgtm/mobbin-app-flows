@@ -1,0 +1,21 @@
+{
+ "flow_name": "Discover",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/d88f6695-a448-423c-911d-713fa34d0a5a",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Personal & fitness detail",
+ "app": "The Outsiders",
+ "mobbin_url": "https://mobbin.com/flows/355cfb2a-d43e-4e66-8520-e367da565cfc",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

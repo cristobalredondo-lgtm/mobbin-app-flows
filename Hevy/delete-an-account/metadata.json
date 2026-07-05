@@ -1,0 +1,13 @@
+{
+ "flow_name": "Delete an account",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/dce2852e-11f5-44b4-bcc9-21f2be22d059",
+ "screen_count": 1,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  }
+ ]
+}

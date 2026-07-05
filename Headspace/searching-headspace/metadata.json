@@ -1,0 +1,25 @@
+{
+ "flow_name": "Searching Headspace",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/051e48f5-734d-4f5a-a1bc-60912ef57abf",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

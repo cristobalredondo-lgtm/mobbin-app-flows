@@ -1,0 +1,25 @@
+{
+ "flow_name": "Changing measurement unit",
+ "app": "Apple Health",
+ "mobbin_url": "https://mobbin.com/flows/1e8f68dd-0c3b-4462-879e-a6d41030b8a0",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

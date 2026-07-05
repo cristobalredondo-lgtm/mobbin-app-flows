@@ -1,0 +1,17 @@
+{
+ "flow_name": "Edit dashboard",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/604a364b-35ce-4fda-aa6a-13f4d440d551",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

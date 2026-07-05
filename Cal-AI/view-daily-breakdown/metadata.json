@@ -1,0 +1,21 @@
+{
+ "flow_name": "View daily breakdown",
+ "app": "Cal AI",
+ "mobbin_url": "https://mobbin.com/flows/54a9e169-cdb2-4b4f-9bf9-b60222f35c50",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Blocking a user",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/1cbfdbf9-d9b2-4077-bbb0-49fb57aa934f",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

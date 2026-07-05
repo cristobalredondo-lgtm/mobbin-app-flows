@@ -1,0 +1,17 @@
+{
+ "flow_name": "Liking a session",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/2b0e629d-4669-48b4-abfc-784004d75eea",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

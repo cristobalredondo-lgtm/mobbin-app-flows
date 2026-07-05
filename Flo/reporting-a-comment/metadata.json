@@ -1,0 +1,29 @@
+{
+ "flow_name": "Reporting a comment",
+ "app": "Flo",
+ "mobbin_url": "https://mobbin.com/flows/cd549f05-89e6-4a17-ad4b-27e6c8b68053",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

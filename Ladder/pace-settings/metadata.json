@@ -1,0 +1,17 @@
+{
+ "flow_name": "Pace settings",
+ "app": "Ladder",
+ "mobbin_url": "https://mobbin.com/flows/ec4b7f83-d86a-4cee-b5dc-1af8a3341b01",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

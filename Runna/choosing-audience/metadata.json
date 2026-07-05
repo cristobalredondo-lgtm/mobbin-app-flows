@@ -1,0 +1,21 @@
+{
+ "flow_name": "Choosing audience",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/2d97de76-1809-444d-be9b-fc4f02fe0505",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

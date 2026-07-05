@@ -1,0 +1,17 @@
+{
+ "flow_name": "Following a category",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/184a538e-475f-4e20-8c5e-f701cc3e8874",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

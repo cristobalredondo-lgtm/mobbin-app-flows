@@ -1,0 +1,17 @@
+{
+ "flow_name": "Blocked users",
+ "app": "Nike Training Club",
+ "mobbin_url": "https://mobbin.com/flows/9a800df6-8d1b-4528-bb4d-9e4ffcf961d3",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Account details",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/1bd948e2-89de-429a-af9e-c7b016558d04",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

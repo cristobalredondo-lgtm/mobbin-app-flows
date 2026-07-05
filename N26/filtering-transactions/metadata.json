@@ -1,0 +1,29 @@
+{
+ "flow_name": "Filtering transactions",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/9891f65d-f6bc-497d-858b-b55f65c38fff",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

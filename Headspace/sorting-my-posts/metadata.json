@@ -1,0 +1,21 @@
+{
+ "flow_name": "Sorting my posts",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/e9efda3b-64e6-4e41-8a27-8bf5b23de225",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

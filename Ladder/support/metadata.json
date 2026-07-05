@@ -1,0 +1,17 @@
+{
+ "flow_name": "Support",
+ "app": "Ladder",
+ "mobbin_url": "https://mobbin.com/flows/6b00c74b-9881-45ed-be31-b38107752d55",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

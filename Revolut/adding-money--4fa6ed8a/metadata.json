@@ -1,0 +1,41 @@
+{
+ "flow_name": "Adding money",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/4fa6ed8a-0dd1-4d96-bd34-deedec6f9630",
+ "screen_count": 8,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  },
+  {
+   "position": 6,
+   "file": "06.webp"
+  },
+  {
+   "position": 7,
+   "file": "07.webp"
+  },
+  {
+   "position": 8,
+   "file": "08.webp"
+  }
+ ]
+}

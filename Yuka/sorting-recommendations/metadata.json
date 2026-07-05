@@ -1,0 +1,21 @@
+{
+ "flow_name": "Sorting recommendations",
+ "app": "Yuka",
+ "mobbin_url": "https://mobbin.com/flows/37fa78b6-5e98-4ca4-85c8-f14d1b8ef39c",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

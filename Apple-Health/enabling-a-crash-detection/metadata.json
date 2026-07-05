@@ -1,0 +1,17 @@
+{
+ "flow_name": "Enabling a crash detection",
+ "app": "Apple Health",
+ "mobbin_url": "https://mobbin.com/flows/5bccd175-8464-4fef-8958-87ab42b65074",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

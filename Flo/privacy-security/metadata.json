@@ -1,0 +1,25 @@
+{
+ "flow_name": "Privacy & security",
+ "app": "Flo",
+ "mobbin_url": "https://mobbin.com/flows/7b90ff68-c1a8-4506-9861-52cc65ac60dc",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

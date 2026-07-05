@@ -1,0 +1,21 @@
+{
+ "flow_name": "Removing a scheduled class",
+ "app": "Peloton",
+ "mobbin_url": "https://mobbin.com/flows/366194e1-d427-4772-a586-abe5510501de",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

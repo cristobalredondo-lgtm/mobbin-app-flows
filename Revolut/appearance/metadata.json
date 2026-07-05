@@ -1,0 +1,17 @@
+{
+ "flow_name": "Appearance",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/17962d41-8e51-4734-8ce8-5a61f6365c04",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "eSIM",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/b1d44829-8231-4ee2-8700-178249f320a2",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

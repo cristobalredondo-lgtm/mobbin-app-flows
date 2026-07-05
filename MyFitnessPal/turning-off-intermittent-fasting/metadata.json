@@ -1,0 +1,21 @@
+{
+ "flow_name": "Turning off intermittent fasting",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/2ee9e46a-de56-4f62-b3e9-71adecefd11f",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Mindful moments",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/f45c3cdc-88ce-4edb-a249-c573620c611a",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

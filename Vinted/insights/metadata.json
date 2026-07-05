@@ -1,0 +1,21 @@
+{
+ "flow_name": "Insights",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/26115726-a292-4eb2-859e-d9d5a016396f",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

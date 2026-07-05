@@ -1,0 +1,21 @@
+{
+ "flow_name": "Exporting information",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/c6391c68-379f-4e3b-8c08-b99b87c6c604",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

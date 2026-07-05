@@ -1,0 +1,17 @@
+{
+ "flow_name": "Create a monthly budget",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/beecde59-c406-42e0-91aa-2aca8158e51c",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

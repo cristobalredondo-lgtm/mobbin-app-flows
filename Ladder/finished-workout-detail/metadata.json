@@ -1,0 +1,25 @@
+{
+ "flow_name": "Finished workout detail",
+ "app": "Ladder",
+ "mobbin_url": "https://mobbin.com/flows/90c73459-9dfe-43c4-872b-ecef71bf8131",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

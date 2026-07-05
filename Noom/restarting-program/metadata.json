@@ -1,0 +1,17 @@
+{
+ "flow_name": "Restarting program",
+ "app": "Noom",
+ "mobbin_url": "https://mobbin.com/flows/53bf8c95-9b8e-4417-8871-3d172e0be338",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

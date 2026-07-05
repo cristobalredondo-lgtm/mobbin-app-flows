@@ -1,0 +1,21 @@
+{
+ "flow_name": "Changing workout visibility",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/af5de946-6841-49bf-b827-07de0f5e0cf8",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

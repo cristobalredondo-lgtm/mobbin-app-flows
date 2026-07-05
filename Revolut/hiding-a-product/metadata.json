@@ -1,0 +1,21 @@
+{
+ "flow_name": "Hiding a product",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/a76e3998-dcb1-46b7-9b92-61f8f10712d9",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

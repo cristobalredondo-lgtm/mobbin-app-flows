@@ -1,0 +1,21 @@
+{
+ "flow_name": "Messages",
+ "app": "Flo",
+ "mobbin_url": "https://mobbin.com/flows/d944ce1b-8b62-42e5-abde-4a9613eaa934",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Bookmarking a class",
+ "app": "Peloton",
+ "mobbin_url": "https://mobbin.com/flows/8e642eb0-7d37-4489-b3b7-1310f51ff5b7",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Privacy policy",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/19c64b1a-f4b3-4d76-b77a-a69fa3fbac0d",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

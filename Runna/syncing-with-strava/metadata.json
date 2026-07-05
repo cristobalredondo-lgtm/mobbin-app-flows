@@ -1,0 +1,21 @@
+{
+ "flow_name": "Syncing with Strava",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/d2c8d8e4-28c7-4e40-ab24-24b8aff5d356",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

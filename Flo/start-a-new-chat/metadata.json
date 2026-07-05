@@ -1,0 +1,29 @@
+{
+ "flow_name": "Start a new chat",
+ "app": "Flo",
+ "mobbin_url": "https://mobbin.com/flows/2fd4ac09-0eee-4a24-82d4-3c74900aeb73",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

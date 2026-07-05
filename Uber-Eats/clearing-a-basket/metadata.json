@@ -1,0 +1,21 @@
+{
+ "flow_name": "Clearing a basket",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/a3d70bca-30c7-4213-8ba4-c6fcb22839e2",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

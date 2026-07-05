@@ -1,0 +1,25 @@
+{
+ "flow_name": "Route tracker",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/e5cc9507-9fdd-41f1-9762-d1d917bf9934",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

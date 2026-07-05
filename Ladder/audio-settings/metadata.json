@@ -1,0 +1,17 @@
+{
+ "flow_name": "Audio settings",
+ "app": "Ladder",
+ "mobbin_url": "https://mobbin.com/flows/192a9261-c678-44a1-a7ba-07846511f581",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

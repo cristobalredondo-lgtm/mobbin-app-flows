@@ -1,0 +1,25 @@
+{
+ "flow_name": "Movement library",
+ "app": "Equinox+",
+ "mobbin_url": "https://mobbin.com/flows/cdad1c34-cc9b-477d-8f0e-4f30a4cbdb44",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

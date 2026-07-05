@@ -1,0 +1,17 @@
+{
+ "flow_name": "My orders",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/eac5515b-d8c9-475f-99f9-e0fa176217f5",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

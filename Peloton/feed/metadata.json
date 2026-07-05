@@ -1,0 +1,21 @@
+{
+ "flow_name": "Feed",
+ "app": "Peloton",
+ "mobbin_url": "https://mobbin.com/flows/964cc2d6-30f1-4898-827c-24a10c41d2cf",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

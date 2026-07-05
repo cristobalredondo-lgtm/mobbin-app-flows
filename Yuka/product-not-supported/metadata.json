@@ -1,0 +1,17 @@
+{
+ "flow_name": "Product not supported",
+ "app": "Yuka",
+ "mobbin_url": "https://mobbin.com/flows/8464e117-aafd-42ae-a316-26173f1b6cba",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

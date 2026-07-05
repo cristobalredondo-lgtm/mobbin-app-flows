@@ -1,0 +1,17 @@
+{
+ "flow_name": "About your teacher",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/38430be6-4ace-44a2-8d31-59d827f01010",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

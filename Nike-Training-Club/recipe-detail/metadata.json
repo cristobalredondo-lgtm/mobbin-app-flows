@@ -1,0 +1,29 @@
+{
+ "flow_name": "Recipe detail",
+ "app": "Nike Training Club",
+ "mobbin_url": "https://mobbin.com/flows/c402ce0f-aedd-4b55-8468-933d65fa2ffa",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

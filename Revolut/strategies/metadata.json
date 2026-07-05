@@ -1,0 +1,21 @@
+{
+ "flow_name": "Strategies",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/f08c7b9f-58c9-4a2e-bd2c-20ad106feecd",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Logging out",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/9c306582-d87d-4a58-9f94-922c3c2b4d78",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

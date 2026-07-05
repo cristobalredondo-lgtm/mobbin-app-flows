@@ -1,0 +1,21 @@
+{
+ "flow_name": "Deleting an account",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/8e2d35f2-e5de-406c-939f-28d33b252dcb",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "flow_name": "Help center",
+ "app": "WHOOP",
+ "mobbin_url": "https://mobbin.com/flows/1c49a04e-6592-4d85-a4a8-e3cc54c74173",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

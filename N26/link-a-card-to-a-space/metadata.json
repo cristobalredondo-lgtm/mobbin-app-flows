@@ -1,0 +1,21 @@
+{
+ "flow_name": "Link a card to a space",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/1a9bc252-e466-4014-bbd3-7c1b59a38986",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

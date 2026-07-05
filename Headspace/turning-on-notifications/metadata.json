@@ -1,0 +1,21 @@
+{
+ "flow_name": "Turning on notifications",
+ "app": "Headspace",
+ "mobbin_url": "https://mobbin.com/flows/b41a3e7f-8a2f-465b-8d07-d770eb16d222",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

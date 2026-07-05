@@ -1,0 +1,17 @@
+{
+ "flow_name": "Clubs",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/1be7b533-33a5-409c-ba42-c1bba22d61eb",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

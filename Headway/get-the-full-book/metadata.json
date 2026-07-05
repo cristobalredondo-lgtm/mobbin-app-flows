@@ -1,0 +1,17 @@
+{
+ "flow_name": "Get the full book",
+ "app": "Headway",
+ "mobbin_url": "https://mobbin.com/flows/760737fc-6148-4296-bbfd-0181397c83a0",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

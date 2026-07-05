@@ -1,0 +1,41 @@
+{
+ "flow_name": "Customizing a meal",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/7e5b1aa3-9a45-4d90-8d7a-99b05b751926",
+ "screen_count": 8,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  },
+  {
+   "position": 6,
+   "file": "06.webp"
+  },
+  {
+   "position": 7,
+   "file": "07.webp"
+  },
+  {
+   "position": 8,
+   "file": "08.webp"
+  }
+ ]
+}

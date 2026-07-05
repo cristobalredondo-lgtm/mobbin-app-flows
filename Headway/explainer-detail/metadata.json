@@ -1,0 +1,25 @@
+{
+ "flow_name": "Explainer detail",
+ "app": "Headway",
+ "mobbin_url": "https://mobbin.com/flows/00bbeb73-9cfb-47ef-b6b6-039b223b7e74",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

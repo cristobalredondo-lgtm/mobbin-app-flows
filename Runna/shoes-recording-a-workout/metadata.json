@@ -1,0 +1,17 @@
+{
+ "flow_name": "Shoes (recording a workout)",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/39a2210f-1e68-4010-8e21-ee0c832df043",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

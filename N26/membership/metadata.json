@@ -1,0 +1,17 @@
+{
+ "flow_name": "Membership",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/825b35f7-02db-476e-b64f-f68c5ef30ed0",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

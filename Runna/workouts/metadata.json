@@ -1,0 +1,17 @@
+{
+ "flow_name": "Workouts",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/ce05186d-472b-44bd-97c3-780a1c643bc2",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

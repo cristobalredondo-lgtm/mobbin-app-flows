@@ -1,0 +1,29 @@
+{
+ "flow_name": "Changing water intake settings",
+ "app": "Cal AI",
+ "mobbin_url": "https://mobbin.com/flows/90e209e3-2064-4ccf-83ce-f2fad8e2f390",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

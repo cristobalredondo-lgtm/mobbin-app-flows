@@ -1,0 +1,21 @@
+{
+ "flow_name": "Deleting item",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/51339ac5-e634-4019-94ff-06b3175b3b5d",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Logging out",
+ "app": "Nike Training Club",
+ "mobbin_url": "https://mobbin.com/flows/561d0077-1f1b-42fb-8dd5-e9d27d001a6c",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

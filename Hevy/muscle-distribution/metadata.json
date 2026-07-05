@@ -1,0 +1,21 @@
+{
+ "flow_name": "Muscle distribution",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/db80a75f-dc1a-4c84-8283-459fb47de5d3",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

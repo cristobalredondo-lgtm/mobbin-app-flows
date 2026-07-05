@@ -1,0 +1,29 @@
+{
+ "flow_name": "ETF detail",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/e3312495-0f49-4c32-8a3e-53e21f841a3f",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

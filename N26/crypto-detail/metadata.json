@@ -1,0 +1,21 @@
+{
+ "flow_name": "Crypto detail",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/a22a6272-84d3-4855-9e53-a5896da7c2aa",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

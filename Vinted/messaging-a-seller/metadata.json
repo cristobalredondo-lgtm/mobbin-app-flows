@@ -1,0 +1,25 @@
+{
+ "flow_name": "Messaging a seller",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/63dd9766-37f1-4a1a-9148-2ce0a5ed5740",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

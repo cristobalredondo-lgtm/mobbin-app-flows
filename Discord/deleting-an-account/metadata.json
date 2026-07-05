@@ -1,0 +1,25 @@
+{
+ "flow_name": "Deleting an account",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/884ad9f2-ab94-45ae-bed4-37a3c0d6568a",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

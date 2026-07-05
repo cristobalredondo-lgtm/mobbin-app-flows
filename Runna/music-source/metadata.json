@@ -1,0 +1,17 @@
+{
+ "flow_name": "Music source",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/2bf7959b-fea9-49a5-9e84-bbd9fb7d4491",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

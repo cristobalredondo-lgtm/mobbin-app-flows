@@ -1,0 +1,21 @@
+{
+ "flow_name": "FAQ",
+ "app": "Nike Training Club",
+ "mobbin_url": "https://mobbin.com/flows/74e275e0-4812-463b-b444-7d19367684df",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

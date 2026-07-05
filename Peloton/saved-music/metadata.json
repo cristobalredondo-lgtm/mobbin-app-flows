@@ -1,0 +1,17 @@
+{
+ "flow_name": "Saved music",
+ "app": "Peloton",
+ "mobbin_url": "https://mobbin.com/flows/0e3044e3-417a-48f5-9b47-cce387b39859",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

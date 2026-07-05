@@ -1,0 +1,17 @@
+{
+ "flow_name": "Unignoring a user",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/1dd8edb4-357a-46c1-ba71-c12ed6d4eb17",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

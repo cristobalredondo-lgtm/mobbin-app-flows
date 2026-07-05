@@ -1,0 +1,17 @@
+{
+ "flow_name": "Privacy policy",
+ "app": "Any Distance",
+ "mobbin_url": "https://mobbin.com/flows/076aaa62-d2c4-4783-8d51-f8fd3c3f5f10",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

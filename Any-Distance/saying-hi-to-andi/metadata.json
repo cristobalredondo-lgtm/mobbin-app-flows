@@ -1,0 +1,21 @@
+{
+ "flow_name": "Saying hi to Andi",
+ "app": "Any Distance",
+ "mobbin_url": "https://mobbin.com/flows/667da839-2b4e-40f6-9019-a1fb9a78cc1f",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

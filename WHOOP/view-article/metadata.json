@@ -1,0 +1,25 @@
+{
+ "flow_name": "View article",
+ "app": "WHOOP",
+ "mobbin_url": "https://mobbin.com/flows/d046a9b4-6726-485f-b651-cfb779c99f1c",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Deleting an entry",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/fd7742c0-af02-43da-957b-48f649e1d0d0",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

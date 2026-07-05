@@ -1,0 +1,25 @@
+{
+ "flow_name": "Choosing a different week",
+ "app": "The Outsiders",
+ "mobbin_url": "https://mobbin.com/flows/bb1d18de-369b-4ed6-a63f-b0813911315e",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

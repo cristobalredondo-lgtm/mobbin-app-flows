@@ -1,0 +1,21 @@
+{
+ "flow_name": "Calling a user",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/1bb5dd8f-be1b-49f3-894c-ea588c60f060",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

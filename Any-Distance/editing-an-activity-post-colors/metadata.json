@@ -1,0 +1,21 @@
+{
+ "flow_name": "Editing an activity post (colors)",
+ "app": "Any Distance",
+ "mobbin_url": "https://mobbin.com/flows/1f8f6e19-4c6d-42d8-9610-de79ea992297",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

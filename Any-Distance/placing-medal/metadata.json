@@ -1,0 +1,21 @@
+{
+ "flow_name": "Placing medal",
+ "app": "Any Distance",
+ "mobbin_url": "https://mobbin.com/flows/cd16e7f1-0d8d-41ac-9d51-8a143bcc9702",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

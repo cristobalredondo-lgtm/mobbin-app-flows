@@ -1,0 +1,21 @@
+{
+ "flow_name": "View photo tips",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/a37ea132-6119-492c-8abd-988e28343140",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

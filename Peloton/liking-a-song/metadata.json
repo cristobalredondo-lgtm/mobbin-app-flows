@@ -1,0 +1,21 @@
+{
+ "flow_name": "Liking a song",
+ "app": "Peloton",
+ "mobbin_url": "https://mobbin.com/flows/688de1c7-d933-4259-b0c9-b2a8068f6eeb",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

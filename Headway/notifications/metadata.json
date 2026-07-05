@@ -1,0 +1,17 @@
+{
+ "flow_name": "Notifications",
+ "app": "Headway",
+ "mobbin_url": "https://mobbin.com/flows/8d6c2262-51be-46fb-b5bf-aba227a5cd72",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Scan QR code",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/2538cb1e-21af-4510-9c71-cb88900fa41a",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

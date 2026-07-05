@@ -1,0 +1,21 @@
+{
+ "flow_name": "Replacing a workout",
+ "app": "Apple Fitness",
+ "mobbin_url": "https://mobbin.com/flows/cc37123a-c2e8-44cb-946a-5aaf089c3565",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

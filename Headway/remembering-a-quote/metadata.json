@@ -1,0 +1,17 @@
+{
+ "flow_name": "Remembering a quote",
+ "app": "Headway",
+ "mobbin_url": "https://mobbin.com/flows/c9415c57-1299-404c-b039-7e0f0192f40f",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

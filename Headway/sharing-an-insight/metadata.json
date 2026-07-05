@@ -1,0 +1,21 @@
+{
+ "flow_name": "Sharing an insight",
+ "app": "Headway",
+ "mobbin_url": "https://mobbin.com/flows/91efaa77-29ed-4493-ada5-70d55e7cf322",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

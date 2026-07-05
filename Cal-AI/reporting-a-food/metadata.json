@@ -1,0 +1,29 @@
+{
+ "flow_name": "Reporting a food",
+ "app": "Cal AI",
+ "mobbin_url": "https://mobbin.com/flows/4c735078-e86f-4fd0-934d-a6fe1ff9d084",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

@@ -1,0 +1,25 @@
+{
+ "flow_name": "Fixing an issue",
+ "app": "Cal AI",
+ "mobbin_url": "https://mobbin.com/flows/2339429e-4b18-4b26-94ff-f8ca1094bf1e",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

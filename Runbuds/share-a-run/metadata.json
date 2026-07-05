@@ -1,0 +1,25 @@
+{
+ "flow_name": "Share a run",
+ "app": "Runbuds",
+ "mobbin_url": "https://mobbin.com/flows/e00c64c4-71ae-4a18-a5d3-6c59cca3be4c",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

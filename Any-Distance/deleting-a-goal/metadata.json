@@ -1,0 +1,25 @@
+{
+ "flow_name": "Deleting a goal",
+ "app": "Any Distance",
+ "mobbin_url": "https://mobbin.com/flows/f8d6e83b-9218-4bdb-b9be-4ae56d105ce4",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

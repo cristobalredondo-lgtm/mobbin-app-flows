@@ -1,0 +1,21 @@
+{
+ "flow_name": "Allergy information",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/2480ba30-517f-4046-a8c5-3ed95c09aafb",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

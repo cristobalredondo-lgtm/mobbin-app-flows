@@ -1,0 +1,17 @@
+{
+ "flow_name": "Logging out",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/795cbcea-9183-4d1b-bd5a-2ab80f2cacfc",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "flow_name": "Starting a workout",
+ "app": "Nike Training Club",
+ "mobbin_url": "https://mobbin.com/flows/287e53b5-2161-4ddf-8509-e5be4e3c264d",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

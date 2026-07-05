@@ -1,0 +1,21 @@
+{
+ "flow_name": "Connecting to Health app",
+ "app": "Flo",
+ "mobbin_url": "https://mobbin.com/flows/e87e4444-792f-4d37-88c8-07583cce5b5a",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

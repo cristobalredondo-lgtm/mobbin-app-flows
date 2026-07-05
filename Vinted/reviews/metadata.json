@@ -1,0 +1,17 @@
+{
+ "flow_name": "Reviews",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/9824b707-d4c0-4db0-aa12-a5c0ae4fbf87",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

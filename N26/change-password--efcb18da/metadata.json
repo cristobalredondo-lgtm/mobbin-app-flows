@@ -1,0 +1,17 @@
+{
+ "flow_name": "Change password",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/efcb18da-8223-4d96-a17e-5094a03623f6",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

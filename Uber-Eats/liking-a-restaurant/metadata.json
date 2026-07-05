@@ -1,0 +1,17 @@
+{
+ "flow_name": "Liking a restaurant",
+ "app": "Uber Eats",
+ "mobbin_url": "https://mobbin.com/flows/d2950ef8-8843-4b5b-8536-e3352e111793",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

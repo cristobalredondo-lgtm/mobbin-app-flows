@@ -1,0 +1,21 @@
+{
+ "flow_name": "View highlighted phrases",
+ "app": "Headway",
+ "mobbin_url": "https://mobbin.com/flows/e9aa4159-40b7-417a-bec7-2aa027c893c3",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

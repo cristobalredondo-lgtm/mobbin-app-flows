@@ -1,0 +1,21 @@
+{
+ "flow_name": "Locking a card",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/6a946c9c-a736-4a05-b6e0-65420b679717",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

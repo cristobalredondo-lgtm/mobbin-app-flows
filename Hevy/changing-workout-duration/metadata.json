@@ -1,0 +1,29 @@
+{
+ "flow_name": "Changing workout duration",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/ede1999d-e3b6-4f01-bb8b-4e41fc9bde82",
+ "screen_count": 5,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Sharing a space",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/181b3206-9b5d-4c3c-bce8-8fd4b5f6fc09",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

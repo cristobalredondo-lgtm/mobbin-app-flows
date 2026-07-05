@@ -1,0 +1,21 @@
+{
+ "flow_name": "Deleting Medical ID",
+ "app": "Apple Health",
+ "mobbin_url": "https://mobbin.com/flows/343bca9f-39da-4541-8c70-aa88c7a6f080",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

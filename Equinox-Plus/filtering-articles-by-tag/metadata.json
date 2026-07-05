@@ -1,0 +1,17 @@
+{
+ "flow_name": "Filtering articles by tag",
+ "app": "Equinox+",
+ "mobbin_url": "https://mobbin.com/flows/5f70aecd-d607-456a-abfc-4f726412ea5c",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

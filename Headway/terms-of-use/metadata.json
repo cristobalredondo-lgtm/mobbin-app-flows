@@ -1,0 +1,17 @@
+{
+ "flow_name": "Terms of use",
+ "app": "Headway",
+ "mobbin_url": "https://mobbin.com/flows/4c9c3fee-8aa5-4f59-9b0b-857226f38e37",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

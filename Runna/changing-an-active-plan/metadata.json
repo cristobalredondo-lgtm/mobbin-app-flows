@@ -1,0 +1,25 @@
+{
+ "flow_name": "Changing an active plan",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/cfe6c4ca-3e9c-4055-b708-11cb927a4629",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Additives detail",
+ "app": "Yuka",
+ "mobbin_url": "https://mobbin.com/flows/c240d6ea-4a98-4856-bdb2-71da2502095b",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

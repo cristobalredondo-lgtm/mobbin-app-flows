@@ -1,0 +1,25 @@
+{
+ "flow_name": "Blocking a seller",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/bb99f0ac-2c78-4817-b6c5-319aad8cd0fb",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

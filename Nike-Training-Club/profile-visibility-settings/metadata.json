@@ -1,0 +1,17 @@
+{
+ "flow_name": "Profile visibility settings",
+ "app": "Nike Training Club",
+ "mobbin_url": "https://mobbin.com/flows/b2042e26-1730-4842-bdc6-c23f68aacd16",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

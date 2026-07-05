@@ -1,0 +1,17 @@
+{
+ "flow_name": "Overview",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/ffb29b0c-c990-449d-ba97-53881cb1533c",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Resuming a workout",
+ "app": "Hevy",
+ "mobbin_url": "https://mobbin.com/flows/0710cf49-4252-4888-ae00-bc40615ca1e1",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

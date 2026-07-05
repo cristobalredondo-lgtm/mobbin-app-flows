@@ -1,0 +1,17 @@
+{
+ "flow_name": "Apple Watch",
+ "app": "Runna",
+ "mobbin_url": "https://mobbin.com/flows/5df3081f-e3ce-4dcc-a986-7342b6ccf52c",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

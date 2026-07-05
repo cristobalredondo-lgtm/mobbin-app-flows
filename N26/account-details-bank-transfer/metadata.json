@@ -1,0 +1,17 @@
+{
+ "flow_name": "Account details (bank transfer)",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/b54cd995-ad96-44f0-861a-8ded365fdd2f",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

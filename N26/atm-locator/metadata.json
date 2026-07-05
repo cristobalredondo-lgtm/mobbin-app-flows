@@ -1,0 +1,17 @@
+{
+ "flow_name": "ATM locator",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/988a24c4-5a0e-4164-ac76-46c2fef261dc",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

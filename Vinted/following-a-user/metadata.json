@@ -1,0 +1,17 @@
+{
+ "flow_name": "Following a user",
+ "app": "Vinted",
+ "mobbin_url": "https://mobbin.com/flows/a5ed0390-5c25-4cb0-94c5-c6bfe686bd89",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

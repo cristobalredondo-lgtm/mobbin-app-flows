@@ -1,0 +1,25 @@
+{
+ "flow_name": "Adding a nickname",
+ "app": "Discord",
+ "mobbin_url": "https://mobbin.com/flows/60ae1e90-5ae5-4120-a434-c9a24446c57f",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

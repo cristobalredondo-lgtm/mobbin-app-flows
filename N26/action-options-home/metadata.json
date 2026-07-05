@@ -1,0 +1,17 @@
+{
+ "flow_name": "Action options (Home)",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/8d059770-9ad5-4104-96c3-3c48a35e5579",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

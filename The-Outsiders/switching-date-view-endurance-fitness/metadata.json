@@ -1,0 +1,25 @@
+{
+ "flow_name": "Switching date view (endurance fitness)",
+ "app": "The Outsiders",
+ "mobbin_url": "https://mobbin.com/flows/03381a23-26b1-4e24-9ed3-66e321ba977d",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

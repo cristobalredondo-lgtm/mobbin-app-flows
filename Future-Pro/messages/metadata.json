@@ -1,0 +1,25 @@
+{
+ "flow_name": "Messages",
+ "app": "Future Pro",
+ "mobbin_url": "https://mobbin.com/flows/f3b7ec28-c81f-4659-911c-947c1d6366d5",
+ "screen_count": 4,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  }
+ ]
+}

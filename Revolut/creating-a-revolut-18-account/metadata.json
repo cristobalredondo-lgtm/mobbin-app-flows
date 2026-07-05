@@ -1,0 +1,125 @@
+{
+ "flow_name": "Creating a Revolut <18 account",
+ "app": "Revolut",
+ "mobbin_url": "https://mobbin.com/flows/ef53db0a-4b1d-4924-b9e8-4b623811b548",
+ "screen_count": 29,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  },
+  {
+   "position": 4,
+   "file": "04.webp"
+  },
+  {
+   "position": 5,
+   "file": "05.webp"
+  },
+  {
+   "position": 6,
+   "file": "06.webp"
+  },
+  {
+   "position": 7,
+   "file": "07.webp"
+  },
+  {
+   "position": 8,
+   "file": "08.webp"
+  },
+  {
+   "position": 9,
+   "file": "09.webp"
+  },
+  {
+   "position": 10,
+   "file": "10.webp"
+  },
+  {
+   "position": 11,
+   "file": "11.webp"
+  },
+  {
+   "position": 12,
+   "file": "12.webp"
+  },
+  {
+   "position": 13,
+   "file": "13.webp"
+  },
+  {
+   "position": 14,
+   "file": "14.webp"
+  },
+  {
+   "position": 15,
+   "file": "15.webp"
+  },
+  {
+   "position": 16,
+   "file": "16.webp"
+  },
+  {
+   "position": 17,
+   "file": "17.webp"
+  },
+  {
+   "position": 18,
+   "file": "18.webp"
+  },
+  {
+   "position": 19,
+   "file": "19.webp"
+  },
+  {
+   "position": 20,
+   "file": "20.webp"
+  },
+  {
+   "position": 21,
+   "file": "21.webp"
+  },
+  {
+   "position": 22,
+   "file": "22.webp"
+  },
+  {
+   "position": 23,
+   "file": "23.webp"
+  },
+  {
+   "position": 24,
+   "file": "24.webp"
+  },
+  {
+   "position": 25,
+   "file": "25.webp"
+  },
+  {
+   "position": 26,
+   "file": "26.webp"
+  },
+  {
+   "position": 27,
+   "file": "27.webp"
+  },
+  {
+   "position": 28,
+   "file": "28.webp"
+  },
+  {
+   "position": 29,
+   "file": "29.webp"
+  }
+ ]
+}

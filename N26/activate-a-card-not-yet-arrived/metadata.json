@@ -1,0 +1,17 @@
+{
+ "flow_name": "Activate a card (not yet arrived)",
+ "app": "N26",
+ "mobbin_url": "https://mobbin.com/flows/1cfd8b58-bdea-4eaf-a082-d3e5ad31310d",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

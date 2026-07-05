@@ -1,0 +1,21 @@
+{
+ "flow_name": "Logging out",
+ "app": "Tempo",
+ "mobbin_url": "https://mobbin.com/flows/d5f0cacd-a001-44fb-a5e8-b93655e84573",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "flow_name": "Meal options",
+ "app": "Noom",
+ "mobbin_url": "https://mobbin.com/flows/2533c647-2182-4254-ae3d-5ec5ffa73f14",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

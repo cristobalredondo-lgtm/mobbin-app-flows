@@ -1,0 +1,21 @@
+{
+ "flow_name": "Blocking an athlete",
+ "app": "Strava",
+ "mobbin_url": "https://mobbin.com/flows/b9fca1e4-4465-42a3-bd44-0ef7cbce7df4",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

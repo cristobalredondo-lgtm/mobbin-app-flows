@@ -1,0 +1,21 @@
+{
+ "flow_name": "Skipping a class",
+ "app": "Peloton",
+ "mobbin_url": "https://mobbin.com/flows/d0fb7577-a21e-4e2b-a4be-5c8c7eaf5ac4",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}

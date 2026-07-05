@@ -1,0 +1,17 @@
+{
+ "flow_name": "Post activity",
+ "app": "Any Distance",
+ "mobbin_url": "https://mobbin.com/flows/4aeb1675-5284-41c4-8dee-74578e32d07e",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

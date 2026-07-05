@@ -1,0 +1,17 @@
+{
+ "flow_name": "Plan",
+ "app": "MyFitnessPal",
+ "mobbin_url": "https://mobbin.com/flows/6fd41090-8afc-48af-a976-4d6e3b7d5d94",
+ "screen_count": 2,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  }
+ ]
+}

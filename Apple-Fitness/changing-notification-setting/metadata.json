@@ -1,0 +1,21 @@
+{
+ "flow_name": "Changing notification setting",
+ "app": "Apple Fitness",
+ "mobbin_url": "https://mobbin.com/flows/a1f295f5-b299-44ca-b1d4-417b97dcb71d",
+ "screen_count": 3,
+ "complete": true,
+ "screens": [
+  {
+   "position": 1,
+   "file": "01.webp"
+  },
+  {
+   "position": 2,
+   "file": "02.webp"
+  },
+  {
+   "position": 3,
+   "file": "03.webp"
+  }
+ ]
+}
